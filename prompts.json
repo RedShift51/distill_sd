@@ -1,0 +1,632 @@
+[
+  {
+    "id": "f01",
+    "group": "face",
+    "prompt": "close-up portrait photo of a 7 year old girl with freckles and braided hair, smiling, soft natural daylight, shallow depth of field",
+    "tags": {
+      "age": "child",
+      "gender": "girl",
+      "lighting": "natural daylight",
+      "pose": "frontal"
+    },
+    "seed": 1000
+  },
+  {
+    "id": "f02",
+    "group": "face",
+    "prompt": "portrait photo of a 9 year old boy with short dark hair and a school uniform, three-quarter view, overcast light, 85mm lens",
+    "tags": {
+      "age": "child",
+      "gender": "boy",
+      "lighting": "overcast",
+      "pose": "three-quarter"
+    },
+    "seed": 1001
+  },
+  {
+    "id": "f03",
+    "group": "face",
+    "prompt": "portrait photo of a 16 year old girl with dyed pink hair, lit by neon signs at night, looking at the camera",
+    "tags": {
+      "age": "teen",
+      "gender": "girl",
+      "lighting": "neon",
+      "pose": "frontal"
+    },
+    "seed": 1002
+  },
+  {
+    "id": "f04",
+    "group": "face",
+    "prompt": "side profile portrait photo of a 17 year old boy with curly hair, golden hour sunlight, bokeh background",
+    "tags": {
+      "age": "teen",
+      "gender": "boy",
+      "lighting": "golden hour",
+      "pose": "profile"
+    },
+    "seed": 1003
+  },
+  {
+    "id": "f05",
+    "group": "face",
+    "prompt": "studio headshot of a 24 year old woman with light brown skin and long black hair, softbox lighting, neutral grey backdrop",
+    "tags": {
+      "age": "young",
+      "gender": "woman",
+      "lighting": "studio",
+      "pose": "frontal"
+    },
+    "seed": 1004
+  },
+  {
+    "id": "f06",
+    "group": "face",
+    "prompt": "studio headshot of a 26 year old man with light stubble, short hair, even beauty lighting, white backdrop",
+    "tags": {
+      "age": "young",
+      "gender": "man",
+      "lighting": "studio",
+      "pose": "frontal"
+    },
+    "seed": 1005
+  },
+  {
+    "id": "f07",
+    "group": "face",
+    "prompt": "portrait photo of a 28 year old woman with red wavy hair and green eyes by a window, soft window light, three-quarter view",
+    "tags": {
+      "age": "young",
+      "gender": "woman",
+      "lighting": "window light",
+      "pose": "three-quarter"
+    },
+    "seed": 1006
+  },
+  {
+    "id": "f08",
+    "group": "face",
+    "prompt": "portrait photo of a 22 year old man squinting in harsh midday sun, strong shadows under the eyes, sunglasses pushed up on his head",
+    "tags": {
+      "age": "young",
+      "gender": "man",
+      "lighting": "harsh midday sun",
+      "pose": "frontal"
+    },
+    "seed": 1007
+  },
+  {
+    "id": "f09",
+    "group": "face",
+    "prompt": "portrait photo of a 25 year old woman looking down with closed eyes, golden hour backlight, hair glowing",
+    "tags": {
+      "age": "young",
+      "gender": "woman",
+      "lighting": "golden hour",
+      "pose": "looking down"
+    },
+    "seed": 1008
+  },
+  {
+    "id": "f10",
+    "group": "face",
+    "prompt": "dramatic low-key portrait photo of a 30 year old man with dark skin and a short beard, single light from the left",
+    "tags": {
+      "age": "young",
+      "gender": "man",
+      "lighting": "low key",
+      "pose": "three-quarter"
+    },
+    "seed": 1009
+  },
+  {
+    "id": "f11",
+    "group": "face",
+    "prompt": "portrait photo of a 35 year old woman wearing a hijab, calm expression, soft overcast light",
+    "tags": {
+      "age": "adult",
+      "gender": "woman",
+      "lighting": "overcast",
+      "pose": "frontal"
+    },
+    "seed": 1010
+  },
+  {
+    "id": "f12",
+    "group": "face",
+    "prompt": "studio portrait photo of a 38 year old man with glasses and a tilted head, thoughtful smile, grey seamless background",
+    "tags": {
+      "age": "adult",
+      "gender": "man",
+      "lighting": "studio",
+      "pose": "tilted head"
+    },
+    "seed": 1011
+  },
+  {
+    "id": "f13",
+    "group": "face",
+    "prompt": "portrait photo of a 42 year old woman with short silver-streaked hair in a cozy cafe, warm indoor lighting",
+    "tags": {
+      "age": "adult",
+      "gender": "woman",
+      "lighting": "indoor warm",
+      "pose": "three-quarter"
+    },
+    "seed": 1012
+  },
+  {
+    "id": "f14",
+    "group": "face",
+    "prompt": "side profile portrait photo of a 40 year old man with a shaved head, blue hour city lights, cinematic",
+    "tags": {
+      "age": "adult",
+      "gender": "man",
+      "lighting": "blue hour",
+      "pose": "profile"
+    },
+    "seed": 1013
+  },
+  {
+    "id": "f15",
+    "group": "face",
+    "prompt": "close-up portrait photo of a 33 year old woman with East Asian features and straight black bangs, ring light reflection in the eyes",
+    "tags": {
+      "age": "adult",
+      "gender": "woman",
+      "lighting": "ring light",
+      "pose": "frontal"
+    },
+    "seed": 1014
+  },
+  {
+    "id": "f16",
+    "group": "face",
+    "prompt": "portrait photo of a 45 year old man with a thick moustache and a flat cap, rim light from behind, dusty workshop",
+    "tags": {
+      "age": "adult",
+      "gender": "man",
+      "lighting": "rim light",
+      "pose": "three-quarter"
+    },
+    "seed": 1015
+  },
+  {
+    "id": "f17",
+    "group": "face",
+    "prompt": "studio headshot of a 52 year old woman with curly grey hair and laugh lines, soft light, pastel backdrop",
+    "tags": {
+      "age": "middle",
+      "gender": "woman",
+      "lighting": "studio",
+      "pose": "frontal"
+    },
+    "seed": 1016
+  },
+  {
+    "id": "f18",
+    "group": "face",
+    "prompt": "portrait photo of a 55 year old man with a receding hairline reading a book, looking down, soft window light",
+    "tags": {
+      "age": "middle",
+      "gender": "man",
+      "lighting": "window light",
+      "pose": "looking down"
+    },
+    "seed": 1017
+  },
+  {
+    "id": "f19",
+    "group": "face",
+    "prompt": "on-camera flash photo of a 48 year old woman with dark skin and large earrings laughing, party, slight motion",
+    "tags": {
+      "age": "middle",
+      "gender": "woman",
+      "lighting": "harsh flash",
+      "pose": "frontal"
+    },
+    "seed": 1018
+  },
+  {
+    "id": "f20",
+    "group": "face",
+    "prompt": "portrait photo of a 50 year old fisherman with a weathered face and a white beard, wearing a yellow raincoat, overcast sea light",
+    "tags": {
+      "age": "middle",
+      "gender": "man",
+      "lighting": "overcast",
+      "pose": "three-quarter"
+    },
+    "seed": 1019
+  },
+  {
+    "id": "f21",
+    "group": "face",
+    "prompt": "portrait photo of a 72 year old woman with deep wrinkles, white hair in a bun and kind eyes, soft window light",
+    "tags": {
+      "age": "senior",
+      "gender": "woman",
+      "lighting": "window light",
+      "pose": "frontal"
+    },
+    "seed": 1020
+  },
+  {
+    "id": "f22",
+    "group": "face",
+    "prompt": "portrait photo of a 78 year old man with a wrinkled face, bald head and round glasses, golden hour sunlight, smiling",
+    "tags": {
+      "age": "senior",
+      "gender": "man",
+      "lighting": "golden hour",
+      "pose": "three-quarter"
+    },
+    "seed": 1021
+  },
+  {
+    "id": "f23",
+    "group": "face",
+    "prompt": "side profile studio portrait photo of an 80 year old woman with silver hair and a pearl necklace, dark background",
+    "tags": {
+      "age": "senior",
+      "gender": "woman",
+      "lighting": "studio",
+      "pose": "profile"
+    },
+    "seed": 1022
+  },
+  {
+    "id": "f24",
+    "group": "face",
+    "prompt": "dramatic low-key portrait photo of an 85 year old man with a long white beard and deep-set eyes, candle light",
+    "tags": {
+      "age": "senior",
+      "gender": "man",
+      "lighting": "low key",
+      "pose": "frontal"
+    },
+    "seed": 1023
+  },
+  {
+    "id": "f25",
+    "group": "face",
+    "prompt": "portrait photo of a 68 year old woman with a headscarf and a warm smile, head tilted, overcast outdoor light, market in the background",
+    "tags": {
+      "age": "senior",
+      "gender": "woman",
+      "lighting": "overcast",
+      "pose": "tilted head"
+    },
+    "seed": 1024
+  },
+  {
+    "id": "f26",
+    "group": "face",
+    "prompt": "backlit portrait photo of a 27 year old man with long hair and a beard, sun flare behind his head, looking at the camera",
+    "tags": {
+      "age": "young",
+      "gender": "man",
+      "lighting": "backlit",
+      "pose": "frontal"
+    },
+    "seed": 1025
+  },
+  {
+    "id": "f27",
+    "group": "face",
+    "prompt": "side profile portrait photo of a 23 year old woman with freckles and a nose ring, teal and magenta neon light, rainy street",
+    "tags": {
+      "age": "young",
+      "gender": "woman",
+      "lighting": "neon",
+      "pose": "profile"
+    },
+    "seed": 1026
+  },
+  {
+    "id": "f28",
+    "group": "face",
+    "prompt": "passport style photo of a 36 year old man with olive skin, neutral expression, flat even lighting, plain light background",
+    "tags": {
+      "age": "adult",
+      "gender": "man",
+      "lighting": "studio",
+      "pose": "frontal"
+    },
+    "seed": 1027
+  },
+  {
+    "id": "f29",
+    "group": "face",
+    "prompt": "portrait photo of a 31 year old woman with a South Asian look, a small bindi and long dark hair, open shade, soft light, blurred garden",
+    "tags": {
+      "age": "adult",
+      "gender": "woman",
+      "lighting": "outdoor shade",
+      "pose": "three-quarter"
+    },
+    "seed": 1028
+  },
+  {
+    "id": "f30",
+    "group": "face",
+    "prompt": "portrait photo of a 14 year old girl with braces and glasses looking down at a book, warm lamp light, library",
+    "tags": {
+      "age": "teen",
+      "gender": "girl",
+      "lighting": "indoor warm",
+      "pose": "looking down"
+    },
+    "seed": 1029
+  },
+  {
+    "id": "n01",
+    "group": "noface",
+    "prompt": "wide landscape photo of snow-capped mountains reflected in a still alpine lake at sunrise, mist over the water",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1030
+  },
+  {
+    "id": "n02",
+    "group": "noface",
+    "prompt": "photo of a desert with sand dunes and long shadows at golden hour, ripples in the sand, clear sky",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1031
+  },
+  {
+    "id": "n03",
+    "group": "noface",
+    "prompt": "photo of a misty pine forest in the early morning, sunbeams between the trunks, moss on the ground",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1032
+  },
+  {
+    "id": "n04",
+    "group": "noface",
+    "prompt": "photo of a rocky coastline with crashing waves and a lighthouse under a stormy sky",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1033
+  },
+  {
+    "id": "n05",
+    "group": "noface",
+    "prompt": "photo of a terraced green rice field in the rain, low clouds hugging the hills",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1034
+  },
+  {
+    "id": "n06",
+    "group": "noface",
+    "prompt": "aerial photo of a winding river through an autumn forest, red and yellow leaves",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1035
+  },
+  {
+    "id": "n07",
+    "group": "noface",
+    "prompt": "photo of a field of lavender in Provence at sunset, a stone farmhouse in the distance",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1036
+  },
+  {
+    "id": "n08",
+    "group": "noface",
+    "prompt": "photo of a frozen waterfall in a canyon in winter, blue ice, snow on the cliffs",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1037
+  },
+  {
+    "id": "n09",
+    "group": "noface",
+    "prompt": "long exposure night photo of the Milky Way above a lone tree on a hill",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1038
+  },
+  {
+    "id": "n10",
+    "group": "noface",
+    "prompt": "photo of a tropical beach with turquoise water, white sand and palm trees, no people",
+    "tags": {
+      "kind": "landscape"
+    },
+    "seed": 1039
+  },
+  {
+    "id": "n11",
+    "group": "noface",
+    "prompt": "product photo of a ceramic coffee cup with steam on a wooden table, morning light, shallow depth of field",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1040
+  },
+  {
+    "id": "n12",
+    "group": "noface",
+    "prompt": "macro photo of a mechanical watch movement with gears and ruby jewels, studio lighting",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1041
+  },
+  {
+    "id": "n13",
+    "group": "noface",
+    "prompt": "still life photo of a bowl of fresh oranges and lemons on a linen cloth, window light",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1042
+  },
+  {
+    "id": "n14",
+    "group": "noface",
+    "prompt": "photo of a vintage red bicycle leaning against a blue wall, sunny day",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1043
+  },
+  {
+    "id": "n15",
+    "group": "noface",
+    "prompt": "product photo of a pair of white leather sneakers on a pastel background, soft shadow",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1044
+  },
+  {
+    "id": "n16",
+    "group": "noface",
+    "prompt": "photo of an old brass telescope on a desk next to a globe and a stack of books, warm light",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1045
+  },
+  {
+    "id": "n17",
+    "group": "noface",
+    "prompt": "macro photo of a dewdrop on a spider web at dawn, bokeh background",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1046
+  },
+  {
+    "id": "n18",
+    "group": "noface",
+    "prompt": "studio photo of a glass perfume bottle with golden liquid, reflections, black background",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1047
+  },
+  {
+    "id": "n19",
+    "group": "noface",
+    "prompt": "photo of a steaming bowl of ramen with soft egg, nori and scallions on a dark table",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1048
+  },
+  {
+    "id": "n20",
+    "group": "noface",
+    "prompt": "photo of a vintage typewriter with a sheet of paper, on a wooden desk, dramatic side light",
+    "tags": {
+      "kind": "object"
+    },
+    "seed": 1049
+  },
+  {
+    "id": "n21",
+    "group": "noface",
+    "prompt": "photo of a modern glass skyscraper seen from below against a blue sky, strong perspective lines",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1050
+  },
+  {
+    "id": "n22",
+    "group": "noface",
+    "prompt": "photo of a narrow cobblestone street in an old European town, colorful houses, empty, early morning",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1051
+  },
+  {
+    "id": "n23",
+    "group": "noface",
+    "prompt": "interior photo of a gothic cathedral nave with stained glass windows and light beams",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1052
+  },
+  {
+    "id": "n24",
+    "group": "noface",
+    "prompt": "photo of a minimalist concrete house with large windows in a green forest, overcast light",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1053
+  },
+  {
+    "id": "n25",
+    "group": "noface",
+    "prompt": "photo of a traditional Japanese wooden temple with a red gate and maple trees in autumn",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1054
+  },
+  {
+    "id": "n26",
+    "group": "noface",
+    "prompt": "photo of a futuristic curved white building reflected in a pond at dusk, long exposure",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1055
+  },
+  {
+    "id": "n27",
+    "group": "noface",
+    "prompt": "interior photo of a cozy library with floor to ceiling bookshelves, a spiral staircase and a leather armchair, warm lamps",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1056
+  },
+  {
+    "id": "n28",
+    "group": "noface",
+    "prompt": "photo of an old stone bridge over a river in a medieval village, soft morning fog",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1057
+  },
+  {
+    "id": "n29",
+    "group": "noface",
+    "prompt": "aerial photo of a symmetric neighborhood of white houses with terracotta roofs on a Mediterranean hillside",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1058
+  },
+  {
+    "id": "n30",
+    "group": "noface",
+    "prompt": "photo of an empty subway station with tiled walls and a train arriving, motion blur, cool light",
+    "tags": {
+      "kind": "architecture"
+    },
+    "seed": 1059
+  }
+]

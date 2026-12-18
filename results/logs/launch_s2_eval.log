@@ -1,0 +1,263 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-2hsF5amoCNQXQsHnjcJdEp
+Stopping app - local client disconnected. Use `modal run --detach` to keep apps running even if your local client disconnects.
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function lora_loadcheck.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[modal-client] 2026-12-17T23:57:01+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-17T23:57:16+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T00:09:25+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:26:00+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:26:15+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:26:30+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:42:13+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:42:28+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:58:28+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[modal-client] 2026-12-18T01:58:44+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[cost] ledger so far: $11.83 (budget $15, warn at $10). Expected for this call: ~17 configs, ~15-20 min A100, ~$0.6-0.8
+[cost] WARNING: $11.83 already spent, over the $10 warning line
+[cost] this call: 9038s ~ $5.27; cumulative estimate $17.10
+[modal-client] 2026-12-18T02:59:43+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/client.py", line 369, in recv_initial_metadata
+    headers = await self._stream.recv_headers()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/protocol.py", line 342, in recv_headers
+    await self.headers_received.wait()
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/locks.py", line 212, in wait
+    await fut
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_grpc_client.py", line 158, in direct
+    return await self.client._call_unary(self.wrapped_method, req, timeout=timeout, metadata=metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/client.py", line 347, in _call_unary
+    return await self._call_safely(coro, grpclib_method.name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/client.py", line 304, in _call_safely
+    return await request_task
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/client.py", line 913, in __call__
+    reply = await stream.recv_message()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/client.py", line 426, in recv_message
+    await self.recv_initial_metadata()
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/client.py", line 368, in recv_initial_metadata
+    with self._wrapper:
+         ^^^^^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/utils.py", line 70, in __exit__
+    raise self._error
+grpclib.exceptions.StreamTerminatedError: Connection lost
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/clien │
+│ t.py:369 in recv_initial_metadata                                            │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/proto │
+│ col.py:342 in recv_headers                                                   │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/locks.py:212 in     │
+│ wait                                                                         │
+│                                                                              │
+│   211 │   │   try:                                                           │
+│ ❱ 212 │   │   │   await fut                                                  │
+│   213 │   │   │   return True                                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+CancelledError
+
+During handling of the above exception, another exception occurred:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_grpc_c │
+│ lient.py:158 in direct                                                       │
+│                                                                              │
+│   157 │   │   self.wrapped_method.channel = await self.client._get_channel(s │
+│ ❱ 158 │   │   return await self.client._call_unary(self.wrapped_method, req, │
+│   159                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/client. │
+│ py:347 in _call_unary                                                        │
+│                                                                              │
+│   346 │   │   coro = grpclib_method(request, timeout=timeout, metadata=metad │
+│ ❱ 347 │   │   return await self._call_safely(coro, grpclib_method.name)      │
+│   348                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/client. │
+│ py:304 in _call_safely                                                       │
+│                                                                              │
+│   303 │   │   │   │   request_task.set_name(readable_method)                 │
+│ ❱ 304 │   │   │   │   return await request_task                              │
+│   305 │   │   │   except asyncio.CancelledError:                             │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/clien │
+│ t.py:913 in __call__                                                         │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/clien │
+│ t.py:426 in recv_message                                                     │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/clien │
+│ t.py:368 in recv_initial_metadata                                            │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/grpclib/utils │
+│ .py:70 in __exit__                                                           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TimeoutError: Deadline exceeded
+
+During handling of the above exception, another exception occurred:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:355 in eval2             │
+│                                                                              │
+│   354 │   from bench.schema import rebuild_raw                               │
+│ ❱ 355 │   out = _paid_call(f"{run_id}-eval", lambda: stage2_eval.remote(run_ │
+│   356 │   (RESULTS / f"raw_{run_id}.csv").write_text(out["raw_csv"])         │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:327 in _paid_call        │
+│                                                                              │
+│   326 │   try:                                                               │
+│ ❱ 327 │   │   out = fn()                                                     │
+│   328 │   finally:                                                           │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:355 in <lambda>          │
+│                                                                              │
+│   354 │   from bench.schema import rebuild_raw                               │
+│ ❱ 355 │   out = _paid_call(f"{run_id}-eval", lambda: stage2_eval.remote(run_ │
+│   356 │   (RESULTS / f"raw_{run_id}.csv").write_text(out["raw_csv"])         │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_object │
+│ .py:46 in wrapped                                                            │
+│                                                                              │
+│    45 │   │   await self.hydrate()                                           │
+│ ❱  46 │   │   return await method(self, *args, **kwargs)                     │
+│    47                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1696 in remote                                                        │
+│                                                                              │
+│   1695 │   │                                                                 │
+│ ❱ 1696 │   │   return await self._call_function(args, kwargs)                │
+│   1697                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1640 in _call_function                                                │
+│                                                                              │
+│   1639 │   │                                                                 │
+│ ❱ 1640 │   │   return await invocation.run_function()                        │
+│   1641                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:462 in run_function                                                   │
+│                                                                              │
+│    461 │   │   │   metadata = await self.client.get_input_plane_metadata(sel │
+│ ❱  462 │   │   │   await_response: api_pb2.AttemptAwaitResponse = await self │
+│    463 │   │   │   │   await_request,                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ConnectionError: Deadline exceeded

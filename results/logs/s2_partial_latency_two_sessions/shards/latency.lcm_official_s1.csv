@@ -1,0 +1,21 @@
+run_id,record_type,model,config,ref_config,sampler,steps,guidance,prompt_id,group,seed,ref_prompt_id,rep,latency_s,peak_mem_gb,psnr,lpips,clip_score,face_detected,n_faces,face_det_score,face_area_frac,ref_face_detected,arcface_cos,img_sha256,gpu,torch_version,diffusers_version
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,1,0.0917412980000023,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,2,0.09418776200000423,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,3,0.09211389300000405,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,4,0.0922202439999893,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,5,0.09193317700000136,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,6,0.09200616400001138,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,7,0.09228449900000157,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,8,0.09254510499999924,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,9,0.09185181499999828,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,10,0.09049877100000003,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,11,0.09011977400000148,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,12,0.09188971599999718,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,13,0.09254028799999503,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,14,0.09028705699999762,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,15,0.091108571999996,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,16,0.09507428199999879,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,17,0.09140424099999223,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,18,0.09075193700000739,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,19,0.09141187999999545,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,lcm_lora_official,lcm_official_s1,,lcm,1,1.0,f05,face,1004,,20,0.09043607699999257,5.111678464,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0

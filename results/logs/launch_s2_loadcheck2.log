@@ -1,0 +1,401 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-md1iMNwCkGVHPLJgyjVfVV
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function lora_loadcheck.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $1.28 (budget $15, warn at $10). Expected for this call: ~3-5 min A100, ~$0.1-0.2
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  3.92it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:01<00:00,  3.84it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:02<00:00,  1.28it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:03<00:00,  1.99it/s]
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 12.08it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  4.68it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.91it/s]
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  50%|█████     | 3/6 [00:00<00:00,  8.63it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  8.97it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  4.62it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.38it/s]
+[cost] this call: 28s ~ $0.02; cumulative estimate $1.30
+{
+  "files": {
+    "ours_file": {
+      "n_keys": 556,
+      "sample": [
+        "unet.down_blocks.0.attentions.0.proj_in.lora_A.weight",
+        "unet.down_blocks.0.attentions.0.proj_in.lora_B.weight",
+        "unet.down_blocks.0.attentions.0.proj_out.lora_A.weight"
+      ],
+      "prefixes": [
+        "unet"
+      ],
+      "lora_B_max_abs": 0.0030853755306452513
+    },
+    "official_file": {
+      "n_keys": 834,
+      "sample": [
+        "lora_unet_down_blocks_0_attentions_0_proj_in.alpha",
+        "lora_unet_down_blocks_0_attentions_0_proj_in.lora_down.weight",
+        "lora_unet_down_blocks_0_attentions_0_proj_in.lora_up.weight"
+      ],
+      "prefixes": [
+        "lora_unet_down_blocks_0_attentions_0_proj_in",
+        "lora_unet_down_blocks_0_attentions_0_proj_out",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_0_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_0_attentions_1_proj_in",
+        "lora_unet_down_blocks_0_attentions_1_proj_out",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_0_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_0_downsamplers_0_conv",
+        "lora_unet_down_blocks_0_resnets_0_conv1",
+        "lora_unet_down_blocks_0_resnets_0_conv2",
+        "lora_unet_down_blocks_0_resnets_0_time_emb_proj",
+        "lora_unet_down_blocks_0_resnets_1_conv1",
+        "lora_unet_down_blocks_0_resnets_1_conv2",
+        "lora_unet_down_blocks_0_resnets_1_time_emb_proj",
+        "lora_unet_down_blocks_1_attentions_0_proj_in",
+        "lora_unet_down_blocks_1_attentions_0_proj_out",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_1_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_1_attentions_1_proj_in",
+        "lora_unet_down_blocks_1_attentions_1_proj_out",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_1_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_1_downsamplers_0_conv",
+        "lora_unet_down_blocks_1_resnets_0_conv1",
+        "lora_unet_down_blocks_1_resnets_0_conv2",
+        "lora_unet_down_blocks_1_resnets_0_conv_shortcut",
+        "lora_unet_down_blocks_1_resnets_0_time_emb_proj",
+        "lora_unet_down_blocks_1_resnets_1_conv1",
+        "lora_unet_down_blocks_1_resnets_1_conv2",
+        "lora_unet_down_blocks_1_resnets_1_time_emb_proj",
+        "lora_unet_down_blocks_2_attentions_0_proj_in",
+        "lora_unet_down_blocks_2_attentions_0_proj_out",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_2_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_2_attentions_1_proj_in",
+        "lora_unet_down_blocks_2_attentions_1_proj_out",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_down_blocks_2_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_down_blocks_2_downsamplers_0_conv",
+        "lora_unet_down_blocks_2_resnets_0_conv1",
+        "lora_unet_down_blocks_2_resnets_0_conv2",
+        "lora_unet_down_blocks_2_resnets_0_conv_shortcut",
+        "lora_unet_down_blocks_2_resnets_0_time_emb_proj",
+        "lora_unet_down_blocks_2_resnets_1_conv1",
+        "lora_unet_down_blocks_2_resnets_1_conv2",
+        "lora_unet_down_blocks_2_resnets_1_time_emb_proj",
+        "lora_unet_down_blocks_3_resnets_0_conv1",
+        "lora_unet_down_blocks_3_resnets_0_conv2",
+        "lora_unet_down_blocks_3_resnets_0_time_emb_proj",
+        "lora_unet_down_blocks_3_resnets_1_conv1",
+        "lora_unet_down_blocks_3_resnets_1_conv2",
+        "lora_unet_down_blocks_3_resnets_1_time_emb_proj",
+        "lora_unet_mid_block_attentions_0_proj_in",
+        "lora_unet_mid_block_attentions_0_proj_out",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_mid_block_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_mid_block_resnets_0_conv1",
+        "lora_unet_mid_block_resnets_0_conv2",
+        "lora_unet_mid_block_resnets_0_time_emb_proj",
+        "lora_unet_mid_block_resnets_1_conv1",
+        "lora_unet_mid_block_resnets_1_conv2",
+        "lora_unet_mid_block_resnets_1_time_emb_proj",
+        "lora_unet_up_blocks_0_resnets_0_conv1",
+        "lora_unet_up_blocks_0_resnets_0_conv2",
+        "lora_unet_up_blocks_0_resnets_0_conv_shortcut",
+        "lora_unet_up_blocks_0_resnets_0_time_emb_proj",
+        "lora_unet_up_blocks_0_resnets_1_conv1",
+        "lora_unet_up_blocks_0_resnets_1_conv2",
+        "lora_unet_up_blocks_0_resnets_1_conv_shortcut",
+        "lora_unet_up_blocks_0_resnets_1_time_emb_proj",
+        "lora_unet_up_blocks_0_resnets_2_conv1",
+        "lora_unet_up_blocks_0_resnets_2_conv2",
+        "lora_unet_up_blocks_0_resnets_2_conv_shortcut",
+        "lora_unet_up_blocks_0_resnets_2_time_emb_proj",
+        "lora_unet_up_blocks_0_upsamplers_0_conv",
+        "lora_unet_up_blocks_1_attentions_0_proj_in",
+        "lora_unet_up_blocks_1_attentions_0_proj_out",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_1_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_1_attentions_1_proj_in",
+        "lora_unet_up_blocks_1_attentions_1_proj_out",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_1_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_1_attentions_2_proj_in",
+        "lora_unet_up_blocks_1_attentions_2_proj_out",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_1_attentions_2_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_1_resnets_0_conv1",
+        "lora_unet_up_blocks_1_resnets_0_conv2",
+        "lora_unet_up_blocks_1_resnets_0_conv_shortcut",
+        "lora_unet_up_blocks_1_resnets_0_time_emb_proj",
+        "lora_unet_up_blocks_1_resnets_1_conv1",
+        "lora_unet_up_blocks_1_resnets_1_conv2",
+        "lora_unet_up_blocks_1_resnets_1_conv_shortcut",
+        "lora_unet_up_blocks_1_resnets_1_time_emb_proj",
+        "lora_unet_up_blocks_1_resnets_2_conv1",
+        "lora_unet_up_blocks_1_resnets_2_conv2",
+        "lora_unet_up_blocks_1_resnets_2_conv_shortcut",
+        "lora_unet_up_blocks_1_resnets_2_time_emb_proj",
+        "lora_unet_up_blocks_1_upsamplers_0_conv",
+        "lora_unet_up_blocks_2_attentions_0_proj_in",
+        "lora_unet_up_blocks_2_attentions_0_proj_out",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_2_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_2_attentions_1_proj_in",
+        "lora_unet_up_blocks_2_attentions_1_proj_out",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_2_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_2_attentions_2_proj_in",
+        "lora_unet_up_blocks_2_attentions_2_proj_out",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_2_attentions_2_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_2_resnets_0_conv1",
+        "lora_unet_up_blocks_2_resnets_0_conv2",
+        "lora_unet_up_blocks_2_resnets_0_conv_shortcut",
+        "lora_unet_up_blocks_2_resnets_0_time_emb_proj",
+        "lora_unet_up_blocks_2_resnets_1_conv1",
+        "lora_unet_up_blocks_2_resnets_1_conv2",
+        "lora_unet_up_blocks_2_resnets_1_conv_shortcut",
+        "lora_unet_up_blocks_2_resnets_1_time_emb_proj",
+        "lora_unet_up_blocks_2_resnets_2_conv1",
+        "lora_unet_up_blocks_2_resnets_2_conv2",
+        "lora_unet_up_blocks_2_resnets_2_conv_shortcut",
+        "lora_unet_up_blocks_2_resnets_2_time_emb_proj",
+        "lora_unet_up_blocks_2_upsamplers_0_conv",
+        "lora_unet_up_blocks_3_attentions_0_proj_in",
+        "lora_unet_up_blocks_3_attentions_0_proj_out",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_3_attentions_0_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_3_attentions_1_proj_in",
+        "lora_unet_up_blocks_3_attentions_1_proj_out",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_3_attentions_1_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_3_attentions_2_proj_in",
+        "lora_unet_up_blocks_3_attentions_2_proj_out",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn1_to_k",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn1_to_out_0",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn1_to_q",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn1_to_v",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn2_to_k",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn2_to_out_0",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn2_to_q",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_attn2_to_v",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_ff_net_0_proj",
+        "lora_unet_up_blocks_3_attentions_2_transformer_blocks_0_ff_net_2",
+        "lora_unet_up_blocks_3_resnets_0_conv1",
+        "lora_unet_up_blocks_3_resnets_0_conv2",
+        "lora_unet_up_blocks_3_resnets_0_conv_shortcut",
+        "lora_unet_up_blocks_3_resnets_0_time_emb_proj",
+        "lora_unet_up_blocks_3_resnets_1_conv1",
+        "lora_unet_up_blocks_3_resnets_1_conv2",
+        "lora_unet_up_blocks_3_resnets_1_conv_shortcut",
+        "lora_unet_up_blocks_3_resnets_1_time_emb_proj",
+        "lora_unet_up_blocks_3_resnets_2_conv1",
+        "lora_unet_up_blocks_3_resnets_2_conv2",
+        "lora_unet_up_blocks_3_resnets_2_conv_shortcut",
+        "lora_unet_up_blocks_3_resnets_2_time_emb_proj"
+      ],
+      "lora_B_max_abs": 0.043426513671875
+    }
+  },
+  "variants": {
+    "base_sd_lcm_sched_no_lora": {
+      "n_lora_layers_before_fuse": 0,
+      "log_records": [
+        "WARNING: Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..\nWill try to load from local cache."
+      ],
+      "pixel_std": {
+        "f01": 37.25324326647503,
+        "f05": 34.529100514737905,
+        "n01": 17.351285187574444
+      },
+      "has_nan_or_blank": false
+    },
+    "ours_smoke30": {
+      "n_lora_layers_before_fuse": 278,
+      "log_records": [
+        "WARNING: Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..\nWill try to load from local cache."
+      ],
+      "pixel_std": {
+        "f01": 61.724227531166775,
+        "f05": 60.438230564566034,
+        "n01": 38.30021932000964
+      },
+      "has_nan_or_blank": false,
+      "mean_abs_pixel_diff_vs_base": {
+        "f01": 42.83080164591471,
+        "f05": 52.03280893961588,
+        "n01": 23.950327555338543
+      },
+      "mean_abs_pixel_diff_vs_official": {
+        "f01": 40.3507334391276,
+        "f05": 34.55931727091471,
+        "n01": 43.218247731526695
+      }
+    },
+    "official": {
+      "n_lora_layers_before_fuse": 278,
+      "log_records": [
+        "WARNING: Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..\nWill try to load from local cache."
+      ],
+      "pixel_std": {
+        "f01": 67.47898342948935,
+        "f05": 61.806677200115416,
+        "n01": 69.06835728764567
+      },
+      "has_nan_or_blank": false,
+      "mean_abs_pixel_diff_vs_base": {
+        "f01": 47.654440561930336,
+        "f05": 46.31704076131185,
+        "n01": 54.412960052490234
+      }
+    }
+  }
+}
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-17T18:35:07+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-md1iMNwCkGVHPLJgyjVfVV

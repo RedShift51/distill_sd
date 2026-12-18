@@ -1,0 +1,1135 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-7JS5HIqVBEfw4QBs4H9UNX
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function lora_loadcheck.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $4.12 (budget $15, warn at $10). Expected for this call: ~17 configs, ~15-20 min A100, ~$0.6-0.8
+20:00:22 INFO run s2 on NVIDIA A100-SXM4-40GB | versions {'torch': '2.5.1', 'diffusers': '0.31.0', 'transformers': '4.46.3', 'peft': '0.13.2', 'accelerate': '1.1.1', 'numpy': '1.26.4', 'lpips': '0.1.4', 'insightface': '0.7.3', 'onnxruntime': '1.19.2', 'huggingface_hub': '0.26.2'}
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.57it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:04<00:02,  1.29s/it]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:06<00:01,  1.37s/it]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:06<00:00,  1.10s/it]
+20:00:33 INFO loaded teacher pipeline in 11.8s
+20:00:33 INFO generate teacher_dpm50: 60/60 missing (steps=50 guidance=7.5 sampler=dpmpp)
+20:00:36 INFO generate teacher_dpm50 f01 seed=1000 -> 2.72s
+20:00:38 INFO generate teacher_dpm50 f02 seed=1001 -> 1.77s
+20:00:40 INFO generate teacher_dpm50 f03 seed=1002 -> 1.77s
+20:00:41 INFO generate teacher_dpm50 f04 seed=1003 -> 1.74s
+20:00:43 INFO generate teacher_dpm50 f05 seed=1004 -> 1.75s
+20:00:45 INFO generate teacher_dpm50 f06 seed=1005 -> 1.73s
+20:00:47 INFO generate teacher_dpm50 f07 seed=1006 -> 1.76s
+20:00:49 INFO generate teacher_dpm50 f08 seed=1007 -> 1.81s
+20:00:50 INFO generate teacher_dpm50 f09 seed=1008 -> 1.78s
+20:00:52 INFO generate teacher_dpm50 f10 seed=1009 -> 1.75s
+20:00:54 INFO generate teacher_dpm50 f11 seed=1010 -> 1.73s
+20:00:56 INFO generate teacher_dpm50 f12 seed=1011 -> 1.74s
+20:00:57 INFO generate teacher_dpm50 f13 seed=1012 -> 1.78s
+20:00:59 INFO generate teacher_dpm50 f14 seed=1013 -> 1.76s
+20:01:01 INFO generate teacher_dpm50 f15 seed=1014 -> 1.76s
+20:01:03 INFO generate teacher_dpm50 f16 seed=1015 -> 1.91s
+20:01:05 INFO generate teacher_dpm50 f17 seed=1016 -> 2.11s
+20:01:07 INFO generate teacher_dpm50 f18 seed=1017 -> 1.96s
+20:01:09 INFO generate teacher_dpm50 f19 seed=1018 -> 1.91s
+20:01:11 INFO generate teacher_dpm50 f20 seed=1019 -> 2.00s
+20:01:13 INFO generate teacher_dpm50 f21 seed=1020 -> 1.99s
+20:01:15 INFO generate teacher_dpm50 f22 seed=1021 -> 1.91s
+20:01:17 INFO generate teacher_dpm50 f23 seed=1022 -> 1.89s
+20:01:18 INFO generate teacher_dpm50 f24 seed=1023 -> 1.92s
+20:01:20 INFO generate teacher_dpm50 f25 seed=1024 -> 1.87s
+20:01:22 INFO generate teacher_dpm50 f26 seed=1025 -> 1.79s
+20:01:24 INFO generate teacher_dpm50 f27 seed=1026 -> 1.77s
+20:01:26 INFO generate teacher_dpm50 f28 seed=1027 -> 1.84s
+20:01:28 INFO generate teacher_dpm50 f29 seed=1028 -> 1.96s
+20:01:30 INFO generate teacher_dpm50 f30 seed=1029 -> 1.91s
+20:01:31 INFO generate teacher_dpm50 n01 seed=1030 -> 1.79s
+20:01:33 INFO generate teacher_dpm50 n02 seed=1031 -> 1.80s
+20:01:35 INFO generate teacher_dpm50 n03 seed=1032 -> 1.78s
+20:01:37 INFO generate teacher_dpm50 n04 seed=1033 -> 1.77s
+20:01:38 INFO generate teacher_dpm50 n05 seed=1034 -> 1.76s
+20:01:40 INFO generate teacher_dpm50 n06 seed=1035 -> 1.77s
+20:01:42 INFO generate teacher_dpm50 n07 seed=1036 -> 1.78s
+20:01:44 INFO generate teacher_dpm50 n08 seed=1037 -> 1.76s
+20:01:46 INFO generate teacher_dpm50 n09 seed=1038 -> 1.75s
+20:01:47 INFO generate teacher_dpm50 n10 seed=1039 -> 1.76s
+20:01:49 INFO generate teacher_dpm50 n11 seed=1040 -> 1.78s
+20:01:51 INFO generate teacher_dpm50 n12 seed=1041 -> 1.79s
+20:01:53 INFO generate teacher_dpm50 n13 seed=1042 -> 1.80s
+20:01:54 INFO generate teacher_dpm50 n14 seed=1043 -> 1.82s
+20:01:56 INFO generate teacher_dpm50 n15 seed=1044 -> 1.82s
+20:01:58 INFO generate teacher_dpm50 n16 seed=1045 -> 1.78s
+20:02:00 INFO generate teacher_dpm50 n17 seed=1046 -> 1.77s
+20:02:02 INFO generate teacher_dpm50 n18 seed=1047 -> 1.78s
+20:02:03 INFO generate teacher_dpm50 n19 seed=1048 -> 1.81s
+20:02:05 INFO generate teacher_dpm50 n20 seed=1049 -> 1.83s
+20:02:07 INFO generate teacher_dpm50 n21 seed=1050 -> 1.81s
+20:02:09 INFO generate teacher_dpm50 n22 seed=1051 -> 1.89s
+20:02:11 INFO generate teacher_dpm50 n23 seed=1052 -> 1.77s
+20:02:13 INFO generate teacher_dpm50 n24 seed=1053 -> 1.78s
+20:02:14 INFO generate teacher_dpm50 n25 seed=1054 -> 1.79s
+20:02:16 INFO generate teacher_dpm50 n26 seed=1055 -> 1.77s
+20:02:18 INFO generate teacher_dpm50 n27 seed=1056 -> 1.78s
+20:02:20 INFO generate teacher_dpm50 n28 seed=1057 -> 1.75s
+20:02:21 INFO generate teacher_dpm50 n29 seed=1058 -> 1.78s
+20:02:23 INFO generate teacher_dpm50 n30 seed=1059 -> 1.79s
+20:02:23 INFO generate teacher_dpm50: done in 109.7s
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  17%|█▋        | 1/6 [00:00<00:00,  9.58it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  5.53it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.58it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.49it/s]
+20:02:28 INFO loaded student pipeline lcm_lora_official (lora=latent-consistency/lcm-lora-sdv1-5 rev=cf2fced511dbe7e26c8d1d397e728fbab875db4b) in 3.6s
+20:02:28 INFO generate lcm_official_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:02:28 INFO generate lcm_official_s1 f01 seed=1000 -> 0.27s
+20:02:28 INFO generate lcm_official_s1 f02 seed=1001 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f03 seed=1002 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f04 seed=1003 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f05 seed=1004 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f06 seed=1005 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f07 seed=1006 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f08 seed=1007 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f09 seed=1008 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f10 seed=1009 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f11 seed=1010 -> 0.11s
+20:02:29 INFO generate lcm_official_s1 f12 seed=1011 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f13 seed=1012 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f14 seed=1013 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f15 seed=1014 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f16 seed=1015 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f17 seed=1016 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f18 seed=1017 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f19 seed=1018 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f20 seed=1019 -> 0.14s
+20:02:30 INFO generate lcm_official_s1 f21 seed=1020 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f22 seed=1021 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f23 seed=1022 -> 0.11s
+20:02:31 INFO generate lcm_official_s1 f24 seed=1023 -> 0.14s
+20:02:31 INFO generate lcm_official_s1 f25 seed=1024 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f26 seed=1025 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f27 seed=1026 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f28 seed=1027 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f29 seed=1028 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f30 seed=1029 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 n01 seed=1030 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 n02 seed=1031 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n03 seed=1032 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n04 seed=1033 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n05 seed=1034 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n06 seed=1035 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n07 seed=1036 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n08 seed=1037 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n09 seed=1038 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n10 seed=1039 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n11 seed=1040 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n12 seed=1041 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n13 seed=1042 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n14 seed=1043 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n15 seed=1044 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n16 seed=1045 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n17 seed=1046 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n18 seed=1047 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n19 seed=1048 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n20 seed=1049 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n21 seed=1050 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n22 seed=1051 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n23 seed=1052 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n24 seed=1053 -> 0.13s
+20:02:34 INFO generate lcm_official_s1 n25 seed=1054 -> 0.13s
+20:02:34 INFO generate lcm_official_s1 n26 seed=1055 -> 0.13s
+20:02:35 INFO generate lcm_official_s1 n27 seed=1056 -> 0.12s
+20:02:35 INFO generate lcm_official_s1 n28 seed=1057 -> 0.12s
+20:02:35 INFO generate lcm_official_s1 n29 seed=1058 -> 0.13s
+20:02:35 INFO generate lcm_official_s1 n30 seed=1059 -> 0.12s
+20:02:35 INFO generate lcm_official_s1: done in 7.4s
+20:02:36 INFO generate lcm_official_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:02:36 INFO generate lcm_official_s2 f01 seed=1000 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f02 seed=1001 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f03 seed=1002 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f04 seed=1003 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f05 seed=1004 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f06 seed=1005 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f07 seed=1006 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f08 seed=1007 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f09 seed=1008 -> 0.16s
+20:02:37 INFO generate lcm_official_s2 f10 seed=1009 -> 0.16s
+20:02:37 INFO generate lcm_official_s2 f11 seed=1010 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f12 seed=1011 -> 0.15s
+20:02:38 INFO generate lcm_official_s2 f13 seed=1012 -> 0.15s
+20:02:38 INFO generate lcm_official_s2 f14 seed=1013 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f15 seed=1014 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f16 seed=1015 -> 0.17s
+20:02:38 INFO generate lcm_official_s2 f17 seed=1016 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f18 seed=1017 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f19 seed=1018 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f20 seed=1019 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f21 seed=1020 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f22 seed=1021 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f23 seed=1022 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f24 seed=1023 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f25 seed=1024 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f26 seed=1025 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f27 seed=1026 -> 0.16s
+20:02:40 INFO generate lcm_official_s2 f28 seed=1027 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f29 seed=1028 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f30 seed=1029 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n01 seed=1030 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n02 seed=1031 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n03 seed=1032 -> 0.16s
+20:02:41 INFO generate lcm_official_s2 n04 seed=1033 -> 0.16s
+20:02:41 INFO generate lcm_official_s2 n05 seed=1034 -> 0.17s
+20:02:41 INFO generate lcm_official_s2 n06 seed=1035 -> 0.17s
+20:02:42 INFO generate lcm_official_s2 n07 seed=1036 -> 0.17s
+20:02:42 INFO generate lcm_official_s2 n08 seed=1037 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n09 seed=1038 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n10 seed=1039 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n11 seed=1040 -> 0.15s
+20:02:42 INFO generate lcm_official_s2 n12 seed=1041 -> 0.15s
+20:02:42 INFO generate lcm_official_s2 n13 seed=1042 -> 0.16s
+20:02:43 INFO generate lcm_official_s2 n14 seed=1043 -> 0.16s
+20:02:43 INFO generate lcm_official_s2 n15 seed=1044 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n16 seed=1045 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n17 seed=1046 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n18 seed=1047 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n19 seed=1048 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n20 seed=1049 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n21 seed=1050 -> 0.15s
+20:02:44 INFO generate lcm_official_s2 n22 seed=1051 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n23 seed=1052 -> 0.15s
+20:02:44 INFO generate lcm_official_s2 n24 seed=1053 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n25 seed=1054 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n26 seed=1055 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n27 seed=1056 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n28 seed=1057 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n29 seed=1058 -> 0.18s
+20:02:45 INFO generate lcm_official_s2 n30 seed=1059 -> 0.18s
+20:02:45 INFO generate lcm_official_s2: done in 9.4s
+20:02:46 INFO generate lcm_official_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:02:46 INFO generate lcm_official_s4 f01 seed=1000 -> 0.23s
+20:02:46 INFO generate lcm_official_s4 f02 seed=1001 -> 0.23s
+20:02:46 INFO generate lcm_official_s4 f03 seed=1002 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f04 seed=1003 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f05 seed=1004 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f06 seed=1005 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f07 seed=1006 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f08 seed=1007 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f09 seed=1008 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f10 seed=1009 -> 0.22s
+20:02:48 INFO generate lcm_official_s4 f11 seed=1010 -> 0.22s
+20:02:48 INFO generate lcm_official_s4 f12 seed=1011 -> 0.22s
+20:02:49 INFO generate lcm_official_s4 f13 seed=1012 -> 0.22s
+20:02:49 INFO generate lcm_official_s4 f14 seed=1013 -> 0.27s
+20:02:49 INFO generate lcm_official_s4 f15 seed=1014 -> 0.27s
+20:02:50 INFO generate lcm_official_s4 f16 seed=1015 -> 0.27s
+20:02:50 INFO generate lcm_official_s4 f17 seed=1016 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f18 seed=1017 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f19 seed=1018 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f20 seed=1019 -> 0.23s
+20:02:51 INFO generate lcm_official_s4 f21 seed=1020 -> 0.23s
+20:02:51 INFO generate lcm_official_s4 f22 seed=1021 -> 0.22s
+20:02:51 INFO generate lcm_official_s4 f23 seed=1022 -> 0.22s
+20:02:51 INFO generate lcm_official_s4 f24 seed=1023 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f25 seed=1024 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f26 seed=1025 -> 0.24s
+20:02:52 INFO generate lcm_official_s4 f27 seed=1026 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f28 seed=1027 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f29 seed=1028 -> 0.23s
+20:02:53 INFO generate lcm_official_s4 f30 seed=1029 -> 0.22s
+20:02:53 INFO generate lcm_official_s4 n01 seed=1030 -> 0.22s
+20:02:53 INFO generate lcm_official_s4 n02 seed=1031 -> 0.23s
+20:02:53 INFO generate lcm_official_s4 n03 seed=1032 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n04 seed=1033 -> 0.22s
+20:02:54 INFO generate lcm_official_s4 n05 seed=1034 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n06 seed=1035 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n07 seed=1036 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n08 seed=1037 -> 0.22s
+20:02:55 INFO generate lcm_official_s4 n09 seed=1038 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n10 seed=1039 -> 0.22s
+20:02:55 INFO generate lcm_official_s4 n11 seed=1040 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n12 seed=1041 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n13 seed=1042 -> 0.25s
+20:02:56 INFO generate lcm_official_s4 n14 seed=1043 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n15 seed=1044 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n16 seed=1045 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n17 seed=1046 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n18 seed=1047 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n19 seed=1048 -> 0.23s
+20:02:57 INFO generate lcm_official_s4 n20 seed=1049 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n21 seed=1050 -> 0.22s
+20:02:58 INFO generate lcm_official_s4 n22 seed=1051 -> 0.22s
+20:02:58 INFO generate lcm_official_s4 n23 seed=1052 -> 0.23s
+20:02:58 INFO generate lcm_official_s4 n24 seed=1053 -> 0.23s
+20:02:58 INFO generate lcm_official_s4 n25 seed=1054 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n26 seed=1055 -> 0.22s
+20:02:59 INFO generate lcm_official_s4 n27 seed=1056 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n28 seed=1057 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n29 seed=1058 -> 0.23s
+20:03:00 INFO generate lcm_official_s4 n30 seed=1059 -> 0.23s
+20:03:00 INFO generate lcm_official_s4: done in 13.8s
+20:03:00 INFO generate lcm_official_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:03:01 INFO generate lcm_official_s8 f01 seed=1000 -> 0.36s
+20:03:01 INFO generate lcm_official_s8 f02 seed=1001 -> 0.36s
+20:03:01 INFO generate lcm_official_s8 f03 seed=1002 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f04 seed=1003 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f05 seed=1004 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f06 seed=1005 -> 0.36s
+20:03:03 INFO generate lcm_official_s8 f07 seed=1006 -> 0.37s
+20:03:03 INFO generate lcm_official_s8 f08 seed=1007 -> 0.37s
+20:03:03 INFO generate lcm_official_s8 f09 seed=1008 -> 0.37s
+20:03:04 INFO generate lcm_official_s8 f10 seed=1009 -> 0.38s
+20:03:04 INFO generate lcm_official_s8 f11 seed=1010 -> 0.37s
+20:03:05 INFO generate lcm_official_s8 f12 seed=1011 -> 0.37s
+20:03:05 INFO generate lcm_official_s8 f13 seed=1012 -> 0.39s
+20:03:05 INFO generate lcm_official_s8 f14 seed=1013 -> 0.38s
+20:03:06 INFO generate lcm_official_s8 f15 seed=1014 -> 0.37s
+20:03:06 INFO generate lcm_official_s8 f16 seed=1015 -> 0.37s
+20:03:06 INFO generate lcm_official_s8 f17 seed=1016 -> 0.37s
+20:03:07 INFO generate lcm_official_s8 f18 seed=1017 -> 0.37s
+20:03:07 INFO generate lcm_official_s8 f19 seed=1018 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f20 seed=1019 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f21 seed=1020 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f22 seed=1021 -> 0.38s
+20:03:09 INFO generate lcm_official_s8 f23 seed=1022 -> 0.37s
+20:03:09 INFO generate lcm_official_s8 f24 seed=1023 -> 0.37s
+20:03:09 INFO generate lcm_official_s8 f25 seed=1024 -> 0.37s
+20:03:10 INFO generate lcm_official_s8 f26 seed=1025 -> 0.38s
+20:03:10 INFO generate lcm_official_s8 f27 seed=1026 -> 0.38s
+20:03:11 INFO generate lcm_official_s8 f28 seed=1027 -> 0.37s
+20:03:11 INFO generate lcm_official_s8 f29 seed=1028 -> 0.37s
+20:03:11 INFO generate lcm_official_s8 f30 seed=1029 -> 0.37s
+20:03:12 INFO generate lcm_official_s8 n01 seed=1030 -> 0.38s
+20:03:12 INFO generate lcm_official_s8 n02 seed=1031 -> 0.37s
+20:03:12 INFO generate lcm_official_s8 n03 seed=1032 -> 0.38s
+20:03:13 INFO generate lcm_official_s8 n04 seed=1033 -> 0.36s
+20:03:13 INFO generate lcm_official_s8 n05 seed=1034 -> 0.38s
+20:03:14 INFO generate lcm_official_s8 n06 seed=1035 -> 0.37s
+20:03:14 INFO generate lcm_official_s8 n07 seed=1036 -> 0.36s
+20:03:14 INFO generate lcm_official_s8 n08 seed=1037 -> 0.37s
+20:03:15 INFO generate lcm_official_s8 n09 seed=1038 -> 0.37s
+20:03:15 INFO generate lcm_official_s8 n10 seed=1039 -> 0.36s
+20:03:15 INFO generate lcm_official_s8 n11 seed=1040 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n12 seed=1041 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n13 seed=1042 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n14 seed=1043 -> 0.37s
+20:03:17 INFO generate lcm_official_s8 n15 seed=1044 -> 0.36s
+20:03:17 INFO generate lcm_official_s8 n16 seed=1045 -> 0.35s
+20:03:18 INFO generate lcm_official_s8 n17 seed=1046 -> 0.36s
+20:03:18 INFO generate lcm_official_s8 n18 seed=1047 -> 0.36s
+20:03:18 INFO generate lcm_official_s8 n19 seed=1048 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n20 seed=1049 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n21 seed=1050 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n22 seed=1051 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n23 seed=1052 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n24 seed=1053 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n25 seed=1054 -> 0.38s
+20:03:21 INFO generate lcm_official_s8 n26 seed=1055 -> 0.37s
+20:03:21 INFO generate lcm_official_s8 n27 seed=1056 -> 0.37s
+20:03:22 INFO generate lcm_official_s8 n28 seed=1057 -> 0.37s
+20:03:22 INFO generate lcm_official_s8 n29 seed=1058 -> 0.38s
+20:03:22 INFO generate lcm_official_s8 n30 seed=1059 -> 0.37s
+20:03:22 INFO generate lcm_official_s8: done in 22.2s
+20:03:23 INFO generate lcm_official_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:03:24 INFO generate lcm_official_s16 f01 seed=1000 -> 0.64s
+20:03:24 INFO generate lcm_official_s16 f02 seed=1001 -> 0.65s
+20:03:25 INFO generate lcm_official_s16 f03 seed=1002 -> 0.65s
+20:03:26 INFO generate lcm_official_s16 f04 seed=1003 -> 0.65s
+20:03:26 INFO generate lcm_official_s16 f05 seed=1004 -> 0.66s
+20:03:27 INFO generate lcm_official_s16 f06 seed=1005 -> 0.65s
+20:03:28 INFO generate lcm_official_s16 f07 seed=1006 -> 0.66s
+20:03:28 INFO generate lcm_official_s16 f08 seed=1007 -> 0.66s
+20:03:29 INFO generate lcm_official_s16 f09 seed=1008 -> 0.66s
+20:03:30 INFO generate lcm_official_s16 f10 seed=1009 -> 0.67s
+20:03:30 INFO generate lcm_official_s16 f11 seed=1010 -> 0.66s
+20:03:31 INFO generate lcm_official_s16 f12 seed=1011 -> 0.65s
+20:03:32 INFO generate lcm_official_s16 f13 seed=1012 -> 0.65s
+20:03:32 INFO generate lcm_official_s16 f14 seed=1013 -> 0.64s
+20:03:33 INFO generate lcm_official_s16 f15 seed=1014 -> 0.65s
+20:03:34 INFO generate lcm_official_s16 f16 seed=1015 -> 0.65s
+20:03:34 INFO generate lcm_official_s16 f17 seed=1016 -> 0.65s
+20:03:35 INFO generate lcm_official_s16 f18 seed=1017 -> 0.64s
+20:03:35 INFO generate lcm_official_s16 f19 seed=1018 -> 0.65s
+20:03:36 INFO generate lcm_official_s16 f20 seed=1019 -> 0.65s
+20:03:37 INFO generate lcm_official_s16 f21 seed=1020 -> 0.65s
+20:03:37 INFO generate lcm_official_s16 f22 seed=1021 -> 0.65s
+20:03:38 INFO generate lcm_official_s16 f23 seed=1022 -> 0.65s
+20:03:39 INFO generate lcm_official_s16 f24 seed=1023 -> 0.66s
+20:03:39 INFO generate lcm_official_s16 f25 seed=1024 -> 0.65s
+20:03:40 INFO generate lcm_official_s16 f26 seed=1025 -> 0.65s
+20:03:41 INFO generate lcm_official_s16 f27 seed=1026 -> 0.66s
+20:03:41 INFO generate lcm_official_s16 f28 seed=1027 -> 0.64s
+20:03:42 INFO generate lcm_official_s16 f29 seed=1028 -> 0.65s
+20:03:43 INFO generate lcm_official_s16 f30 seed=1029 -> 0.65s
+20:03:43 INFO generate lcm_official_s16 n01 seed=1030 -> 0.66s
+20:03:44 INFO generate lcm_official_s16 n02 seed=1031 -> 0.66s
+20:03:45 INFO generate lcm_official_s16 n03 seed=1032 -> 0.66s
+20:03:45 INFO generate lcm_official_s16 n04 seed=1033 -> 0.65s
+20:03:46 INFO generate lcm_official_s16 n05 seed=1034 -> 0.66s
+20:03:47 INFO generate lcm_official_s16 n06 seed=1035 -> 0.65s
+20:03:47 INFO generate lcm_official_s16 n07 seed=1036 -> 0.65s
+20:03:48 INFO generate lcm_official_s16 n08 seed=1037 -> 0.66s
+20:03:49 INFO generate lcm_official_s16 n09 seed=1038 -> 0.65s
+20:03:49 INFO generate lcm_official_s16 n10 seed=1039 -> 0.64s
+20:03:50 INFO generate lcm_official_s16 n11 seed=1040 -> 0.64s
+20:03:50 INFO generate lcm_official_s16 n12 seed=1041 -> 0.65s
+20:03:51 INFO generate lcm_official_s16 n13 seed=1042 -> 0.66s
+20:03:52 INFO generate lcm_official_s16 n14 seed=1043 -> 0.66s
+20:03:52 INFO generate lcm_official_s16 n15 seed=1044 -> 0.65s
+20:03:53 INFO generate lcm_official_s16 n16 seed=1045 -> 0.66s
+20:03:54 INFO generate lcm_official_s16 n17 seed=1046 -> 0.65s
+20:03:54 INFO generate lcm_official_s16 n18 seed=1047 -> 0.65s
+20:03:55 INFO generate lcm_official_s16 n19 seed=1048 -> 0.66s
+20:03:56 INFO generate lcm_official_s16 n20 seed=1049 -> 0.65s
+20:03:56 INFO generate lcm_official_s16 n21 seed=1050 -> 0.66s
+20:03:57 INFO generate lcm_official_s16 n22 seed=1051 -> 0.65s
+20:03:58 INFO generate lcm_official_s16 n23 seed=1052 -> 0.64s
+20:03:58 INFO generate lcm_official_s16 n24 seed=1053 -> 0.65s
+20:03:59 INFO generate lcm_official_s16 n25 seed=1054 -> 0.64s
+20:04:00 INFO generate lcm_official_s16 n26 seed=1055 -> 0.65s
+20:04:00 INFO generate lcm_official_s16 n27 seed=1056 -> 0.64s
+20:04:01 INFO generate lcm_official_s16 n28 seed=1057 -> 0.64s
+20:04:02 INFO generate lcm_official_s16 n29 seed=1058 -> 0.65s
+20:04:02 INFO generate lcm_official_s16 n30 seed=1059 -> 0.66s
+20:04:02 INFO generate lcm_official_s16: done in 39.1s
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  7.39it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  5.90it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.89it/s]
+20:04:07 INFO loaded student pipeline lcm_lora_ours_portrait (lora=/vol/ckpt/portrait/final rev=None) in 4.3s
+20:04:07 INFO generate lcm_ours_portrait_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:04:07 INFO generate lcm_ours_portrait_s1 f01 seed=1000 -> 0.13s
+20:04:07 INFO generate lcm_ours_portrait_s1 f02 seed=1001 -> 0.12s
+20:04:07 INFO generate lcm_ours_portrait_s1 f03 seed=1002 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f04 seed=1003 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f05 seed=1004 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f06 seed=1005 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f07 seed=1006 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f08 seed=1007 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f09 seed=1008 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f10 seed=1009 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f11 seed=1010 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f12 seed=1011 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f13 seed=1012 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f14 seed=1013 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f15 seed=1014 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f16 seed=1015 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f17 seed=1016 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f18 seed=1017 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f19 seed=1018 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f20 seed=1019 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f21 seed=1020 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f22 seed=1021 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f23 seed=1022 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f24 seed=1023 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f25 seed=1024 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f26 seed=1025 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f27 seed=1026 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f28 seed=1027 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 f29 seed=1028 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 f30 seed=1029 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n01 seed=1030 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n02 seed=1031 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n03 seed=1032 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n04 seed=1033 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n05 seed=1034 -> 0.13s
+20:04:11 INFO generate lcm_ours_portrait_s1 n06 seed=1035 -> 0.13s
+20:04:12 INFO generate lcm_ours_portrait_s1 n07 seed=1036 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n08 seed=1037 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n09 seed=1038 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n10 seed=1039 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n11 seed=1040 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n12 seed=1041 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n13 seed=1042 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n14 seed=1043 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n15 seed=1044 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n16 seed=1045 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n17 seed=1046 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n18 seed=1047 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n19 seed=1048 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n20 seed=1049 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n21 seed=1050 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n22 seed=1051 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n23 seed=1052 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n24 seed=1053 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n25 seed=1054 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n26 seed=1055 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n27 seed=1056 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n28 seed=1057 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n29 seed=1058 -> 0.14s
+20:04:14 INFO generate lcm_ours_portrait_s1 n30 seed=1059 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1: done in 7.3s
+20:04:16 INFO generate lcm_ours_portrait_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:04:16 INFO generate lcm_ours_portrait_s2 f01 seed=1000 -> 0.17s
+20:04:16 INFO generate lcm_ours_portrait_s2 f02 seed=1001 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f03 seed=1002 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f04 seed=1003 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f05 seed=1004 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f06 seed=1005 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f07 seed=1006 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f08 seed=1007 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f09 seed=1008 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f10 seed=1009 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f11 seed=1010 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f12 seed=1011 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f13 seed=1012 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f14 seed=1013 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f15 seed=1014 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f16 seed=1015 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f17 seed=1016 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f18 seed=1017 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f19 seed=1018 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f20 seed=1019 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f21 seed=1020 -> 0.15s
+20:04:20 INFO generate lcm_ours_portrait_s2 f22 seed=1021 -> 0.15s
+20:04:20 INFO generate lcm_ours_portrait_s2 f23 seed=1022 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f24 seed=1023 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f25 seed=1024 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f26 seed=1025 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f27 seed=1026 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f28 seed=1027 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 f29 seed=1028 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 f30 seed=1029 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 n01 seed=1030 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 n02 seed=1031 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 n03 seed=1032 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 n04 seed=1033 -> 0.15s
+20:04:22 INFO generate lcm_ours_portrait_s2 n05 seed=1034 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n06 seed=1035 -> 0.17s
+20:04:22 INFO generate lcm_ours_portrait_s2 n07 seed=1036 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n08 seed=1037 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n09 seed=1038 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n10 seed=1039 -> 0.16s
+20:04:23 INFO generate lcm_ours_portrait_s2 n11 seed=1040 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n12 seed=1041 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n13 seed=1042 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n14 seed=1043 -> 0.16s
+20:04:23 INFO generate lcm_ours_portrait_s2 n15 seed=1044 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n16 seed=1045 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n17 seed=1046 -> 0.15s
+20:04:24 INFO generate lcm_ours_portrait_s2 n18 seed=1047 -> 0.15s
+20:04:24 INFO generate lcm_ours_portrait_s2 n19 seed=1048 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n20 seed=1049 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n21 seed=1050 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n22 seed=1051 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n23 seed=1052 -> 0.17s
+20:04:25 INFO generate lcm_ours_portrait_s2 n24 seed=1053 -> 0.17s
+20:04:25 INFO generate lcm_ours_portrait_s2 n25 seed=1054 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n26 seed=1055 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n27 seed=1056 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n28 seed=1057 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n29 seed=1058 -> 0.16s
+20:04:26 INFO generate lcm_ours_portrait_s2 n30 seed=1059 -> 0.15s
+20:04:26 INFO generate lcm_ours_portrait_s2: done in 9.5s
+20:04:27 INFO generate lcm_ours_portrait_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:04:27 INFO generate lcm_ours_portrait_s4 f01 seed=1000 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f02 seed=1001 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f03 seed=1002 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f04 seed=1003 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f05 seed=1004 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f06 seed=1005 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f07 seed=1006 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f08 seed=1007 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f09 seed=1008 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f10 seed=1009 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f11 seed=1010 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f12 seed=1011 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f13 seed=1012 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f14 seed=1013 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f15 seed=1014 -> 0.23s
+20:04:31 INFO generate lcm_ours_portrait_s4 f16 seed=1015 -> 0.22s
+20:04:31 INFO generate lcm_ours_portrait_s4 f17 seed=1016 -> 0.22s
+20:04:31 INFO generate lcm_ours_portrait_s4 f18 seed=1017 -> 0.23s
+20:04:31 INFO generate lcm_ours_portrait_s4 f19 seed=1018 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f20 seed=1019 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f21 seed=1020 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f22 seed=1021 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f23 seed=1022 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f24 seed=1023 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f25 seed=1024 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f26 seed=1025 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f27 seed=1026 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f28 seed=1027 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 f29 seed=1028 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 f30 seed=1029 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 n01 seed=1030 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 n02 seed=1031 -> 0.22s
+20:04:35 INFO generate lcm_ours_portrait_s4 n03 seed=1032 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n04 seed=1033 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n05 seed=1034 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n06 seed=1035 -> 0.24s
+20:04:36 INFO generate lcm_ours_portrait_s4 n07 seed=1036 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n08 seed=1037 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n09 seed=1038 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n10 seed=1039 -> 0.24s
+20:04:36 INFO generate lcm_ours_portrait_s4 n11 seed=1040 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n12 seed=1041 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n13 seed=1042 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n14 seed=1043 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n15 seed=1044 -> 0.23s
+20:04:38 INFO generate lcm_ours_portrait_s4 n16 seed=1045 -> 0.22s
+20:04:38 INFO generate lcm_ours_portrait_s4 n17 seed=1046 -> 0.23s
+20:04:38 INFO generate lcm_ours_portrait_s4 n18 seed=1047 -> 0.22s
+20:04:38 INFO generate lcm_ours_portrait_s4 n19 seed=1048 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n20 seed=1049 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n21 seed=1050 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n22 seed=1051 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n23 seed=1052 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n24 seed=1053 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n25 seed=1054 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n26 seed=1055 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n27 seed=1056 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n28 seed=1057 -> 0.23s
+20:04:41 INFO generate lcm_ours_portrait_s4 n29 seed=1058 -> 0.24s
+20:04:41 INFO generate lcm_ours_portrait_s4 n30 seed=1059 -> 0.23s
+20:04:41 INFO generate lcm_ours_portrait_s4: done in 13.7s
+20:04:42 INFO generate lcm_ours_portrait_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:04:42 INFO generate lcm_ours_portrait_s8 f01 seed=1000 -> 0.37s
+20:04:43 INFO generate lcm_ours_portrait_s8 f02 seed=1001 -> 0.37s
+20:04:43 INFO generate lcm_ours_portrait_s8 f03 seed=1002 -> 0.38s
+20:04:43 INFO generate lcm_ours_portrait_s8 f04 seed=1003 -> 0.37s
+20:04:44 INFO generate lcm_ours_portrait_s8 f05 seed=1004 -> 0.37s
+20:04:44 INFO generate lcm_ours_portrait_s8 f06 seed=1005 -> 0.36s
+20:04:45 INFO generate lcm_ours_portrait_s8 f07 seed=1006 -> 0.37s
+20:04:45 INFO generate lcm_ours_portrait_s8 f08 seed=1007 -> 0.37s
+20:04:45 INFO generate lcm_ours_portrait_s8 f09 seed=1008 -> 0.36s
+20:04:46 INFO generate lcm_ours_portrait_s8 f10 seed=1009 -> 0.37s
+20:04:46 INFO generate lcm_ours_portrait_s8 f11 seed=1010 -> 0.37s
+20:04:46 INFO generate lcm_ours_portrait_s8 f12 seed=1011 -> 0.37s
+20:04:47 INFO generate lcm_ours_portrait_s8 f13 seed=1012 -> 0.37s
+20:04:47 INFO generate lcm_ours_portrait_s8 f14 seed=1013 -> 0.38s
+20:04:47 INFO generate lcm_ours_portrait_s8 f15 seed=1014 -> 0.38s
+20:04:48 INFO generate lcm_ours_portrait_s8 f16 seed=1015 -> 0.38s
+20:04:48 INFO generate lcm_ours_portrait_s8 f17 seed=1016 -> 0.37s
+20:04:49 INFO generate lcm_ours_portrait_s8 f18 seed=1017 -> 0.37s
+20:04:49 INFO generate lcm_ours_portrait_s8 f19 seed=1018 -> 0.38s
+20:04:49 INFO generate lcm_ours_portrait_s8 f20 seed=1019 -> 0.38s
+20:04:50 INFO generate lcm_ours_portrait_s8 f21 seed=1020 -> 0.38s
+20:04:50 INFO generate lcm_ours_portrait_s8 f22 seed=1021 -> 0.37s
+20:04:50 INFO generate lcm_ours_portrait_s8 f23 seed=1022 -> 0.38s
+20:04:51 INFO generate lcm_ours_portrait_s8 f24 seed=1023 -> 0.38s
+20:04:51 INFO generate lcm_ours_portrait_s8 f25 seed=1024 -> 0.37s
+20:04:52 INFO generate lcm_ours_portrait_s8 f26 seed=1025 -> 0.38s
+20:04:52 INFO generate lcm_ours_portrait_s8 f27 seed=1026 -> 0.38s
+20:04:52 INFO generate lcm_ours_portrait_s8 f28 seed=1027 -> 0.38s
+20:04:53 INFO generate lcm_ours_portrait_s8 f29 seed=1028 -> 0.37s
+20:04:53 INFO generate lcm_ours_portrait_s8 f30 seed=1029 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n01 seed=1030 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n02 seed=1031 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n03 seed=1032 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n04 seed=1033 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n05 seed=1034 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n06 seed=1035 -> 0.39s
+20:04:56 INFO generate lcm_ours_portrait_s8 n07 seed=1036 -> 0.37s
+20:04:56 INFO generate lcm_ours_portrait_s8 n08 seed=1037 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n09 seed=1038 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n10 seed=1039 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n11 seed=1040 -> 0.37s
+20:04:58 INFO generate lcm_ours_portrait_s8 n12 seed=1041 -> 0.37s
+20:04:58 INFO generate lcm_ours_portrait_s8 n13 seed=1042 -> 0.38s
+20:04:58 INFO generate lcm_ours_portrait_s8 n14 seed=1043 -> 0.38s
+20:04:59 INFO generate lcm_ours_portrait_s8 n15 seed=1044 -> 0.37s
+20:04:59 INFO generate lcm_ours_portrait_s8 n16 seed=1045 -> 0.38s
+20:05:00 INFO generate lcm_ours_portrait_s8 n17 seed=1046 -> 0.37s
+20:05:00 INFO generate lcm_ours_portrait_s8 n18 seed=1047 -> 0.37s
+20:05:00 INFO generate lcm_ours_portrait_s8 n19 seed=1048 -> 0.38s
+20:05:01 INFO generate lcm_ours_portrait_s8 n20 seed=1049 -> 0.39s
+20:05:01 INFO generate lcm_ours_portrait_s8 n21 seed=1050 -> 0.38s
+20:05:01 INFO generate lcm_ours_portrait_s8 n22 seed=1051 -> 0.38s
+20:05:02 INFO generate lcm_ours_portrait_s8 n23 seed=1052 -> 0.39s
+20:05:02 INFO generate lcm_ours_portrait_s8 n24 seed=1053 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n25 seed=1054 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n26 seed=1055 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n27 seed=1056 -> 0.36s
+20:05:04 INFO generate lcm_ours_portrait_s8 n28 seed=1057 -> 0.37s
+20:05:04 INFO generate lcm_ours_portrait_s8 n29 seed=1058 -> 0.37s
+20:05:04 INFO generate lcm_ours_portrait_s8 n30 seed=1059 -> 0.38s
+20:05:04 INFO generate lcm_ours_portrait_s8: done in 22.5s
+20:05:06 INFO generate lcm_ours_portrait_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:05:07 INFO generate lcm_ours_portrait_s16 f01 seed=1000 -> 0.66s
+20:05:08 INFO generate lcm_ours_portrait_s16 f02 seed=1001 -> 0.67s
+20:05:08 INFO generate lcm_ours_portrait_s16 f03 seed=1002 -> 0.66s
+20:05:09 INFO generate lcm_ours_portrait_s16 f04 seed=1003 -> 0.67s
+20:05:10 INFO generate lcm_ours_portrait_s16 f05 seed=1004 -> 0.67s
+20:05:10 INFO generate lcm_ours_portrait_s16 f06 seed=1005 -> 0.67s
+20:05:11 INFO generate lcm_ours_portrait_s16 f07 seed=1006 -> 0.66s
+20:05:12 INFO generate lcm_ours_portrait_s16 f08 seed=1007 -> 0.66s
+20:05:12 INFO generate lcm_ours_portrait_s16 f09 seed=1008 -> 0.66s
+20:05:13 INFO generate lcm_ours_portrait_s16 f10 seed=1009 -> 0.67s
+20:05:14 INFO generate lcm_ours_portrait_s16 f11 seed=1010 -> 0.65s
+20:05:14 INFO generate lcm_ours_portrait_s16 f12 seed=1011 -> 0.67s
+20:05:15 INFO generate lcm_ours_portrait_s16 f13 seed=1012 -> 0.67s
+20:05:16 INFO generate lcm_ours_portrait_s16 f14 seed=1013 -> 0.66s
+20:05:16 INFO generate lcm_ours_portrait_s16 f15 seed=1014 -> 0.67s
+20:05:17 INFO generate lcm_ours_portrait_s16 f16 seed=1015 -> 0.67s
+20:05:18 INFO generate lcm_ours_portrait_s16 f17 seed=1016 -> 0.67s
+20:05:18 INFO generate lcm_ours_portrait_s16 f18 seed=1017 -> 0.67s
+20:05:19 INFO generate lcm_ours_portrait_s16 f19 seed=1018 -> 0.66s
+20:05:20 INFO generate lcm_ours_portrait_s16 f20 seed=1019 -> 0.66s
+20:05:20 INFO generate lcm_ours_portrait_s16 f21 seed=1020 -> 0.66s
+20:05:21 INFO generate lcm_ours_portrait_s16 f22 seed=1021 -> 0.65s
+20:05:22 INFO generate lcm_ours_portrait_s16 f23 seed=1022 -> 0.65s
+20:05:22 INFO generate lcm_ours_portrait_s16 f24 seed=1023 -> 0.65s
+20:05:23 INFO generate lcm_ours_portrait_s16 f25 seed=1024 -> 0.65s
+20:05:24 INFO generate lcm_ours_portrait_s16 f26 seed=1025 -> 0.65s
+20:05:24 INFO generate lcm_ours_portrait_s16 f27 seed=1026 -> 0.65s
+20:05:25 INFO generate lcm_ours_portrait_s16 f28 seed=1027 -> 0.65s
+20:05:26 INFO generate lcm_ours_portrait_s16 f29 seed=1028 -> 0.65s
+20:05:26 INFO generate lcm_ours_portrait_s16 f30 seed=1029 -> 0.67s
+20:05:27 INFO generate lcm_ours_portrait_s16 n01 seed=1030 -> 0.65s
+20:05:28 INFO generate lcm_ours_portrait_s16 n02 seed=1031 -> 0.64s
+20:05:28 INFO generate lcm_ours_portrait_s16 n03 seed=1032 -> 0.64s
+20:05:29 INFO generate lcm_ours_portrait_s16 n04 seed=1033 -> 0.64s
+20:05:29 INFO generate lcm_ours_portrait_s16 n05 seed=1034 -> 0.67s
+20:05:30 INFO generate lcm_ours_portrait_s16 n06 seed=1035 -> 0.66s
+20:05:31 INFO generate lcm_ours_portrait_s16 n07 seed=1036 -> 0.65s
+20:05:31 INFO generate lcm_ours_portrait_s16 n08 seed=1037 -> 0.66s
+20:05:32 INFO generate lcm_ours_portrait_s16 n09 seed=1038 -> 0.67s
+20:05:33 INFO generate lcm_ours_portrait_s16 n10 seed=1039 -> 0.67s
+20:05:33 INFO generate lcm_ours_portrait_s16 n11 seed=1040 -> 0.66s
+20:05:34 INFO generate lcm_ours_portrait_s16 n12 seed=1041 -> 0.66s
+20:05:35 INFO generate lcm_ours_portrait_s16 n13 seed=1042 -> 0.66s
+20:05:35 INFO generate lcm_ours_portrait_s16 n14 seed=1043 -> 0.66s
+20:05:36 INFO generate lcm_ours_portrait_s16 n15 seed=1044 -> 0.66s
+20:05:37 INFO generate lcm_ours_portrait_s16 n16 seed=1045 -> 0.66s
+20:05:37 INFO generate lcm_ours_portrait_s16 n17 seed=1046 -> 0.67s
+20:05:38 INFO generate lcm_ours_portrait_s16 n18 seed=1047 -> 0.67s
+20:05:39 INFO generate lcm_ours_portrait_s16 n19 seed=1048 -> 0.68s
+20:05:39 INFO generate lcm_ours_portrait_s16 n20 seed=1049 -> 0.67s
+20:05:40 INFO generate lcm_ours_portrait_s16 n21 seed=1050 -> 0.67s
+20:05:41 INFO generate lcm_ours_portrait_s16 n22 seed=1051 -> 0.66s
+20:05:41 INFO generate lcm_ours_portrait_s16 n23 seed=1052 -> 0.66s
+20:05:42 INFO generate lcm_ours_portrait_s16 n24 seed=1053 -> 0.67s
+20:05:43 INFO generate lcm_ours_portrait_s16 n25 seed=1054 -> 0.65s
+20:05:43 INFO generate lcm_ours_portrait_s16 n26 seed=1055 -> 0.66s
+20:05:44 INFO generate lcm_ours_portrait_s16 n27 seed=1056 -> 0.65s
+20:05:45 INFO generate lcm_ours_portrait_s16 n28 seed=1057 -> 0.67s
+20:05:45 INFO generate lcm_ours_portrait_s16 n29 seed=1058 -> 0.67s
+20:05:46 INFO generate lcm_ours_portrait_s16 n30 seed=1059 -> 0.66s
+20:05:46 INFO generate lcm_ours_portrait_s16: done in 39.7s
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  7.78it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:00<00:00,  5.84it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:00<00:00,  6.89it/s]
+20:05:51 INFO loaded student pipeline lcm_lora_ours_neutral (lora=/vol/ckpt/neutral/final rev=None) in 4.0s
+20:05:51 INFO generate lcm_ours_neutral_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:05:51 INFO generate lcm_ours_neutral_s1 f01 seed=1000 -> 0.12s
+20:05:51 INFO generate lcm_ours_neutral_s1 f02 seed=1001 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f03 seed=1002 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f04 seed=1003 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f05 seed=1004 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f06 seed=1005 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f07 seed=1006 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f08 seed=1007 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f09 seed=1008 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f10 seed=1009 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f11 seed=1010 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f12 seed=1011 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f13 seed=1012 -> 0.11s
+20:05:53 INFO generate lcm_ours_neutral_s1 f14 seed=1013 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f15 seed=1014 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f16 seed=1015 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f17 seed=1016 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f18 seed=1017 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f19 seed=1018 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f20 seed=1019 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f21 seed=1020 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f22 seed=1021 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f23 seed=1022 -> 0.11s
+20:05:54 INFO generate lcm_ours_neutral_s1 f24 seed=1023 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f25 seed=1024 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f26 seed=1025 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f27 seed=1026 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f28 seed=1027 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 f29 seed=1028 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 f30 seed=1029 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n01 seed=1030 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n02 seed=1031 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n03 seed=1032 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n04 seed=1033 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n05 seed=1034 -> 0.13s
+20:05:55 INFO generate lcm_ours_neutral_s1 n06 seed=1035 -> 0.13s
+20:05:56 INFO generate lcm_ours_neutral_s1 n07 seed=1036 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n08 seed=1037 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n09 seed=1038 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n10 seed=1039 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n11 seed=1040 -> 0.11s
+20:05:56 INFO generate lcm_ours_neutral_s1 n12 seed=1041 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n13 seed=1042 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n14 seed=1043 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n15 seed=1044 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n16 seed=1045 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n17 seed=1046 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n18 seed=1047 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n19 seed=1048 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n20 seed=1049 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n21 seed=1050 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n22 seed=1051 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n23 seed=1052 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n24 seed=1053 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n25 seed=1054 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n26 seed=1055 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n27 seed=1056 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n28 seed=1057 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n29 seed=1058 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n30 seed=1059 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1: done in 7.1s
+20:06:00 INFO generate lcm_ours_neutral_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:06:00 INFO generate lcm_ours_neutral_s2 f01 seed=1000 -> 0.16s
+20:06:00 INFO generate lcm_ours_neutral_s2 f02 seed=1001 -> 0.15s
+20:06:00 INFO generate lcm_ours_neutral_s2 f03 seed=1002 -> 0.16s
+20:06:01 INFO generate lcm_ours_neutral_s2 f04 seed=1003 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f05 seed=1004 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f06 seed=1005 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f07 seed=1006 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f08 seed=1007 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f09 seed=1008 -> 0.16s
+20:06:02 INFO generate lcm_ours_neutral_s2 f10 seed=1009 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f11 seed=1010 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f12 seed=1011 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f13 seed=1012 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f14 seed=1013 -> 0.16s
+20:06:02 INFO generate lcm_ours_neutral_s2 f15 seed=1014 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f16 seed=1015 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f17 seed=1016 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f18 seed=1017 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f19 seed=1018 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f20 seed=1019 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f21 seed=1020 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f22 seed=1021 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f23 seed=1022 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f24 seed=1023 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f25 seed=1024 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f26 seed=1025 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f27 seed=1026 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f28 seed=1027 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f29 seed=1028 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 f30 seed=1029 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n01 seed=1030 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n02 seed=1031 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n03 seed=1032 -> 0.16s
+20:06:05 INFO generate lcm_ours_neutral_s2 n04 seed=1033 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n05 seed=1034 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n06 seed=1035 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n07 seed=1036 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n08 seed=1037 -> 0.15s
+20:06:06 INFO generate lcm_ours_neutral_s2 n09 seed=1038 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n10 seed=1039 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n11 seed=1040 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n12 seed=1041 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n13 seed=1042 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n14 seed=1043 -> 0.16s
+20:06:07 INFO generate lcm_ours_neutral_s2 n15 seed=1044 -> 0.16s
+20:06:07 INFO generate lcm_ours_neutral_s2 n16 seed=1045 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n17 seed=1046 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n18 seed=1047 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n19 seed=1048 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n20 seed=1049 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n21 seed=1050 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n22 seed=1051 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n23 seed=1052 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n24 seed=1053 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n25 seed=1054 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n26 seed=1055 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n27 seed=1056 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n28 seed=1057 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n29 seed=1058 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n30 seed=1059 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2: done in 9.3s
+20:06:11 INFO generate lcm_ours_neutral_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:06:11 INFO generate lcm_ours_neutral_s4 f01 seed=1000 -> 0.23s
+20:06:11 INFO generate lcm_ours_neutral_s4 f02 seed=1001 -> 0.22s
+20:06:11 INFO generate lcm_ours_neutral_s4 f03 seed=1002 -> 0.23s
+20:06:12 INFO generate lcm_ours_neutral_s4 f04 seed=1003 -> 0.25s
+20:06:12 INFO generate lcm_ours_neutral_s4 f05 seed=1004 -> 0.24s
+20:06:12 INFO generate lcm_ours_neutral_s4 f06 seed=1005 -> 0.26s
+20:06:12 INFO generate lcm_ours_neutral_s4 f07 seed=1006 -> 0.35s
+20:06:13 INFO generate lcm_ours_neutral_s4 f08 seed=1007 -> 0.33s
+20:06:13 INFO generate lcm_ours_neutral_s4 f09 seed=1008 -> 0.27s
+20:06:13 INFO generate lcm_ours_neutral_s4 f10 seed=1009 -> 0.32s
+20:06:14 INFO generate lcm_ours_neutral_s4 f11 seed=1010 -> 0.30s
+20:06:14 INFO generate lcm_ours_neutral_s4 f12 seed=1011 -> 0.29s
+20:06:14 INFO generate lcm_ours_neutral_s4 f13 seed=1012 -> 0.28s
+20:06:15 INFO generate lcm_ours_neutral_s4 f14 seed=1013 -> 0.29s
+20:06:15 INFO generate lcm_ours_neutral_s4 f15 seed=1014 -> 0.29s
+20:06:15 INFO generate lcm_ours_neutral_s4 f16 seed=1015 -> 0.31s
+20:06:15 INFO generate lcm_ours_neutral_s4 f17 seed=1016 -> 0.28s
+20:06:16 INFO generate lcm_ours_neutral_s4 f18 seed=1017 -> 0.29s
+20:06:16 INFO generate lcm_ours_neutral_s4 f19 seed=1018 -> 0.29s
+20:06:16 INFO generate lcm_ours_neutral_s4 f20 seed=1019 -> 0.29s
+20:06:17 INFO generate lcm_ours_neutral_s4 f21 seed=1020 -> 0.32s
+20:06:17 INFO generate lcm_ours_neutral_s4 f22 seed=1021 -> 0.30s
+20:06:17 INFO generate lcm_ours_neutral_s4 f23 seed=1022 -> 0.30s
+20:06:18 INFO generate lcm_ours_neutral_s4 f24 seed=1023 -> 0.30s
+20:06:18 INFO generate lcm_ours_neutral_s4 f25 seed=1024 -> 0.27s
+20:06:18 INFO generate lcm_ours_neutral_s4 f26 seed=1025 -> 0.24s
+20:06:18 INFO generate lcm_ours_neutral_s4 f27 seed=1026 -> 0.24s
+20:06:19 INFO generate lcm_ours_neutral_s4 f28 seed=1027 -> 0.24s
+20:06:19 INFO generate lcm_ours_neutral_s4 f29 seed=1028 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 f30 seed=1029 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 n01 seed=1030 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 n02 seed=1031 -> 0.22s
+20:06:20 INFO generate lcm_ours_neutral_s4 n03 seed=1032 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n04 seed=1033 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n05 seed=1034 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n06 seed=1035 -> 0.24s
+20:06:21 INFO generate lcm_ours_neutral_s4 n07 seed=1036 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n08 seed=1037 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n09 seed=1038 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n10 seed=1039 -> 0.22s
+20:06:21 INFO generate lcm_ours_neutral_s4 n11 seed=1040 -> 0.22s
+20:06:22 INFO generate lcm_ours_neutral_s4 n12 seed=1041 -> 0.23s
+20:06:22 INFO generate lcm_ours_neutral_s4 n13 seed=1042 -> 0.24s
+20:06:22 INFO generate lcm_ours_neutral_s4 n14 seed=1043 -> 0.23s
+20:06:22 INFO generate lcm_ours_neutral_s4 n15 seed=1044 -> 0.23s
+20:06:23 INFO generate lcm_ours_neutral_s4 n16 seed=1045 -> 0.22s
+20:06:23 INFO generate lcm_ours_neutral_s4 n17 seed=1046 -> 0.22s
+20:06:23 INFO generate lcm_ours_neutral_s4 n18 seed=1047 -> 0.23s
+20:06:23 INFO generate lcm_ours_neutral_s4 n19 seed=1048 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n20 seed=1049 -> 0.24s
+20:06:24 INFO generate lcm_ours_neutral_s4 n21 seed=1050 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n22 seed=1051 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n23 seed=1052 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n24 seed=1053 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n25 seed=1054 -> 0.24s
+20:06:25 INFO generate lcm_ours_neutral_s4 n26 seed=1055 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n27 seed=1056 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n28 seed=1057 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4 n29 seed=1058 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4 n30 seed=1059 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4: done in 15.2s
+20:06:27 INFO generate lcm_ours_neutral_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:06:27 INFO generate lcm_ours_neutral_s8 f01 seed=1000 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f02 seed=1001 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f03 seed=1002 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f04 seed=1003 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f05 seed=1004 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f06 seed=1005 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f07 seed=1006 -> 0.38s
+20:06:30 INFO generate lcm_ours_neutral_s8 f08 seed=1007 -> 0.38s
+20:06:30 INFO generate lcm_ours_neutral_s8 f09 seed=1008 -> 0.38s
+20:06:31 INFO generate lcm_ours_neutral_s8 f10 seed=1009 -> 0.37s
+20:06:31 INFO generate lcm_ours_neutral_s8 f11 seed=1010 -> 0.37s
+20:06:31 INFO generate lcm_ours_neutral_s8 f12 seed=1011 -> 0.38s
+20:06:32 INFO generate lcm_ours_neutral_s8 f13 seed=1012 -> 0.37s
+20:06:32 INFO generate lcm_ours_neutral_s8 f14 seed=1013 -> 0.37s
+20:06:32 INFO generate lcm_ours_neutral_s8 f15 seed=1014 -> 0.38s
+20:06:33 INFO generate lcm_ours_neutral_s8 f16 seed=1015 -> 0.37s
+20:06:33 INFO generate lcm_ours_neutral_s8 f17 seed=1016 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f18 seed=1017 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f19 seed=1018 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f20 seed=1019 -> 0.38s
+20:06:35 INFO generate lcm_ours_neutral_s8 f21 seed=1020 -> 0.38s
+20:06:35 INFO generate lcm_ours_neutral_s8 f22 seed=1021 -> 0.37s
+20:06:35 INFO generate lcm_ours_neutral_s8 f23 seed=1022 -> 0.37s
+20:06:36 INFO generate lcm_ours_neutral_s8 f24 seed=1023 -> 0.38s
+20:06:36 INFO generate lcm_ours_neutral_s8 f25 seed=1024 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f26 seed=1025 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f27 seed=1026 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f28 seed=1027 -> 0.38s
+20:06:38 INFO generate lcm_ours_neutral_s8 f29 seed=1028 -> 0.38s
+20:06:38 INFO generate lcm_ours_neutral_s8 f30 seed=1029 -> 0.37s
+[modal-client] 2026-12-17T20:21:58+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+20:06:38 INFO generate lcm_ours_neutral_s8 n01 seed=1030 -> 0.38s
+20:06:39 INFO generate lcm_ours_neutral_s8 n02 seed=1031 -> 0.37s
+20:06:39 INFO generate lcm_ours_neutral_s8 n03 seed=1032 -> 0.39s
+20:06:40 INFO generate lcm_ours_neutral_s8 n04 seed=1033 -> 0.37s
+20:06:40 INFO generate lcm_ours_neutral_s8 n05 seed=1034 -> 0.38s
+20:06:40 INFO generate lcm_ours_neutral_s8 n06 seed=1035 -> 0.40s
+20:06:41 INFO generate lcm_ours_neutral_s8 n07 seed=1036 -> 0.37s
+20:06:41 INFO generate lcm_ours_neutral_s8 n08 seed=1037 -> 0.38s
+20:06:42 INFO generate lcm_ours_neutral_s8 n09 seed=1038 -> 0.37s
+20:06:42 INFO generate lcm_ours_neutral_s8 n10 seed=1039 -> 0.38s
+20:06:42 INFO generate lcm_ours_neutral_s8 n11 seed=1040 -> 0.37s
+20:06:43 INFO generate lcm_ours_neutral_s8 n12 seed=1041 -> 0.38s
+20:06:43 INFO generate lcm_ours_neutral_s8 n13 seed=1042 -> 0.37s
+20:06:43 INFO generate lcm_ours_neutral_s8 n14 seed=1043 -> 0.37s
+20:06:44 INFO generate lcm_ours_neutral_s8 n15 seed=1044 -> 0.38s
+20:06:44 INFO generate lcm_ours_neutral_s8 n16 seed=1045 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n17 seed=1046 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n18 seed=1047 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n19 seed=1048 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n20 seed=1049 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n21 seed=1050 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n22 seed=1051 -> 0.38s
+20:06:47 INFO generate lcm_ours_neutral_s8 n23 seed=1052 -> 0.38s
+20:06:47 INFO generate lcm_ours_neutral_s8 n24 seed=1053 -> 0.38s
+20:06:48 INFO generate lcm_ours_neutral_s8 n25 seed=1054 -> 0.39s
+20:06:48 INFO generate lcm_ours_neutral_s8 n26 seed=1055 -> 0.38s
+20:06:48 INFO generate lcm_ours_neutral_s8 n27 seed=1056 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8 n28 seed=1057 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8 n29 seed=1058 -> 0.39s
+20:06:49 INFO generate lcm_ours_neutral_s8 n30 seed=1059 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8: done in 22.7s
+20:06:51 INFO generate lcm_ours_neutral_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:06:51 INFO generate lcm_ours_neutral_s16 f01 seed=1000 -> 0.67s
+20:06:52 INFO generate lcm_ours_neutral_s16 f02 seed=1001 -> 0.66s
+20:06:53 INFO generate lcm_ours_neutral_s16 f03 seed=1002 -> 0.66s
+20:06:53 INFO generate lcm_ours_neutral_s16 f04 seed=1003 -> 0.66s
+20:06:54 INFO generate lcm_ours_neutral_s16 f05 seed=1004 -> 0.67s
+20:06:55 INFO generate lcm_ours_neutral_s16 f06 seed=1005 -> 0.66s
+20:06:55 INFO generate lcm_ours_neutral_s16 f07 seed=1006 -> 0.67s
+20:06:56 INFO generate lcm_ours_neutral_s16 f08 seed=1007 -> 0.66s
+20:06:57 INFO generate lcm_ours_neutral_s16 f09 seed=1008 -> 0.68s
+20:06:57 INFO generate lcm_ours_neutral_s16 f10 seed=1009 -> 0.68s
+20:06:58 INFO generate lcm_ours_neutral_s16 f11 seed=1010 -> 0.67s
+20:06:59 INFO generate lcm_ours_neutral_s16 f12 seed=1011 -> 0.70s
+20:06:59 INFO generate lcm_ours_neutral_s16 f13 seed=1012 -> 0.67s
+20:07:00 INFO generate lcm_ours_neutral_s16 f14 seed=1013 -> 0.67s
+20:07:01 INFO generate lcm_ours_neutral_s16 f15 seed=1014 -> 0.67s
+20:07:01 INFO generate lcm_ours_neutral_s16 f16 seed=1015 -> 0.67s
+20:07:02 INFO generate lcm_ours_neutral_s16 f17 seed=1016 -> 0.67s
+20:07:03 INFO generate lcm_ours_neutral_s16 f18 seed=1017 -> 0.67s
+20:07:03 INFO generate lcm_ours_neutral_s16 f19 seed=1018 -> 0.67s
+20:07:04 INFO generate lcm_ours_neutral_s16 f20 seed=1019 -> 0.67s
+20:07:05 INFO generate lcm_ours_neutral_s16 f21 seed=1020 -> 0.67s
+20:07:06 INFO generate lcm_ours_neutral_s16 f22 seed=1021 -> 0.67s
+20:07:06 INFO generate lcm_ours_neutral_s16 f23 seed=1022 -> 0.68s
+20:07:07 INFO generate lcm_ours_neutral_s16 f24 seed=1023 -> 0.67s
+20:07:08 INFO generate lcm_ours_neutral_s16 f25 seed=1024 -> 0.68s
+20:07:08 INFO generate lcm_ours_neutral_s16 f26 seed=1025 -> 0.67s
+20:07:09 INFO generate lcm_ours_neutral_s16 f27 seed=1026 -> 0.68s
+20:07:10 INFO generate lcm_ours_neutral_s16 f28 seed=1027 -> 0.67s
+20:07:10 INFO generate lcm_ours_neutral_s16 f29 seed=1028 -> 0.67s
+20:07:11 INFO generate lcm_ours_neutral_s16 f30 seed=1029 -> 0.68s
+20:07:12 INFO generate lcm_ours_neutral_s16 n01 seed=1030 -> 0.67s
+20:07:12 INFO generate lcm_ours_neutral_s16 n02 seed=1031 -> 0.74s
+20:07:13 INFO generate lcm_ours_neutral_s16 n03 seed=1032 -> 0.69s
+20:07:14 INFO generate lcm_ours_neutral_s16 n04 seed=1033 -> 0.68s
+20:07:14 INFO generate lcm_ours_neutral_s16 n05 seed=1034 -> 0.68s
+20:07:15 INFO generate lcm_ours_neutral_s16 n06 seed=1035 -> 0.68s
+20:07:16 INFO generate lcm_ours_neutral_s16 n07 seed=1036 -> 0.68s
+20:07:16 INFO generate lcm_ours_neutral_s16 n08 seed=1037 -> 0.68s
+20:07:17 INFO generate lcm_ours_neutral_s16 n09 seed=1038 -> 0.69s
+20:07:18 INFO generate lcm_ours_neutral_s16 n10 seed=1039 -> 0.67s
+20:07:18 INFO generate lcm_ours_neutral_s16 n11 seed=1040 -> 0.66s
+20:07:19 INFO generate lcm_ours_neutral_s16 n12 seed=1041 -> 0.67s
+20:07:20 INFO generate lcm_ours_neutral_s16 n13 seed=1042 -> 0.67s
+20:07:20 INFO generate lcm_ours_neutral_s16 n14 seed=1043 -> 0.67s
+20:07:21 INFO generate lcm_ours_neutral_s16 n15 seed=1044 -> 0.67s
+20:07:22 INFO generate lcm_ours_neutral_s16 n16 seed=1045 -> 0.67s
+20:07:22 INFO generate lcm_ours_neutral_s16 n17 seed=1046 -> 0.68s
+20:07:23 INFO generate lcm_ours_neutral_s16 n18 seed=1047 -> 0.68s
+20:07:24 INFO generate lcm_ours_neutral_s16 n19 seed=1048 -> 0.67s
+20:07:24 INFO generate lcm_ours_neutral_s16 n20 seed=1049 -> 0.67s
+20:07:25 INFO generate lcm_ours_neutral_s16 n21 seed=1050 -> 0.67s
+20:07:26 INFO generate lcm_ours_neutral_s16 n22 seed=1051 -> 0.68s
+20:07:26 INFO generate lcm_ours_neutral_s16 n23 seed=1052 -> 0.67s
+20:07:27 INFO generate lcm_ours_neutral_s16 n24 seed=1053 -> 0.66s
+20:07:28 INFO generate lcm_ours_neutral_s16 n25 seed=1054 -> 0.67s
+20:07:28 INFO generate lcm_ours_neutral_s16 n26 seed=1055 -> 0.67s
+20:07:29 INFO generate lcm_ours_neutral_s16 n27 seed=1056 -> 0.68s
+20:07:30 INFO generate lcm_ours_neutral_s16 n28 seed=1057 -> 0.67s
+20:07:31 INFO generate lcm_ours_neutral_s16 n29 seed=1058 -> 0.68s
+20:07:31 INFO generate lcm_ours_neutral_s16 n30 seed=1059 -> 0.67s
+20:07:31 INFO generate lcm_ours_neutral_s16: done in 40.5s
+20:07:32 INFO latency teacher_dpm50: prompt=f05 seed=1004 warmup=5 reps=20
+20:07:32 INFO latency teacher_dpm50: gpu before: 1410 MHz, 1410 MHz, 37.12, 71.91 W, 0 %
+20:07:34 INFO latency teacher_dpm50: warmup 1/5 1.8194s (not recorded)
+20:07:36 INFO latency teacher_dpm50: warmup 2/5 1.8050s (not recorded)
+20:07:38 INFO latency teacher_dpm50: warmup 3/5 1.8135s (not recorded)
+20:07:40 INFO latency teacher_dpm50: warmup 4/5 1.8233s (not recorded)
+20:07:42 INFO latency teacher_dpm50: warmup 5/5 1.8211s (not recorded)
+20:07:43 INFO latency teacher_dpm50: rep 1/20 1.8057s
+20:07:45 INFO latency teacher_dpm50: rep 2/20 1.8282s
+20:07:47 INFO latency teacher_dpm50: rep 3/20 1.8015s
+20:07:49 INFO latency teacher_dpm50: rep 4/20 1.8185s
+20:07:51 INFO latency teacher_dpm50: rep 5/20 1.8364s
+20:07:53 INFO latency teacher_dpm50: rep 6/20 1.9062s
+20:07:54 INFO latency teacher_dpm50: rep 7/20 1.8616s
+20:07:56 INFO latency teacher_dpm50: rep 8/20 1.8710s
+[modal-client] 2026-12-17T20:07:57+0000 Received a cancellation signal while processing input ('in-01MA2SEKEXYRYXKW5ZEFKBDQC7:1797537615327-0',)
+[modal-client] 2026-12-17T20:07:57+0000 Successfully canceled input ('in-01MA2SEKEXYRYXKW5ZEFKBDQC7:1797537615327-0',)
+Stopping app - local client disconnected. Use `modal run --detach` to keep apps running even if your local client disconnects.
+[modal-client] 2026-12-17T20:22:13+0000 Loop attempt for _run_app.<locals>.heartbeat failed
+Traceback (most recent call last):
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 574, in loop_coro
+    await asyncio.wait_for(async_f(), timeout=timeout)
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/runner.py", line 66, in _heartbeat
+    await client.stub.AppHeartbeat(request, retry=Retry(attempt_timeout=HEARTBEAT_TIMEOUT))
+modal.exception.ConflictError: App state is APP_STATE_STOPPED
+[cost] this call: 1320s ~ $0.77; cumulative estimate $4.89
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:355 in eval2             │
+│                                                                              │
+│   354 │   from bench.schema import rebuild_raw                               │
+│ ❱ 355 │   out = _paid_call(f"{run_id}-eval", lambda: stage2_eval.remote(run_ │
+│   356 │   (RESULTS / f"raw_{run_id}.csv").write_text(out["raw_csv"])         │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:327 in _paid_call        │
+│                                                                              │
+│   326 │   try:                                                               │
+│ ❱ 327 │   │   out = fn()                                                     │
+│   328 │   finally:                                                           │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:355 in <lambda>          │
+│                                                                              │
+│   354 │   from bench.schema import rebuild_raw                               │
+│ ❱ 355 │   out = _paid_call(f"{run_id}-eval", lambda: stage2_eval.remote(run_ │
+│   356 │   (RESULTS / f"raw_{run_id}.csv").write_text(out["raw_csv"])         │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_object │
+│ .py:46 in wrapped                                                            │
+│                                                                              │
+│    45 │   │   await self.hydrate()                                           │
+│ ❱  46 │   │   return await method(self, *args, **kwargs)                     │
+│    47                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1696 in remote                                                        │
+│                                                                              │
+│   1695 │   │                                                                 │
+│ ❱ 1696 │   │   return await self._call_function(args, kwargs)                │
+│   1697                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1640 in _call_function                                                │
+│                                                                              │
+│   1639 │   │                                                                 │
+│ ❱ 1640 │   │   return await invocation.run_function()                        │
+│   1641                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:474 in run_function                                                   │
+│                                                                              │
+│    473 │   │   │   if await_response.output.result.status in TERMINAL_STATUS │
+│ ❱  474 │   │   │   │   return await _process_result(                         │
+│    475 │   │   │   │   │   await_response.output.result, await_response.outp │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/ │
+│ function_utils.py:550 in _process_result                                     │
+│                                                                              │
+│   549 │   │                                                                  │
+│ ❱ 550 │   │   raise RemoteError(result.exception)                            │
+│   551                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError: Function call was cancelled by user or a failure.

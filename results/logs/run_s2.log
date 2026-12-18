@@ -1,0 +1,1817 @@
+20:00:22 INFO run s2 on NVIDIA A100-SXM4-40GB | versions {'torch': '2.5.1', 'diffusers': '0.31.0', 'transformers': '4.46.3', 'peft': '0.13.2', 'accelerate': '1.1.1', 'numpy': '1.26.4', 'lpips': '0.1.4', 'insightface': '0.7.3', 'onnxruntime': '1.19.2', 'huggingface_hub': '0.26.2'}
+20:00:33 INFO loaded teacher pipeline in 11.8s
+20:00:33 INFO generate teacher_dpm50: 60/60 missing (steps=50 guidance=7.5 sampler=dpmpp)
+20:00:36 INFO generate teacher_dpm50 f01 seed=1000 -> 2.72s
+20:00:38 INFO generate teacher_dpm50 f02 seed=1001 -> 1.77s
+20:00:40 INFO generate teacher_dpm50 f03 seed=1002 -> 1.77s
+20:00:41 INFO generate teacher_dpm50 f04 seed=1003 -> 1.74s
+20:00:43 INFO generate teacher_dpm50 f05 seed=1004 -> 1.75s
+20:00:45 INFO generate teacher_dpm50 f06 seed=1005 -> 1.73s
+20:00:47 INFO generate teacher_dpm50 f07 seed=1006 -> 1.76s
+20:00:49 INFO generate teacher_dpm50 f08 seed=1007 -> 1.81s
+20:00:50 INFO generate teacher_dpm50 f09 seed=1008 -> 1.78s
+20:00:52 INFO generate teacher_dpm50 f10 seed=1009 -> 1.75s
+20:00:54 INFO generate teacher_dpm50 f11 seed=1010 -> 1.73s
+20:00:56 INFO generate teacher_dpm50 f12 seed=1011 -> 1.74s
+20:00:57 INFO generate teacher_dpm50 f13 seed=1012 -> 1.78s
+20:00:59 INFO generate teacher_dpm50 f14 seed=1013 -> 1.76s
+20:01:01 INFO generate teacher_dpm50 f15 seed=1014 -> 1.76s
+20:01:03 INFO generate teacher_dpm50 f16 seed=1015 -> 1.91s
+20:01:05 INFO generate teacher_dpm50 f17 seed=1016 -> 2.11s
+20:01:07 INFO generate teacher_dpm50 f18 seed=1017 -> 1.96s
+20:01:09 INFO generate teacher_dpm50 f19 seed=1018 -> 1.91s
+20:01:11 INFO generate teacher_dpm50 f20 seed=1019 -> 2.00s
+20:01:13 INFO generate teacher_dpm50 f21 seed=1020 -> 1.99s
+20:01:15 INFO generate teacher_dpm50 f22 seed=1021 -> 1.91s
+20:01:17 INFO generate teacher_dpm50 f23 seed=1022 -> 1.89s
+20:01:18 INFO generate teacher_dpm50 f24 seed=1023 -> 1.92s
+20:01:20 INFO generate teacher_dpm50 f25 seed=1024 -> 1.87s
+20:01:22 INFO generate teacher_dpm50 f26 seed=1025 -> 1.79s
+20:01:24 INFO generate teacher_dpm50 f27 seed=1026 -> 1.77s
+20:01:26 INFO generate teacher_dpm50 f28 seed=1027 -> 1.84s
+20:01:28 INFO generate teacher_dpm50 f29 seed=1028 -> 1.96s
+20:01:30 INFO generate teacher_dpm50 f30 seed=1029 -> 1.91s
+20:01:31 INFO generate teacher_dpm50 n01 seed=1030 -> 1.79s
+20:01:33 INFO generate teacher_dpm50 n02 seed=1031 -> 1.80s
+20:01:35 INFO generate teacher_dpm50 n03 seed=1032 -> 1.78s
+20:01:37 INFO generate teacher_dpm50 n04 seed=1033 -> 1.77s
+20:01:38 INFO generate teacher_dpm50 n05 seed=1034 -> 1.76s
+20:01:40 INFO generate teacher_dpm50 n06 seed=1035 -> 1.77s
+20:01:42 INFO generate teacher_dpm50 n07 seed=1036 -> 1.78s
+20:01:44 INFO generate teacher_dpm50 n08 seed=1037 -> 1.76s
+20:01:46 INFO generate teacher_dpm50 n09 seed=1038 -> 1.75s
+20:01:47 INFO generate teacher_dpm50 n10 seed=1039 -> 1.76s
+20:01:49 INFO generate teacher_dpm50 n11 seed=1040 -> 1.78s
+20:01:51 INFO generate teacher_dpm50 n12 seed=1041 -> 1.79s
+20:01:53 INFO generate teacher_dpm50 n13 seed=1042 -> 1.80s
+20:01:54 INFO generate teacher_dpm50 n14 seed=1043 -> 1.82s
+20:01:56 INFO generate teacher_dpm50 n15 seed=1044 -> 1.82s
+20:01:58 INFO generate teacher_dpm50 n16 seed=1045 -> 1.78s
+20:02:00 INFO generate teacher_dpm50 n17 seed=1046 -> 1.77s
+20:02:02 INFO generate teacher_dpm50 n18 seed=1047 -> 1.78s
+20:02:03 INFO generate teacher_dpm50 n19 seed=1048 -> 1.81s
+20:02:05 INFO generate teacher_dpm50 n20 seed=1049 -> 1.83s
+20:02:07 INFO generate teacher_dpm50 n21 seed=1050 -> 1.81s
+20:02:09 INFO generate teacher_dpm50 n22 seed=1051 -> 1.89s
+20:02:11 INFO generate teacher_dpm50 n23 seed=1052 -> 1.77s
+20:02:13 INFO generate teacher_dpm50 n24 seed=1053 -> 1.78s
+20:02:14 INFO generate teacher_dpm50 n25 seed=1054 -> 1.79s
+20:02:16 INFO generate teacher_dpm50 n26 seed=1055 -> 1.77s
+20:02:18 INFO generate teacher_dpm50 n27 seed=1056 -> 1.78s
+20:02:20 INFO generate teacher_dpm50 n28 seed=1057 -> 1.75s
+20:02:21 INFO generate teacher_dpm50 n29 seed=1058 -> 1.78s
+20:02:23 INFO generate teacher_dpm50 n30 seed=1059 -> 1.79s
+20:02:23 INFO generate teacher_dpm50: done in 109.7s
+20:02:28 INFO loaded student pipeline lcm_lora_official (lora=latent-consistency/lcm-lora-sdv1-5 rev=cf2fced511dbe7e26c8d1d397e728fbab875db4b) in 3.6s
+20:02:28 INFO generate lcm_official_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:02:28 INFO generate lcm_official_s1 f01 seed=1000 -> 0.27s
+20:02:28 INFO generate lcm_official_s1 f02 seed=1001 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f03 seed=1002 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f04 seed=1003 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f05 seed=1004 -> 0.12s
+20:02:28 INFO generate lcm_official_s1 f06 seed=1005 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f07 seed=1006 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f08 seed=1007 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f09 seed=1008 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f10 seed=1009 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f11 seed=1010 -> 0.11s
+20:02:29 INFO generate lcm_official_s1 f12 seed=1011 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f13 seed=1012 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f14 seed=1013 -> 0.12s
+20:02:29 INFO generate lcm_official_s1 f15 seed=1014 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f16 seed=1015 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f17 seed=1016 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f18 seed=1017 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f19 seed=1018 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f20 seed=1019 -> 0.14s
+20:02:30 INFO generate lcm_official_s1 f21 seed=1020 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f22 seed=1021 -> 0.12s
+20:02:30 INFO generate lcm_official_s1 f23 seed=1022 -> 0.11s
+20:02:31 INFO generate lcm_official_s1 f24 seed=1023 -> 0.14s
+20:02:31 INFO generate lcm_official_s1 f25 seed=1024 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f26 seed=1025 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f27 seed=1026 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f28 seed=1027 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f29 seed=1028 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 f30 seed=1029 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 n01 seed=1030 -> 0.12s
+20:02:31 INFO generate lcm_official_s1 n02 seed=1031 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n03 seed=1032 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n04 seed=1033 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n05 seed=1034 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n06 seed=1035 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n07 seed=1036 -> 0.13s
+20:02:32 INFO generate lcm_official_s1 n08 seed=1037 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n09 seed=1038 -> 0.12s
+20:02:32 INFO generate lcm_official_s1 n10 seed=1039 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n11 seed=1040 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n12 seed=1041 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n13 seed=1042 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n14 seed=1043 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n15 seed=1044 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n16 seed=1045 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n17 seed=1046 -> 0.12s
+20:02:33 INFO generate lcm_official_s1 n18 seed=1047 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n19 seed=1048 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n20 seed=1049 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n21 seed=1050 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n22 seed=1051 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n23 seed=1052 -> 0.12s
+20:02:34 INFO generate lcm_official_s1 n24 seed=1053 -> 0.13s
+20:02:34 INFO generate lcm_official_s1 n25 seed=1054 -> 0.13s
+20:02:34 INFO generate lcm_official_s1 n26 seed=1055 -> 0.13s
+20:02:35 INFO generate lcm_official_s1 n27 seed=1056 -> 0.12s
+20:02:35 INFO generate lcm_official_s1 n28 seed=1057 -> 0.12s
+20:02:35 INFO generate lcm_official_s1 n29 seed=1058 -> 0.13s
+20:02:35 INFO generate lcm_official_s1 n30 seed=1059 -> 0.12s
+20:02:35 INFO generate lcm_official_s1: done in 7.4s
+20:02:36 INFO generate lcm_official_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:02:36 INFO generate lcm_official_s2 f01 seed=1000 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f02 seed=1001 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f03 seed=1002 -> 0.15s
+20:02:36 INFO generate lcm_official_s2 f04 seed=1003 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f05 seed=1004 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f06 seed=1005 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f07 seed=1006 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f08 seed=1007 -> 0.15s
+20:02:37 INFO generate lcm_official_s2 f09 seed=1008 -> 0.16s
+20:02:37 INFO generate lcm_official_s2 f10 seed=1009 -> 0.16s
+20:02:37 INFO generate lcm_official_s2 f11 seed=1010 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f12 seed=1011 -> 0.15s
+20:02:38 INFO generate lcm_official_s2 f13 seed=1012 -> 0.15s
+20:02:38 INFO generate lcm_official_s2 f14 seed=1013 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f15 seed=1014 -> 0.16s
+20:02:38 INFO generate lcm_official_s2 f16 seed=1015 -> 0.17s
+20:02:38 INFO generate lcm_official_s2 f17 seed=1016 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f18 seed=1017 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f19 seed=1018 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f20 seed=1019 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f21 seed=1020 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f22 seed=1021 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f23 seed=1022 -> 0.15s
+20:02:39 INFO generate lcm_official_s2 f24 seed=1023 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f25 seed=1024 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f26 seed=1025 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f27 seed=1026 -> 0.16s
+20:02:40 INFO generate lcm_official_s2 f28 seed=1027 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f29 seed=1028 -> 0.15s
+20:02:40 INFO generate lcm_official_s2 f30 seed=1029 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n01 seed=1030 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n02 seed=1031 -> 0.15s
+20:02:41 INFO generate lcm_official_s2 n03 seed=1032 -> 0.16s
+20:02:41 INFO generate lcm_official_s2 n04 seed=1033 -> 0.16s
+20:02:41 INFO generate lcm_official_s2 n05 seed=1034 -> 0.17s
+20:02:41 INFO generate lcm_official_s2 n06 seed=1035 -> 0.17s
+20:02:42 INFO generate lcm_official_s2 n07 seed=1036 -> 0.17s
+20:02:42 INFO generate lcm_official_s2 n08 seed=1037 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n09 seed=1038 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n10 seed=1039 -> 0.16s
+20:02:42 INFO generate lcm_official_s2 n11 seed=1040 -> 0.15s
+20:02:42 INFO generate lcm_official_s2 n12 seed=1041 -> 0.15s
+20:02:42 INFO generate lcm_official_s2 n13 seed=1042 -> 0.16s
+20:02:43 INFO generate lcm_official_s2 n14 seed=1043 -> 0.16s
+20:02:43 INFO generate lcm_official_s2 n15 seed=1044 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n16 seed=1045 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n17 seed=1046 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n18 seed=1047 -> 0.15s
+20:02:43 INFO generate lcm_official_s2 n19 seed=1048 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n20 seed=1049 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n21 seed=1050 -> 0.15s
+20:02:44 INFO generate lcm_official_s2 n22 seed=1051 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n23 seed=1052 -> 0.15s
+20:02:44 INFO generate lcm_official_s2 n24 seed=1053 -> 0.16s
+20:02:44 INFO generate lcm_official_s2 n25 seed=1054 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n26 seed=1055 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n27 seed=1056 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n28 seed=1057 -> 0.16s
+20:02:45 INFO generate lcm_official_s2 n29 seed=1058 -> 0.18s
+20:02:45 INFO generate lcm_official_s2 n30 seed=1059 -> 0.18s
+20:02:45 INFO generate lcm_official_s2: done in 9.4s
+20:02:46 INFO generate lcm_official_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:02:46 INFO generate lcm_official_s4 f01 seed=1000 -> 0.23s
+20:02:46 INFO generate lcm_official_s4 f02 seed=1001 -> 0.23s
+20:02:46 INFO generate lcm_official_s4 f03 seed=1002 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f04 seed=1003 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f05 seed=1004 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f06 seed=1005 -> 0.23s
+20:02:47 INFO generate lcm_official_s4 f07 seed=1006 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f08 seed=1007 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f09 seed=1008 -> 0.23s
+20:02:48 INFO generate lcm_official_s4 f10 seed=1009 -> 0.22s
+20:02:48 INFO generate lcm_official_s4 f11 seed=1010 -> 0.22s
+20:02:48 INFO generate lcm_official_s4 f12 seed=1011 -> 0.22s
+20:02:49 INFO generate lcm_official_s4 f13 seed=1012 -> 0.22s
+20:02:49 INFO generate lcm_official_s4 f14 seed=1013 -> 0.27s
+20:02:49 INFO generate lcm_official_s4 f15 seed=1014 -> 0.27s
+20:02:50 INFO generate lcm_official_s4 f16 seed=1015 -> 0.27s
+20:02:50 INFO generate lcm_official_s4 f17 seed=1016 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f18 seed=1017 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f19 seed=1018 -> 0.23s
+20:02:50 INFO generate lcm_official_s4 f20 seed=1019 -> 0.23s
+20:02:51 INFO generate lcm_official_s4 f21 seed=1020 -> 0.23s
+20:02:51 INFO generate lcm_official_s4 f22 seed=1021 -> 0.22s
+20:02:51 INFO generate lcm_official_s4 f23 seed=1022 -> 0.22s
+20:02:51 INFO generate lcm_official_s4 f24 seed=1023 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f25 seed=1024 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f26 seed=1025 -> 0.24s
+20:02:52 INFO generate lcm_official_s4 f27 seed=1026 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f28 seed=1027 -> 0.23s
+20:02:52 INFO generate lcm_official_s4 f29 seed=1028 -> 0.23s
+20:02:53 INFO generate lcm_official_s4 f30 seed=1029 -> 0.22s
+20:02:53 INFO generate lcm_official_s4 n01 seed=1030 -> 0.22s
+20:02:53 INFO generate lcm_official_s4 n02 seed=1031 -> 0.23s
+20:02:53 INFO generate lcm_official_s4 n03 seed=1032 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n04 seed=1033 -> 0.22s
+20:02:54 INFO generate lcm_official_s4 n05 seed=1034 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n06 seed=1035 -> 0.23s
+20:02:54 INFO generate lcm_official_s4 n07 seed=1036 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n08 seed=1037 -> 0.22s
+20:02:55 INFO generate lcm_official_s4 n09 seed=1038 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n10 seed=1039 -> 0.22s
+20:02:55 INFO generate lcm_official_s4 n11 seed=1040 -> 0.23s
+20:02:55 INFO generate lcm_official_s4 n12 seed=1041 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n13 seed=1042 -> 0.25s
+20:02:56 INFO generate lcm_official_s4 n14 seed=1043 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n15 seed=1044 -> 0.23s
+20:02:56 INFO generate lcm_official_s4 n16 seed=1045 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n17 seed=1046 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n18 seed=1047 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n19 seed=1048 -> 0.23s
+20:02:57 INFO generate lcm_official_s4 n20 seed=1049 -> 0.22s
+20:02:57 INFO generate lcm_official_s4 n21 seed=1050 -> 0.22s
+20:02:58 INFO generate lcm_official_s4 n22 seed=1051 -> 0.22s
+20:02:58 INFO generate lcm_official_s4 n23 seed=1052 -> 0.23s
+20:02:58 INFO generate lcm_official_s4 n24 seed=1053 -> 0.23s
+20:02:58 INFO generate lcm_official_s4 n25 seed=1054 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n26 seed=1055 -> 0.22s
+20:02:59 INFO generate lcm_official_s4 n27 seed=1056 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n28 seed=1057 -> 0.23s
+20:02:59 INFO generate lcm_official_s4 n29 seed=1058 -> 0.23s
+20:03:00 INFO generate lcm_official_s4 n30 seed=1059 -> 0.23s
+20:03:00 INFO generate lcm_official_s4: done in 13.8s
+20:03:00 INFO generate lcm_official_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:03:01 INFO generate lcm_official_s8 f01 seed=1000 -> 0.36s
+20:03:01 INFO generate lcm_official_s8 f02 seed=1001 -> 0.36s
+20:03:01 INFO generate lcm_official_s8 f03 seed=1002 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f04 seed=1003 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f05 seed=1004 -> 0.36s
+20:03:02 INFO generate lcm_official_s8 f06 seed=1005 -> 0.36s
+20:03:03 INFO generate lcm_official_s8 f07 seed=1006 -> 0.37s
+20:03:03 INFO generate lcm_official_s8 f08 seed=1007 -> 0.37s
+20:03:03 INFO generate lcm_official_s8 f09 seed=1008 -> 0.37s
+20:03:04 INFO generate lcm_official_s8 f10 seed=1009 -> 0.38s
+20:03:04 INFO generate lcm_official_s8 f11 seed=1010 -> 0.37s
+20:03:05 INFO generate lcm_official_s8 f12 seed=1011 -> 0.37s
+20:03:05 INFO generate lcm_official_s8 f13 seed=1012 -> 0.39s
+20:03:05 INFO generate lcm_official_s8 f14 seed=1013 -> 0.38s
+20:03:06 INFO generate lcm_official_s8 f15 seed=1014 -> 0.37s
+20:03:06 INFO generate lcm_official_s8 f16 seed=1015 -> 0.37s
+20:03:06 INFO generate lcm_official_s8 f17 seed=1016 -> 0.37s
+20:03:07 INFO generate lcm_official_s8 f18 seed=1017 -> 0.37s
+20:03:07 INFO generate lcm_official_s8 f19 seed=1018 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f20 seed=1019 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f21 seed=1020 -> 0.37s
+20:03:08 INFO generate lcm_official_s8 f22 seed=1021 -> 0.38s
+20:03:09 INFO generate lcm_official_s8 f23 seed=1022 -> 0.37s
+20:03:09 INFO generate lcm_official_s8 f24 seed=1023 -> 0.37s
+20:03:09 INFO generate lcm_official_s8 f25 seed=1024 -> 0.37s
+20:03:10 INFO generate lcm_official_s8 f26 seed=1025 -> 0.38s
+20:03:10 INFO generate lcm_official_s8 f27 seed=1026 -> 0.38s
+20:03:11 INFO generate lcm_official_s8 f28 seed=1027 -> 0.37s
+20:03:11 INFO generate lcm_official_s8 f29 seed=1028 -> 0.37s
+20:03:11 INFO generate lcm_official_s8 f30 seed=1029 -> 0.37s
+20:03:12 INFO generate lcm_official_s8 n01 seed=1030 -> 0.38s
+20:03:12 INFO generate lcm_official_s8 n02 seed=1031 -> 0.37s
+20:03:12 INFO generate lcm_official_s8 n03 seed=1032 -> 0.38s
+20:03:13 INFO generate lcm_official_s8 n04 seed=1033 -> 0.36s
+20:03:13 INFO generate lcm_official_s8 n05 seed=1034 -> 0.38s
+20:03:14 INFO generate lcm_official_s8 n06 seed=1035 -> 0.37s
+20:03:14 INFO generate lcm_official_s8 n07 seed=1036 -> 0.36s
+20:03:14 INFO generate lcm_official_s8 n08 seed=1037 -> 0.37s
+20:03:15 INFO generate lcm_official_s8 n09 seed=1038 -> 0.37s
+20:03:15 INFO generate lcm_official_s8 n10 seed=1039 -> 0.36s
+20:03:15 INFO generate lcm_official_s8 n11 seed=1040 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n12 seed=1041 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n13 seed=1042 -> 0.37s
+20:03:16 INFO generate lcm_official_s8 n14 seed=1043 -> 0.37s
+20:03:17 INFO generate lcm_official_s8 n15 seed=1044 -> 0.36s
+20:03:17 INFO generate lcm_official_s8 n16 seed=1045 -> 0.35s
+20:03:18 INFO generate lcm_official_s8 n17 seed=1046 -> 0.36s
+20:03:18 INFO generate lcm_official_s8 n18 seed=1047 -> 0.36s
+20:03:18 INFO generate lcm_official_s8 n19 seed=1048 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n20 seed=1049 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n21 seed=1050 -> 0.36s
+20:03:19 INFO generate lcm_official_s8 n22 seed=1051 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n23 seed=1052 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n24 seed=1053 -> 0.37s
+20:03:20 INFO generate lcm_official_s8 n25 seed=1054 -> 0.38s
+20:03:21 INFO generate lcm_official_s8 n26 seed=1055 -> 0.37s
+20:03:21 INFO generate lcm_official_s8 n27 seed=1056 -> 0.37s
+20:03:22 INFO generate lcm_official_s8 n28 seed=1057 -> 0.37s
+20:03:22 INFO generate lcm_official_s8 n29 seed=1058 -> 0.38s
+20:03:22 INFO generate lcm_official_s8 n30 seed=1059 -> 0.37s
+20:03:22 INFO generate lcm_official_s8: done in 22.2s
+20:03:23 INFO generate lcm_official_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:03:24 INFO generate lcm_official_s16 f01 seed=1000 -> 0.64s
+20:03:24 INFO generate lcm_official_s16 f02 seed=1001 -> 0.65s
+20:03:25 INFO generate lcm_official_s16 f03 seed=1002 -> 0.65s
+20:03:26 INFO generate lcm_official_s16 f04 seed=1003 -> 0.65s
+20:03:26 INFO generate lcm_official_s16 f05 seed=1004 -> 0.66s
+20:03:27 INFO generate lcm_official_s16 f06 seed=1005 -> 0.65s
+20:03:28 INFO generate lcm_official_s16 f07 seed=1006 -> 0.66s
+20:03:28 INFO generate lcm_official_s16 f08 seed=1007 -> 0.66s
+20:03:29 INFO generate lcm_official_s16 f09 seed=1008 -> 0.66s
+20:03:30 INFO generate lcm_official_s16 f10 seed=1009 -> 0.67s
+20:03:30 INFO generate lcm_official_s16 f11 seed=1010 -> 0.66s
+20:03:31 INFO generate lcm_official_s16 f12 seed=1011 -> 0.65s
+20:03:32 INFO generate lcm_official_s16 f13 seed=1012 -> 0.65s
+20:03:32 INFO generate lcm_official_s16 f14 seed=1013 -> 0.64s
+20:03:33 INFO generate lcm_official_s16 f15 seed=1014 -> 0.65s
+20:03:34 INFO generate lcm_official_s16 f16 seed=1015 -> 0.65s
+20:03:34 INFO generate lcm_official_s16 f17 seed=1016 -> 0.65s
+20:03:35 INFO generate lcm_official_s16 f18 seed=1017 -> 0.64s
+20:03:35 INFO generate lcm_official_s16 f19 seed=1018 -> 0.65s
+20:03:36 INFO generate lcm_official_s16 f20 seed=1019 -> 0.65s
+20:03:37 INFO generate lcm_official_s16 f21 seed=1020 -> 0.65s
+20:03:37 INFO generate lcm_official_s16 f22 seed=1021 -> 0.65s
+20:03:38 INFO generate lcm_official_s16 f23 seed=1022 -> 0.65s
+20:03:39 INFO generate lcm_official_s16 f24 seed=1023 -> 0.66s
+20:03:39 INFO generate lcm_official_s16 f25 seed=1024 -> 0.65s
+20:03:40 INFO generate lcm_official_s16 f26 seed=1025 -> 0.65s
+20:03:41 INFO generate lcm_official_s16 f27 seed=1026 -> 0.66s
+20:03:41 INFO generate lcm_official_s16 f28 seed=1027 -> 0.64s
+20:03:42 INFO generate lcm_official_s16 f29 seed=1028 -> 0.65s
+20:03:43 INFO generate lcm_official_s16 f30 seed=1029 -> 0.65s
+20:03:43 INFO generate lcm_official_s16 n01 seed=1030 -> 0.66s
+20:03:44 INFO generate lcm_official_s16 n02 seed=1031 -> 0.66s
+20:03:45 INFO generate lcm_official_s16 n03 seed=1032 -> 0.66s
+20:03:45 INFO generate lcm_official_s16 n04 seed=1033 -> 0.65s
+20:03:46 INFO generate lcm_official_s16 n05 seed=1034 -> 0.66s
+20:03:47 INFO generate lcm_official_s16 n06 seed=1035 -> 0.65s
+20:03:47 INFO generate lcm_official_s16 n07 seed=1036 -> 0.65s
+20:03:48 INFO generate lcm_official_s16 n08 seed=1037 -> 0.66s
+20:03:49 INFO generate lcm_official_s16 n09 seed=1038 -> 0.65s
+20:03:49 INFO generate lcm_official_s16 n10 seed=1039 -> 0.64s
+20:03:50 INFO generate lcm_official_s16 n11 seed=1040 -> 0.64s
+20:03:50 INFO generate lcm_official_s16 n12 seed=1041 -> 0.65s
+20:03:51 INFO generate lcm_official_s16 n13 seed=1042 -> 0.66s
+20:03:52 INFO generate lcm_official_s16 n14 seed=1043 -> 0.66s
+20:03:52 INFO generate lcm_official_s16 n15 seed=1044 -> 0.65s
+20:03:53 INFO generate lcm_official_s16 n16 seed=1045 -> 0.66s
+20:03:54 INFO generate lcm_official_s16 n17 seed=1046 -> 0.65s
+20:03:54 INFO generate lcm_official_s16 n18 seed=1047 -> 0.65s
+20:03:55 INFO generate lcm_official_s16 n19 seed=1048 -> 0.66s
+20:03:56 INFO generate lcm_official_s16 n20 seed=1049 -> 0.65s
+20:03:56 INFO generate lcm_official_s16 n21 seed=1050 -> 0.66s
+20:03:57 INFO generate lcm_official_s16 n22 seed=1051 -> 0.65s
+20:03:58 INFO generate lcm_official_s16 n23 seed=1052 -> 0.64s
+20:03:58 INFO generate lcm_official_s16 n24 seed=1053 -> 0.65s
+20:03:59 INFO generate lcm_official_s16 n25 seed=1054 -> 0.64s
+20:04:00 INFO generate lcm_official_s16 n26 seed=1055 -> 0.65s
+20:04:00 INFO generate lcm_official_s16 n27 seed=1056 -> 0.64s
+20:04:01 INFO generate lcm_official_s16 n28 seed=1057 -> 0.64s
+20:04:02 INFO generate lcm_official_s16 n29 seed=1058 -> 0.65s
+20:04:02 INFO generate lcm_official_s16 n30 seed=1059 -> 0.66s
+20:04:02 INFO generate lcm_official_s16: done in 39.1s
+20:04:07 INFO loaded student pipeline lcm_lora_ours_portrait (lora=/vol/ckpt/portrait/final rev=None) in 4.3s
+20:04:07 INFO generate lcm_ours_portrait_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:04:07 INFO generate lcm_ours_portrait_s1 f01 seed=1000 -> 0.13s
+20:04:07 INFO generate lcm_ours_portrait_s1 f02 seed=1001 -> 0.12s
+20:04:07 INFO generate lcm_ours_portrait_s1 f03 seed=1002 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f04 seed=1003 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f05 seed=1004 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f06 seed=1005 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f07 seed=1006 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f08 seed=1007 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f09 seed=1008 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f10 seed=1009 -> 0.12s
+20:04:08 INFO generate lcm_ours_portrait_s1 f11 seed=1010 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f12 seed=1011 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f13 seed=1012 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f14 seed=1013 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f15 seed=1014 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f16 seed=1015 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f17 seed=1016 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f18 seed=1017 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f19 seed=1018 -> 0.12s
+20:04:09 INFO generate lcm_ours_portrait_s1 f20 seed=1019 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f21 seed=1020 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f22 seed=1021 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f23 seed=1022 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f24 seed=1023 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f25 seed=1024 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f26 seed=1025 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f27 seed=1026 -> 0.12s
+20:04:10 INFO generate lcm_ours_portrait_s1 f28 seed=1027 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 f29 seed=1028 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 f30 seed=1029 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n01 seed=1030 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n02 seed=1031 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n03 seed=1032 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n04 seed=1033 -> 0.12s
+20:04:11 INFO generate lcm_ours_portrait_s1 n05 seed=1034 -> 0.13s
+20:04:11 INFO generate lcm_ours_portrait_s1 n06 seed=1035 -> 0.13s
+20:04:12 INFO generate lcm_ours_portrait_s1 n07 seed=1036 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n08 seed=1037 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n09 seed=1038 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n10 seed=1039 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n11 seed=1040 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n12 seed=1041 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n13 seed=1042 -> 0.12s
+20:04:12 INFO generate lcm_ours_portrait_s1 n14 seed=1043 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n15 seed=1044 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n16 seed=1045 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n17 seed=1046 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n18 seed=1047 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n19 seed=1048 -> 0.12s
+20:04:13 INFO generate lcm_ours_portrait_s1 n20 seed=1049 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n21 seed=1050 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n22 seed=1051 -> 0.13s
+20:04:13 INFO generate lcm_ours_portrait_s1 n23 seed=1052 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n24 seed=1053 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n25 seed=1054 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1 n26 seed=1055 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n27 seed=1056 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n28 seed=1057 -> 0.12s
+20:04:14 INFO generate lcm_ours_portrait_s1 n29 seed=1058 -> 0.14s
+20:04:14 INFO generate lcm_ours_portrait_s1 n30 seed=1059 -> 0.13s
+20:04:14 INFO generate lcm_ours_portrait_s1: done in 7.3s
+20:04:16 INFO generate lcm_ours_portrait_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:04:16 INFO generate lcm_ours_portrait_s2 f01 seed=1000 -> 0.17s
+20:04:16 INFO generate lcm_ours_portrait_s2 f02 seed=1001 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f03 seed=1002 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f04 seed=1003 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f05 seed=1004 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f06 seed=1005 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f07 seed=1006 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f08 seed=1007 -> 0.16s
+20:04:17 INFO generate lcm_ours_portrait_s2 f09 seed=1008 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f10 seed=1009 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f11 seed=1010 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f12 seed=1011 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f13 seed=1012 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f14 seed=1013 -> 0.16s
+20:04:18 INFO generate lcm_ours_portrait_s2 f15 seed=1014 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f16 seed=1015 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f17 seed=1016 -> 0.16s
+20:04:19 INFO generate lcm_ours_portrait_s2 f18 seed=1017 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f19 seed=1018 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f20 seed=1019 -> 0.15s
+20:04:19 INFO generate lcm_ours_portrait_s2 f21 seed=1020 -> 0.15s
+20:04:20 INFO generate lcm_ours_portrait_s2 f22 seed=1021 -> 0.15s
+20:04:20 INFO generate lcm_ours_portrait_s2 f23 seed=1022 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f24 seed=1023 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f25 seed=1024 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f26 seed=1025 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f27 seed=1026 -> 0.16s
+20:04:20 INFO generate lcm_ours_portrait_s2 f28 seed=1027 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 f29 seed=1028 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 f30 seed=1029 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 n01 seed=1030 -> 0.15s
+20:04:21 INFO generate lcm_ours_portrait_s2 n02 seed=1031 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 n03 seed=1032 -> 0.16s
+20:04:21 INFO generate lcm_ours_portrait_s2 n04 seed=1033 -> 0.15s
+20:04:22 INFO generate lcm_ours_portrait_s2 n05 seed=1034 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n06 seed=1035 -> 0.17s
+20:04:22 INFO generate lcm_ours_portrait_s2 n07 seed=1036 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n08 seed=1037 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n09 seed=1038 -> 0.16s
+20:04:22 INFO generate lcm_ours_portrait_s2 n10 seed=1039 -> 0.16s
+20:04:23 INFO generate lcm_ours_portrait_s2 n11 seed=1040 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n12 seed=1041 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n13 seed=1042 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n14 seed=1043 -> 0.16s
+20:04:23 INFO generate lcm_ours_portrait_s2 n15 seed=1044 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n16 seed=1045 -> 0.15s
+20:04:23 INFO generate lcm_ours_portrait_s2 n17 seed=1046 -> 0.15s
+20:04:24 INFO generate lcm_ours_portrait_s2 n18 seed=1047 -> 0.15s
+20:04:24 INFO generate lcm_ours_portrait_s2 n19 seed=1048 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n20 seed=1049 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n21 seed=1050 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n22 seed=1051 -> 0.16s
+20:04:24 INFO generate lcm_ours_portrait_s2 n23 seed=1052 -> 0.17s
+20:04:25 INFO generate lcm_ours_portrait_s2 n24 seed=1053 -> 0.17s
+20:04:25 INFO generate lcm_ours_portrait_s2 n25 seed=1054 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n26 seed=1055 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n27 seed=1056 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n28 seed=1057 -> 0.16s
+20:04:25 INFO generate lcm_ours_portrait_s2 n29 seed=1058 -> 0.16s
+20:04:26 INFO generate lcm_ours_portrait_s2 n30 seed=1059 -> 0.15s
+20:04:26 INFO generate lcm_ours_portrait_s2: done in 9.5s
+20:04:27 INFO generate lcm_ours_portrait_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:04:27 INFO generate lcm_ours_portrait_s4 f01 seed=1000 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f02 seed=1001 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f03 seed=1002 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f04 seed=1003 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f05 seed=1004 -> 0.23s
+20:04:28 INFO generate lcm_ours_portrait_s4 f06 seed=1005 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f07 seed=1006 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f08 seed=1007 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f09 seed=1008 -> 0.22s
+20:04:29 INFO generate lcm_ours_portrait_s4 f10 seed=1009 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f11 seed=1010 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f12 seed=1011 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f13 seed=1012 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f14 seed=1013 -> 0.23s
+20:04:30 INFO generate lcm_ours_portrait_s4 f15 seed=1014 -> 0.23s
+20:04:31 INFO generate lcm_ours_portrait_s4 f16 seed=1015 -> 0.22s
+20:04:31 INFO generate lcm_ours_portrait_s4 f17 seed=1016 -> 0.22s
+20:04:31 INFO generate lcm_ours_portrait_s4 f18 seed=1017 -> 0.23s
+20:04:31 INFO generate lcm_ours_portrait_s4 f19 seed=1018 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f20 seed=1019 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f21 seed=1020 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f22 seed=1021 -> 0.23s
+20:04:32 INFO generate lcm_ours_portrait_s4 f23 seed=1022 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f24 seed=1023 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f25 seed=1024 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f26 seed=1025 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f27 seed=1026 -> 0.23s
+20:04:33 INFO generate lcm_ours_portrait_s4 f28 seed=1027 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 f29 seed=1028 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 f30 seed=1029 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 n01 seed=1030 -> 0.23s
+20:04:34 INFO generate lcm_ours_portrait_s4 n02 seed=1031 -> 0.22s
+20:04:35 INFO generate lcm_ours_portrait_s4 n03 seed=1032 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n04 seed=1033 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n05 seed=1034 -> 0.23s
+20:04:35 INFO generate lcm_ours_portrait_s4 n06 seed=1035 -> 0.24s
+20:04:36 INFO generate lcm_ours_portrait_s4 n07 seed=1036 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n08 seed=1037 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n09 seed=1038 -> 0.23s
+20:04:36 INFO generate lcm_ours_portrait_s4 n10 seed=1039 -> 0.24s
+20:04:36 INFO generate lcm_ours_portrait_s4 n11 seed=1040 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n12 seed=1041 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n13 seed=1042 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n14 seed=1043 -> 0.23s
+20:04:37 INFO generate lcm_ours_portrait_s4 n15 seed=1044 -> 0.23s
+20:04:38 INFO generate lcm_ours_portrait_s4 n16 seed=1045 -> 0.22s
+20:04:38 INFO generate lcm_ours_portrait_s4 n17 seed=1046 -> 0.23s
+20:04:38 INFO generate lcm_ours_portrait_s4 n18 seed=1047 -> 0.22s
+20:04:38 INFO generate lcm_ours_portrait_s4 n19 seed=1048 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n20 seed=1049 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n21 seed=1050 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n22 seed=1051 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n23 seed=1052 -> 0.23s
+20:04:39 INFO generate lcm_ours_portrait_s4 n24 seed=1053 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n25 seed=1054 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n26 seed=1055 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n27 seed=1056 -> 0.23s
+20:04:40 INFO generate lcm_ours_portrait_s4 n28 seed=1057 -> 0.23s
+20:04:41 INFO generate lcm_ours_portrait_s4 n29 seed=1058 -> 0.24s
+20:04:41 INFO generate lcm_ours_portrait_s4 n30 seed=1059 -> 0.23s
+20:04:41 INFO generate lcm_ours_portrait_s4: done in 13.7s
+20:04:42 INFO generate lcm_ours_portrait_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:04:42 INFO generate lcm_ours_portrait_s8 f01 seed=1000 -> 0.37s
+20:04:43 INFO generate lcm_ours_portrait_s8 f02 seed=1001 -> 0.37s
+20:04:43 INFO generate lcm_ours_portrait_s8 f03 seed=1002 -> 0.38s
+20:04:43 INFO generate lcm_ours_portrait_s8 f04 seed=1003 -> 0.37s
+20:04:44 INFO generate lcm_ours_portrait_s8 f05 seed=1004 -> 0.37s
+20:04:44 INFO generate lcm_ours_portrait_s8 f06 seed=1005 -> 0.36s
+20:04:45 INFO generate lcm_ours_portrait_s8 f07 seed=1006 -> 0.37s
+20:04:45 INFO generate lcm_ours_portrait_s8 f08 seed=1007 -> 0.37s
+20:04:45 INFO generate lcm_ours_portrait_s8 f09 seed=1008 -> 0.36s
+20:04:46 INFO generate lcm_ours_portrait_s8 f10 seed=1009 -> 0.37s
+20:04:46 INFO generate lcm_ours_portrait_s8 f11 seed=1010 -> 0.37s
+20:04:46 INFO generate lcm_ours_portrait_s8 f12 seed=1011 -> 0.37s
+20:04:47 INFO generate lcm_ours_portrait_s8 f13 seed=1012 -> 0.37s
+20:04:47 INFO generate lcm_ours_portrait_s8 f14 seed=1013 -> 0.38s
+20:04:47 INFO generate lcm_ours_portrait_s8 f15 seed=1014 -> 0.38s
+20:04:48 INFO generate lcm_ours_portrait_s8 f16 seed=1015 -> 0.38s
+20:04:48 INFO generate lcm_ours_portrait_s8 f17 seed=1016 -> 0.37s
+20:04:49 INFO generate lcm_ours_portrait_s8 f18 seed=1017 -> 0.37s
+20:04:49 INFO generate lcm_ours_portrait_s8 f19 seed=1018 -> 0.38s
+20:04:49 INFO generate lcm_ours_portrait_s8 f20 seed=1019 -> 0.38s
+20:04:50 INFO generate lcm_ours_portrait_s8 f21 seed=1020 -> 0.38s
+20:04:50 INFO generate lcm_ours_portrait_s8 f22 seed=1021 -> 0.37s
+20:04:50 INFO generate lcm_ours_portrait_s8 f23 seed=1022 -> 0.38s
+20:04:51 INFO generate lcm_ours_portrait_s8 f24 seed=1023 -> 0.38s
+20:04:51 INFO generate lcm_ours_portrait_s8 f25 seed=1024 -> 0.37s
+20:04:52 INFO generate lcm_ours_portrait_s8 f26 seed=1025 -> 0.38s
+20:04:52 INFO generate lcm_ours_portrait_s8 f27 seed=1026 -> 0.38s
+20:04:52 INFO generate lcm_ours_portrait_s8 f28 seed=1027 -> 0.38s
+20:04:53 INFO generate lcm_ours_portrait_s8 f29 seed=1028 -> 0.37s
+20:04:53 INFO generate lcm_ours_portrait_s8 f30 seed=1029 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n01 seed=1030 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n02 seed=1031 -> 0.37s
+20:04:54 INFO generate lcm_ours_portrait_s8 n03 seed=1032 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n04 seed=1033 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n05 seed=1034 -> 0.38s
+20:04:55 INFO generate lcm_ours_portrait_s8 n06 seed=1035 -> 0.39s
+20:04:56 INFO generate lcm_ours_portrait_s8 n07 seed=1036 -> 0.37s
+20:04:56 INFO generate lcm_ours_portrait_s8 n08 seed=1037 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n09 seed=1038 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n10 seed=1039 -> 0.38s
+20:04:57 INFO generate lcm_ours_portrait_s8 n11 seed=1040 -> 0.37s
+20:04:58 INFO generate lcm_ours_portrait_s8 n12 seed=1041 -> 0.37s
+20:04:58 INFO generate lcm_ours_portrait_s8 n13 seed=1042 -> 0.38s
+20:04:58 INFO generate lcm_ours_portrait_s8 n14 seed=1043 -> 0.38s
+20:04:59 INFO generate lcm_ours_portrait_s8 n15 seed=1044 -> 0.37s
+20:04:59 INFO generate lcm_ours_portrait_s8 n16 seed=1045 -> 0.38s
+20:05:00 INFO generate lcm_ours_portrait_s8 n17 seed=1046 -> 0.37s
+20:05:00 INFO generate lcm_ours_portrait_s8 n18 seed=1047 -> 0.37s
+20:05:00 INFO generate lcm_ours_portrait_s8 n19 seed=1048 -> 0.38s
+20:05:01 INFO generate lcm_ours_portrait_s8 n20 seed=1049 -> 0.39s
+20:05:01 INFO generate lcm_ours_portrait_s8 n21 seed=1050 -> 0.38s
+20:05:01 INFO generate lcm_ours_portrait_s8 n22 seed=1051 -> 0.38s
+20:05:02 INFO generate lcm_ours_portrait_s8 n23 seed=1052 -> 0.39s
+20:05:02 INFO generate lcm_ours_portrait_s8 n24 seed=1053 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n25 seed=1054 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n26 seed=1055 -> 0.38s
+20:05:03 INFO generate lcm_ours_portrait_s8 n27 seed=1056 -> 0.36s
+20:05:04 INFO generate lcm_ours_portrait_s8 n28 seed=1057 -> 0.37s
+20:05:04 INFO generate lcm_ours_portrait_s8 n29 seed=1058 -> 0.37s
+20:05:04 INFO generate lcm_ours_portrait_s8 n30 seed=1059 -> 0.38s
+20:05:04 INFO generate lcm_ours_portrait_s8: done in 22.5s
+20:05:06 INFO generate lcm_ours_portrait_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:05:07 INFO generate lcm_ours_portrait_s16 f01 seed=1000 -> 0.66s
+20:05:08 INFO generate lcm_ours_portrait_s16 f02 seed=1001 -> 0.67s
+20:05:08 INFO generate lcm_ours_portrait_s16 f03 seed=1002 -> 0.66s
+20:05:09 INFO generate lcm_ours_portrait_s16 f04 seed=1003 -> 0.67s
+20:05:10 INFO generate lcm_ours_portrait_s16 f05 seed=1004 -> 0.67s
+20:05:10 INFO generate lcm_ours_portrait_s16 f06 seed=1005 -> 0.67s
+20:05:11 INFO generate lcm_ours_portrait_s16 f07 seed=1006 -> 0.66s
+20:05:12 INFO generate lcm_ours_portrait_s16 f08 seed=1007 -> 0.66s
+20:05:12 INFO generate lcm_ours_portrait_s16 f09 seed=1008 -> 0.66s
+20:05:13 INFO generate lcm_ours_portrait_s16 f10 seed=1009 -> 0.67s
+20:05:14 INFO generate lcm_ours_portrait_s16 f11 seed=1010 -> 0.65s
+20:05:14 INFO generate lcm_ours_portrait_s16 f12 seed=1011 -> 0.67s
+20:05:15 INFO generate lcm_ours_portrait_s16 f13 seed=1012 -> 0.67s
+20:05:16 INFO generate lcm_ours_portrait_s16 f14 seed=1013 -> 0.66s
+20:05:16 INFO generate lcm_ours_portrait_s16 f15 seed=1014 -> 0.67s
+20:05:17 INFO generate lcm_ours_portrait_s16 f16 seed=1015 -> 0.67s
+20:05:18 INFO generate lcm_ours_portrait_s16 f17 seed=1016 -> 0.67s
+20:05:18 INFO generate lcm_ours_portrait_s16 f18 seed=1017 -> 0.67s
+20:05:19 INFO generate lcm_ours_portrait_s16 f19 seed=1018 -> 0.66s
+20:05:20 INFO generate lcm_ours_portrait_s16 f20 seed=1019 -> 0.66s
+20:05:20 INFO generate lcm_ours_portrait_s16 f21 seed=1020 -> 0.66s
+20:05:21 INFO generate lcm_ours_portrait_s16 f22 seed=1021 -> 0.65s
+20:05:22 INFO generate lcm_ours_portrait_s16 f23 seed=1022 -> 0.65s
+20:05:22 INFO generate lcm_ours_portrait_s16 f24 seed=1023 -> 0.65s
+20:05:23 INFO generate lcm_ours_portrait_s16 f25 seed=1024 -> 0.65s
+20:05:24 INFO generate lcm_ours_portrait_s16 f26 seed=1025 -> 0.65s
+20:05:24 INFO generate lcm_ours_portrait_s16 f27 seed=1026 -> 0.65s
+20:05:25 INFO generate lcm_ours_portrait_s16 f28 seed=1027 -> 0.65s
+20:05:26 INFO generate lcm_ours_portrait_s16 f29 seed=1028 -> 0.65s
+20:05:26 INFO generate lcm_ours_portrait_s16 f30 seed=1029 -> 0.67s
+20:05:27 INFO generate lcm_ours_portrait_s16 n01 seed=1030 -> 0.65s
+20:05:28 INFO generate lcm_ours_portrait_s16 n02 seed=1031 -> 0.64s
+20:05:28 INFO generate lcm_ours_portrait_s16 n03 seed=1032 -> 0.64s
+20:05:29 INFO generate lcm_ours_portrait_s16 n04 seed=1033 -> 0.64s
+20:05:29 INFO generate lcm_ours_portrait_s16 n05 seed=1034 -> 0.67s
+20:05:30 INFO generate lcm_ours_portrait_s16 n06 seed=1035 -> 0.66s
+20:05:31 INFO generate lcm_ours_portrait_s16 n07 seed=1036 -> 0.65s
+20:05:31 INFO generate lcm_ours_portrait_s16 n08 seed=1037 -> 0.66s
+20:05:32 INFO generate lcm_ours_portrait_s16 n09 seed=1038 -> 0.67s
+20:05:33 INFO generate lcm_ours_portrait_s16 n10 seed=1039 -> 0.67s
+20:05:33 INFO generate lcm_ours_portrait_s16 n11 seed=1040 -> 0.66s
+20:05:34 INFO generate lcm_ours_portrait_s16 n12 seed=1041 -> 0.66s
+20:05:35 INFO generate lcm_ours_portrait_s16 n13 seed=1042 -> 0.66s
+20:05:35 INFO generate lcm_ours_portrait_s16 n14 seed=1043 -> 0.66s
+20:05:36 INFO generate lcm_ours_portrait_s16 n15 seed=1044 -> 0.66s
+20:05:37 INFO generate lcm_ours_portrait_s16 n16 seed=1045 -> 0.66s
+20:05:37 INFO generate lcm_ours_portrait_s16 n17 seed=1046 -> 0.67s
+20:05:38 INFO generate lcm_ours_portrait_s16 n18 seed=1047 -> 0.67s
+20:05:39 INFO generate lcm_ours_portrait_s16 n19 seed=1048 -> 0.68s
+20:05:39 INFO generate lcm_ours_portrait_s16 n20 seed=1049 -> 0.67s
+20:05:40 INFO generate lcm_ours_portrait_s16 n21 seed=1050 -> 0.67s
+20:05:41 INFO generate lcm_ours_portrait_s16 n22 seed=1051 -> 0.66s
+20:05:41 INFO generate lcm_ours_portrait_s16 n23 seed=1052 -> 0.66s
+20:05:42 INFO generate lcm_ours_portrait_s16 n24 seed=1053 -> 0.67s
+20:05:43 INFO generate lcm_ours_portrait_s16 n25 seed=1054 -> 0.65s
+20:05:43 INFO generate lcm_ours_portrait_s16 n26 seed=1055 -> 0.66s
+20:05:44 INFO generate lcm_ours_portrait_s16 n27 seed=1056 -> 0.65s
+20:05:45 INFO generate lcm_ours_portrait_s16 n28 seed=1057 -> 0.67s
+20:05:45 INFO generate lcm_ours_portrait_s16 n29 seed=1058 -> 0.67s
+20:05:46 INFO generate lcm_ours_portrait_s16 n30 seed=1059 -> 0.66s
+20:05:46 INFO generate lcm_ours_portrait_s16: done in 39.7s
+20:05:51 INFO loaded student pipeline lcm_lora_ours_neutral (lora=/vol/ckpt/neutral/final rev=None) in 4.0s
+20:05:51 INFO generate lcm_ours_neutral_s1: 60/60 missing (steps=1 guidance=1.0 sampler=lcm)
+20:05:51 INFO generate lcm_ours_neutral_s1 f01 seed=1000 -> 0.12s
+20:05:51 INFO generate lcm_ours_neutral_s1 f02 seed=1001 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f03 seed=1002 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f04 seed=1003 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f05 seed=1004 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f06 seed=1005 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f07 seed=1006 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f08 seed=1007 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f09 seed=1008 -> 0.12s
+20:05:52 INFO generate lcm_ours_neutral_s1 f10 seed=1009 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f11 seed=1010 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f12 seed=1011 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f13 seed=1012 -> 0.11s
+20:05:53 INFO generate lcm_ours_neutral_s1 f14 seed=1013 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f15 seed=1014 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f16 seed=1015 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f17 seed=1016 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f18 seed=1017 -> 0.12s
+20:05:53 INFO generate lcm_ours_neutral_s1 f19 seed=1018 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f20 seed=1019 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f21 seed=1020 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f22 seed=1021 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f23 seed=1022 -> 0.11s
+20:05:54 INFO generate lcm_ours_neutral_s1 f24 seed=1023 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f25 seed=1024 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f26 seed=1025 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f27 seed=1026 -> 0.12s
+20:05:54 INFO generate lcm_ours_neutral_s1 f28 seed=1027 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 f29 seed=1028 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 f30 seed=1029 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n01 seed=1030 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n02 seed=1031 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n03 seed=1032 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n04 seed=1033 -> 0.12s
+20:05:55 INFO generate lcm_ours_neutral_s1 n05 seed=1034 -> 0.13s
+20:05:55 INFO generate lcm_ours_neutral_s1 n06 seed=1035 -> 0.13s
+20:05:56 INFO generate lcm_ours_neutral_s1 n07 seed=1036 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n08 seed=1037 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n09 seed=1038 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n10 seed=1039 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n11 seed=1040 -> 0.11s
+20:05:56 INFO generate lcm_ours_neutral_s1 n12 seed=1041 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n13 seed=1042 -> 0.12s
+20:05:56 INFO generate lcm_ours_neutral_s1 n14 seed=1043 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n15 seed=1044 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n16 seed=1045 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n17 seed=1046 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n18 seed=1047 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n19 seed=1048 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n20 seed=1049 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n21 seed=1050 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n22 seed=1051 -> 0.12s
+20:05:57 INFO generate lcm_ours_neutral_s1 n23 seed=1052 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n24 seed=1053 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n25 seed=1054 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n26 seed=1055 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n27 seed=1056 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n28 seed=1057 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n29 seed=1058 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1 n30 seed=1059 -> 0.12s
+20:05:58 INFO generate lcm_ours_neutral_s1: done in 7.1s
+20:06:00 INFO generate lcm_ours_neutral_s2: 60/60 missing (steps=2 guidance=1.0 sampler=lcm)
+20:06:00 INFO generate lcm_ours_neutral_s2 f01 seed=1000 -> 0.16s
+20:06:00 INFO generate lcm_ours_neutral_s2 f02 seed=1001 -> 0.15s
+20:06:00 INFO generate lcm_ours_neutral_s2 f03 seed=1002 -> 0.16s
+20:06:01 INFO generate lcm_ours_neutral_s2 f04 seed=1003 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f05 seed=1004 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f06 seed=1005 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f07 seed=1006 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f08 seed=1007 -> 0.15s
+20:06:01 INFO generate lcm_ours_neutral_s2 f09 seed=1008 -> 0.16s
+20:06:02 INFO generate lcm_ours_neutral_s2 f10 seed=1009 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f11 seed=1010 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f12 seed=1011 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f13 seed=1012 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f14 seed=1013 -> 0.16s
+20:06:02 INFO generate lcm_ours_neutral_s2 f15 seed=1014 -> 0.15s
+20:06:02 INFO generate lcm_ours_neutral_s2 f16 seed=1015 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f17 seed=1016 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f18 seed=1017 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f19 seed=1018 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f20 seed=1019 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f21 seed=1020 -> 0.15s
+20:06:03 INFO generate lcm_ours_neutral_s2 f22 seed=1021 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f23 seed=1022 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f24 seed=1023 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f25 seed=1024 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f26 seed=1025 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f27 seed=1026 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f28 seed=1027 -> 0.15s
+20:06:04 INFO generate lcm_ours_neutral_s2 f29 seed=1028 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 f30 seed=1029 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n01 seed=1030 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n02 seed=1031 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n03 seed=1032 -> 0.16s
+20:06:05 INFO generate lcm_ours_neutral_s2 n04 seed=1033 -> 0.15s
+20:06:05 INFO generate lcm_ours_neutral_s2 n05 seed=1034 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n06 seed=1035 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n07 seed=1036 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n08 seed=1037 -> 0.15s
+20:06:06 INFO generate lcm_ours_neutral_s2 n09 seed=1038 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n10 seed=1039 -> 0.16s
+20:06:06 INFO generate lcm_ours_neutral_s2 n11 seed=1040 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n12 seed=1041 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n13 seed=1042 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n14 seed=1043 -> 0.16s
+20:06:07 INFO generate lcm_ours_neutral_s2 n15 seed=1044 -> 0.16s
+20:06:07 INFO generate lcm_ours_neutral_s2 n16 seed=1045 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n17 seed=1046 -> 0.15s
+20:06:07 INFO generate lcm_ours_neutral_s2 n18 seed=1047 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n19 seed=1048 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n20 seed=1049 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n21 seed=1050 -> 0.15s
+20:06:08 INFO generate lcm_ours_neutral_s2 n22 seed=1051 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n23 seed=1052 -> 0.16s
+20:06:08 INFO generate lcm_ours_neutral_s2 n24 seed=1053 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n25 seed=1054 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n26 seed=1055 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n27 seed=1056 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n28 seed=1057 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n29 seed=1058 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2 n30 seed=1059 -> 0.16s
+20:06:09 INFO generate lcm_ours_neutral_s2: done in 9.3s
+20:06:11 INFO generate lcm_ours_neutral_s4: 60/60 missing (steps=4 guidance=1.0 sampler=lcm)
+20:06:11 INFO generate lcm_ours_neutral_s4 f01 seed=1000 -> 0.23s
+20:06:11 INFO generate lcm_ours_neutral_s4 f02 seed=1001 -> 0.22s
+20:06:11 INFO generate lcm_ours_neutral_s4 f03 seed=1002 -> 0.23s
+20:06:12 INFO generate lcm_ours_neutral_s4 f04 seed=1003 -> 0.25s
+20:06:12 INFO generate lcm_ours_neutral_s4 f05 seed=1004 -> 0.24s
+20:06:12 INFO generate lcm_ours_neutral_s4 f06 seed=1005 -> 0.26s
+20:06:12 INFO generate lcm_ours_neutral_s4 f07 seed=1006 -> 0.35s
+20:06:13 INFO generate lcm_ours_neutral_s4 f08 seed=1007 -> 0.33s
+20:06:13 INFO generate lcm_ours_neutral_s4 f09 seed=1008 -> 0.27s
+20:06:13 INFO generate lcm_ours_neutral_s4 f10 seed=1009 -> 0.32s
+20:06:14 INFO generate lcm_ours_neutral_s4 f11 seed=1010 -> 0.30s
+20:06:14 INFO generate lcm_ours_neutral_s4 f12 seed=1011 -> 0.29s
+20:06:14 INFO generate lcm_ours_neutral_s4 f13 seed=1012 -> 0.28s
+20:06:15 INFO generate lcm_ours_neutral_s4 f14 seed=1013 -> 0.29s
+20:06:15 INFO generate lcm_ours_neutral_s4 f15 seed=1014 -> 0.29s
+20:06:15 INFO generate lcm_ours_neutral_s4 f16 seed=1015 -> 0.31s
+20:06:15 INFO generate lcm_ours_neutral_s4 f17 seed=1016 -> 0.28s
+20:06:16 INFO generate lcm_ours_neutral_s4 f18 seed=1017 -> 0.29s
+20:06:16 INFO generate lcm_ours_neutral_s4 f19 seed=1018 -> 0.29s
+20:06:16 INFO generate lcm_ours_neutral_s4 f20 seed=1019 -> 0.29s
+20:06:17 INFO generate lcm_ours_neutral_s4 f21 seed=1020 -> 0.32s
+20:06:17 INFO generate lcm_ours_neutral_s4 f22 seed=1021 -> 0.30s
+20:06:17 INFO generate lcm_ours_neutral_s4 f23 seed=1022 -> 0.30s
+20:06:18 INFO generate lcm_ours_neutral_s4 f24 seed=1023 -> 0.30s
+20:06:18 INFO generate lcm_ours_neutral_s4 f25 seed=1024 -> 0.27s
+20:06:18 INFO generate lcm_ours_neutral_s4 f26 seed=1025 -> 0.24s
+20:06:18 INFO generate lcm_ours_neutral_s4 f27 seed=1026 -> 0.24s
+20:06:19 INFO generate lcm_ours_neutral_s4 f28 seed=1027 -> 0.24s
+20:06:19 INFO generate lcm_ours_neutral_s4 f29 seed=1028 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 f30 seed=1029 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 n01 seed=1030 -> 0.23s
+20:06:19 INFO generate lcm_ours_neutral_s4 n02 seed=1031 -> 0.22s
+20:06:20 INFO generate lcm_ours_neutral_s4 n03 seed=1032 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n04 seed=1033 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n05 seed=1034 -> 0.23s
+20:06:20 INFO generate lcm_ours_neutral_s4 n06 seed=1035 -> 0.24s
+20:06:21 INFO generate lcm_ours_neutral_s4 n07 seed=1036 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n08 seed=1037 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n09 seed=1038 -> 0.23s
+20:06:21 INFO generate lcm_ours_neutral_s4 n10 seed=1039 -> 0.22s
+20:06:21 INFO generate lcm_ours_neutral_s4 n11 seed=1040 -> 0.22s
+20:06:22 INFO generate lcm_ours_neutral_s4 n12 seed=1041 -> 0.23s
+20:06:22 INFO generate lcm_ours_neutral_s4 n13 seed=1042 -> 0.24s
+20:06:22 INFO generate lcm_ours_neutral_s4 n14 seed=1043 -> 0.23s
+20:06:22 INFO generate lcm_ours_neutral_s4 n15 seed=1044 -> 0.23s
+20:06:23 INFO generate lcm_ours_neutral_s4 n16 seed=1045 -> 0.22s
+20:06:23 INFO generate lcm_ours_neutral_s4 n17 seed=1046 -> 0.22s
+20:06:23 INFO generate lcm_ours_neutral_s4 n18 seed=1047 -> 0.23s
+20:06:23 INFO generate lcm_ours_neutral_s4 n19 seed=1048 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n20 seed=1049 -> 0.24s
+20:06:24 INFO generate lcm_ours_neutral_s4 n21 seed=1050 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n22 seed=1051 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n23 seed=1052 -> 0.23s
+20:06:24 INFO generate lcm_ours_neutral_s4 n24 seed=1053 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n25 seed=1054 -> 0.24s
+20:06:25 INFO generate lcm_ours_neutral_s4 n26 seed=1055 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n27 seed=1056 -> 0.23s
+20:06:25 INFO generate lcm_ours_neutral_s4 n28 seed=1057 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4 n29 seed=1058 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4 n30 seed=1059 -> 0.23s
+20:06:26 INFO generate lcm_ours_neutral_s4: done in 15.2s
+20:06:27 INFO generate lcm_ours_neutral_s8: 60/60 missing (steps=8 guidance=1.0 sampler=lcm)
+20:06:27 INFO generate lcm_ours_neutral_s8 f01 seed=1000 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f02 seed=1001 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f03 seed=1002 -> 0.38s
+20:06:28 INFO generate lcm_ours_neutral_s8 f04 seed=1003 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f05 seed=1004 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f06 seed=1005 -> 0.38s
+20:06:29 INFO generate lcm_ours_neutral_s8 f07 seed=1006 -> 0.38s
+20:06:30 INFO generate lcm_ours_neutral_s8 f08 seed=1007 -> 0.38s
+20:06:30 INFO generate lcm_ours_neutral_s8 f09 seed=1008 -> 0.38s
+20:06:31 INFO generate lcm_ours_neutral_s8 f10 seed=1009 -> 0.37s
+20:06:31 INFO generate lcm_ours_neutral_s8 f11 seed=1010 -> 0.37s
+20:06:31 INFO generate lcm_ours_neutral_s8 f12 seed=1011 -> 0.38s
+20:06:32 INFO generate lcm_ours_neutral_s8 f13 seed=1012 -> 0.37s
+20:06:32 INFO generate lcm_ours_neutral_s8 f14 seed=1013 -> 0.37s
+20:06:32 INFO generate lcm_ours_neutral_s8 f15 seed=1014 -> 0.38s
+20:06:33 INFO generate lcm_ours_neutral_s8 f16 seed=1015 -> 0.37s
+20:06:33 INFO generate lcm_ours_neutral_s8 f17 seed=1016 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f18 seed=1017 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f19 seed=1018 -> 0.37s
+20:06:34 INFO generate lcm_ours_neutral_s8 f20 seed=1019 -> 0.38s
+20:06:35 INFO generate lcm_ours_neutral_s8 f21 seed=1020 -> 0.38s
+20:06:35 INFO generate lcm_ours_neutral_s8 f22 seed=1021 -> 0.37s
+20:06:35 INFO generate lcm_ours_neutral_s8 f23 seed=1022 -> 0.37s
+20:06:36 INFO generate lcm_ours_neutral_s8 f24 seed=1023 -> 0.38s
+20:06:36 INFO generate lcm_ours_neutral_s8 f25 seed=1024 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f26 seed=1025 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f27 seed=1026 -> 0.38s
+20:06:37 INFO generate lcm_ours_neutral_s8 f28 seed=1027 -> 0.38s
+20:06:38 INFO generate lcm_ours_neutral_s8 f29 seed=1028 -> 0.38s
+20:06:38 INFO generate lcm_ours_neutral_s8 f30 seed=1029 -> 0.37s
+20:06:38 INFO generate lcm_ours_neutral_s8 n01 seed=1030 -> 0.38s
+20:06:39 INFO generate lcm_ours_neutral_s8 n02 seed=1031 -> 0.37s
+20:06:39 INFO generate lcm_ours_neutral_s8 n03 seed=1032 -> 0.39s
+20:06:40 INFO generate lcm_ours_neutral_s8 n04 seed=1033 -> 0.37s
+20:06:40 INFO generate lcm_ours_neutral_s8 n05 seed=1034 -> 0.38s
+20:06:40 INFO generate lcm_ours_neutral_s8 n06 seed=1035 -> 0.40s
+20:06:41 INFO generate lcm_ours_neutral_s8 n07 seed=1036 -> 0.37s
+20:06:41 INFO generate lcm_ours_neutral_s8 n08 seed=1037 -> 0.38s
+20:06:42 INFO generate lcm_ours_neutral_s8 n09 seed=1038 -> 0.37s
+20:06:42 INFO generate lcm_ours_neutral_s8 n10 seed=1039 -> 0.38s
+20:06:42 INFO generate lcm_ours_neutral_s8 n11 seed=1040 -> 0.37s
+20:06:43 INFO generate lcm_ours_neutral_s8 n12 seed=1041 -> 0.38s
+20:06:43 INFO generate lcm_ours_neutral_s8 n13 seed=1042 -> 0.37s
+20:06:43 INFO generate lcm_ours_neutral_s8 n14 seed=1043 -> 0.37s
+20:06:44 INFO generate lcm_ours_neutral_s8 n15 seed=1044 -> 0.38s
+20:06:44 INFO generate lcm_ours_neutral_s8 n16 seed=1045 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n17 seed=1046 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n18 seed=1047 -> 0.37s
+20:06:45 INFO generate lcm_ours_neutral_s8 n19 seed=1048 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n20 seed=1049 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n21 seed=1050 -> 0.38s
+20:06:46 INFO generate lcm_ours_neutral_s8 n22 seed=1051 -> 0.38s
+20:06:47 INFO generate lcm_ours_neutral_s8 n23 seed=1052 -> 0.38s
+20:06:47 INFO generate lcm_ours_neutral_s8 n24 seed=1053 -> 0.38s
+20:06:48 INFO generate lcm_ours_neutral_s8 n25 seed=1054 -> 0.39s
+20:06:48 INFO generate lcm_ours_neutral_s8 n26 seed=1055 -> 0.38s
+20:06:48 INFO generate lcm_ours_neutral_s8 n27 seed=1056 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8 n28 seed=1057 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8 n29 seed=1058 -> 0.39s
+20:06:49 INFO generate lcm_ours_neutral_s8 n30 seed=1059 -> 0.38s
+20:06:49 INFO generate lcm_ours_neutral_s8: done in 22.7s
+20:06:51 INFO generate lcm_ours_neutral_s16: 60/60 missing (steps=16 guidance=1.0 sampler=lcm)
+20:06:51 INFO generate lcm_ours_neutral_s16 f01 seed=1000 -> 0.67s
+20:06:52 INFO generate lcm_ours_neutral_s16 f02 seed=1001 -> 0.66s
+20:06:53 INFO generate lcm_ours_neutral_s16 f03 seed=1002 -> 0.66s
+20:06:53 INFO generate lcm_ours_neutral_s16 f04 seed=1003 -> 0.66s
+20:06:54 INFO generate lcm_ours_neutral_s16 f05 seed=1004 -> 0.67s
+20:06:55 INFO generate lcm_ours_neutral_s16 f06 seed=1005 -> 0.66s
+20:06:55 INFO generate lcm_ours_neutral_s16 f07 seed=1006 -> 0.67s
+20:06:56 INFO generate lcm_ours_neutral_s16 f08 seed=1007 -> 0.66s
+20:06:57 INFO generate lcm_ours_neutral_s16 f09 seed=1008 -> 0.68s
+20:06:57 INFO generate lcm_ours_neutral_s16 f10 seed=1009 -> 0.68s
+20:06:58 INFO generate lcm_ours_neutral_s16 f11 seed=1010 -> 0.67s
+20:06:59 INFO generate lcm_ours_neutral_s16 f12 seed=1011 -> 0.70s
+20:06:59 INFO generate lcm_ours_neutral_s16 f13 seed=1012 -> 0.67s
+20:07:00 INFO generate lcm_ours_neutral_s16 f14 seed=1013 -> 0.67s
+20:07:01 INFO generate lcm_ours_neutral_s16 f15 seed=1014 -> 0.67s
+20:07:01 INFO generate lcm_ours_neutral_s16 f16 seed=1015 -> 0.67s
+20:07:02 INFO generate lcm_ours_neutral_s16 f17 seed=1016 -> 0.67s
+20:07:03 INFO generate lcm_ours_neutral_s16 f18 seed=1017 -> 0.67s
+20:07:03 INFO generate lcm_ours_neutral_s16 f19 seed=1018 -> 0.67s
+20:07:04 INFO generate lcm_ours_neutral_s16 f20 seed=1019 -> 0.67s
+20:07:05 INFO generate lcm_ours_neutral_s16 f21 seed=1020 -> 0.67s
+20:07:06 INFO generate lcm_ours_neutral_s16 f22 seed=1021 -> 0.67s
+20:07:06 INFO generate lcm_ours_neutral_s16 f23 seed=1022 -> 0.68s
+20:07:07 INFO generate lcm_ours_neutral_s16 f24 seed=1023 -> 0.67s
+20:07:08 INFO generate lcm_ours_neutral_s16 f25 seed=1024 -> 0.68s
+20:07:08 INFO generate lcm_ours_neutral_s16 f26 seed=1025 -> 0.67s
+20:07:09 INFO generate lcm_ours_neutral_s16 f27 seed=1026 -> 0.68s
+20:07:10 INFO generate lcm_ours_neutral_s16 f28 seed=1027 -> 0.67s
+20:07:10 INFO generate lcm_ours_neutral_s16 f29 seed=1028 -> 0.67s
+20:07:11 INFO generate lcm_ours_neutral_s16 f30 seed=1029 -> 0.68s
+20:07:12 INFO generate lcm_ours_neutral_s16 n01 seed=1030 -> 0.67s
+20:07:12 INFO generate lcm_ours_neutral_s16 n02 seed=1031 -> 0.74s
+20:07:13 INFO generate lcm_ours_neutral_s16 n03 seed=1032 -> 0.69s
+20:07:14 INFO generate lcm_ours_neutral_s16 n04 seed=1033 -> 0.68s
+20:07:14 INFO generate lcm_ours_neutral_s16 n05 seed=1034 -> 0.68s
+20:07:15 INFO generate lcm_ours_neutral_s16 n06 seed=1035 -> 0.68s
+20:07:16 INFO generate lcm_ours_neutral_s16 n07 seed=1036 -> 0.68s
+20:07:16 INFO generate lcm_ours_neutral_s16 n08 seed=1037 -> 0.68s
+20:07:17 INFO generate lcm_ours_neutral_s16 n09 seed=1038 -> 0.69s
+20:07:18 INFO generate lcm_ours_neutral_s16 n10 seed=1039 -> 0.67s
+20:07:18 INFO generate lcm_ours_neutral_s16 n11 seed=1040 -> 0.66s
+20:07:19 INFO generate lcm_ours_neutral_s16 n12 seed=1041 -> 0.67s
+20:07:20 INFO generate lcm_ours_neutral_s16 n13 seed=1042 -> 0.67s
+20:07:20 INFO generate lcm_ours_neutral_s16 n14 seed=1043 -> 0.67s
+20:07:21 INFO generate lcm_ours_neutral_s16 n15 seed=1044 -> 0.67s
+20:07:22 INFO generate lcm_ours_neutral_s16 n16 seed=1045 -> 0.67s
+20:07:22 INFO generate lcm_ours_neutral_s16 n17 seed=1046 -> 0.68s
+20:07:23 INFO generate lcm_ours_neutral_s16 n18 seed=1047 -> 0.68s
+20:07:24 INFO generate lcm_ours_neutral_s16 n19 seed=1048 -> 0.67s
+20:07:24 INFO generate lcm_ours_neutral_s16 n20 seed=1049 -> 0.67s
+20:07:25 INFO generate lcm_ours_neutral_s16 n21 seed=1050 -> 0.67s
+20:07:26 INFO generate lcm_ours_neutral_s16 n22 seed=1051 -> 0.68s
+20:07:26 INFO generate lcm_ours_neutral_s16 n23 seed=1052 -> 0.67s
+20:07:27 INFO generate lcm_ours_neutral_s16 n24 seed=1053 -> 0.66s
+20:07:28 INFO generate lcm_ours_neutral_s16 n25 seed=1054 -> 0.67s
+20:07:28 INFO generate lcm_ours_neutral_s16 n26 seed=1055 -> 0.67s
+20:07:29 INFO generate lcm_ours_neutral_s16 n27 seed=1056 -> 0.68s
+20:07:30 INFO generate lcm_ours_neutral_s16 n28 seed=1057 -> 0.67s
+20:07:31 INFO generate lcm_ours_neutral_s16 n29 seed=1058 -> 0.68s
+20:07:31 INFO generate lcm_ours_neutral_s16 n30 seed=1059 -> 0.67s
+20:07:31 INFO generate lcm_ours_neutral_s16: done in 40.5s
+20:07:32 INFO latency teacher_dpm50: prompt=f05 seed=1004 warmup=5 reps=20
+20:07:32 INFO latency teacher_dpm50: gpu before: 1410 MHz, 1410 MHz, 37.12, 71.91 W, 0 %
+20:07:34 INFO latency teacher_dpm50: warmup 1/5 1.8194s (not recorded)
+20:07:36 INFO latency teacher_dpm50: warmup 2/5 1.8050s (not recorded)
+20:07:38 INFO latency teacher_dpm50: warmup 3/5 1.8135s (not recorded)
+20:07:40 INFO latency teacher_dpm50: warmup 4/5 1.8233s (not recorded)
+20:07:42 INFO latency teacher_dpm50: warmup 5/5 1.8211s (not recorded)
+20:07:43 INFO latency teacher_dpm50: rep 1/20 1.8057s
+20:07:45 INFO latency teacher_dpm50: rep 2/20 1.8282s
+20:07:47 INFO latency teacher_dpm50: rep 3/20 1.8015s
+20:07:49 INFO latency teacher_dpm50: rep 4/20 1.8185s
+20:07:51 INFO latency teacher_dpm50: rep 5/20 1.8364s
+20:07:53 INFO latency teacher_dpm50: rep 6/20 1.9062s
+20:07:54 INFO latency teacher_dpm50: rep 7/20 1.8616s
+20:07:56 INFO latency teacher_dpm50: rep 8/20 1.8710s
+20:22:44 INFO run s2 on NVIDIA A100-SXM4-40GB | versions {'torch': '2.5.1', 'diffusers': '0.31.0', 'transformers': '4.46.3', 'peft': '0.13.2', 'accelerate': '1.1.1', 'numpy': '1.26.4', 'lpips': '0.1.4', 'insightface': '0.7.3', 'onnxruntime': '1.19.2', 'huggingface_hub': '0.26.2'}
+20:22:44 INFO generate teacher_dpm50: all 60 images present, skip
+20:22:44 INFO generate lcm_official_s1: all 60 images present, skip
+20:22:44 INFO generate lcm_official_s2: all 60 images present, skip
+20:22:44 INFO generate lcm_official_s4: all 60 images present, skip
+20:22:44 INFO generate lcm_official_s8: all 60 images present, skip
+20:22:44 INFO generate lcm_official_s16: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_portrait_s1: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_portrait_s2: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_portrait_s4: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_portrait_s8: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_portrait_s16: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_neutral_s1: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_neutral_s2: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_neutral_s4: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_neutral_s8: all 60 images present, skip
+20:22:44 INFO generate lcm_ours_neutral_s16: all 60 images present, skip
+20:22:52 INFO loaded teacher pipeline in 8.3s
+20:22:52 INFO latency teacher_dpm50: prompt=f05 seed=1004 warmup=5 reps=20
+20:22:52 INFO latency teacher_dpm50: gpu before: 1095 MHz, 1410 MHz, 23.75, 57.24 W, 26 %
+20:22:55 INFO latency teacher_dpm50: warmup 1/5 2.8393s (not recorded)
+20:22:57 INFO latency teacher_dpm50: warmup 2/5 1.7709s (not recorded)
+20:22:59 INFO latency teacher_dpm50: warmup 3/5 1.7896s (not recorded)
+20:23:01 INFO latency teacher_dpm50: warmup 4/5 1.9443s (not recorded)
+20:23:02 INFO latency teacher_dpm50: warmup 5/5 1.7505s (not recorded)
+20:23:04 INFO latency teacher_dpm50: rep 1/20 1.7340s
+20:23:06 INFO latency teacher_dpm50: rep 2/20 1.7393s
+20:23:08 INFO latency teacher_dpm50: rep 3/20 1.7437s
+20:23:09 INFO latency teacher_dpm50: rep 4/20 1.8003s
+20:23:11 INFO latency teacher_dpm50: rep 5/20 1.8018s
+20:23:13 INFO latency teacher_dpm50: rep 6/20 1.7585s
+20:23:15 INFO latency teacher_dpm50: rep 7/20 1.7170s
+20:23:16 INFO latency teacher_dpm50: rep 8/20 1.7232s
+20:23:18 INFO latency teacher_dpm50: rep 9/20 1.7723s
+20:23:20 INFO latency teacher_dpm50: rep 10/20 1.7713s
+20:23:22 INFO latency teacher_dpm50: rep 11/20 1.7559s
+20:23:24 INFO latency teacher_dpm50: rep 12/20 1.7467s
+20:23:25 INFO latency teacher_dpm50: rep 13/20 1.9021s
+20:23:28 INFO latency teacher_dpm50: rep 14/20 2.1200s
+20:23:30 INFO latency teacher_dpm50: rep 15/20 2.1649s
+20:23:32 INFO latency teacher_dpm50: rep 16/20 1.7747s
+20:23:33 INFO latency teacher_dpm50: rep 17/20 1.7519s
+20:23:35 INFO latency teacher_dpm50: rep 18/20 1.8433s
+20:23:37 INFO latency teacher_dpm50: rep 19/20 1.8308s
+20:23:39 INFO latency teacher_dpm50: rep 20/20 1.8307s
+20:23:39 INFO latency teacher_dpm50: gpu after: 1410 MHz, 1410 MHz, 42.88, 231.77 W, 69 %
+20:23:39 INFO latency teacher_dpm50: median=1.7723s min=1.7170s max=2.1649s
+20:23:43 INFO loaded student pipeline lcm_lora_official (lora=latent-consistency/lcm-lora-sdv1-5 rev=cf2fced511dbe7e26c8d1d397e728fbab875db4b) in 3.6s
+20:23:43 INFO latency lcm_official_s1: prompt=f05 seed=1004 warmup=5 reps=20
+20:23:43 INFO latency lcm_official_s1: gpu before: 1215 MHz, 1410 MHz, 30.75, 63.31 W, 44 %
+20:23:44 INFO latency lcm_official_s1: warmup 1/5 0.2250s (not recorded)
+20:23:44 INFO latency lcm_official_s1: warmup 2/5 0.0942s (not recorded)
+20:23:44 INFO latency lcm_official_s1: warmup 3/5 0.0903s (not recorded)
+20:23:44 INFO latency lcm_official_s1: warmup 4/5 0.0901s (not recorded)
+20:23:44 INFO latency lcm_official_s1: warmup 5/5 0.0914s (not recorded)
+20:23:44 INFO latency lcm_official_s1: rep 1/20 0.0917s
+20:23:44 INFO latency lcm_official_s1: rep 2/20 0.0942s
+20:23:44 INFO latency lcm_official_s1: rep 3/20 0.0921s
+20:23:44 INFO latency lcm_official_s1: rep 4/20 0.0922s
+20:23:44 INFO latency lcm_official_s1: rep 5/20 0.0919s
+20:23:45 INFO latency lcm_official_s1: rep 6/20 0.0920s
+20:23:45 INFO latency lcm_official_s1: rep 7/20 0.0923s
+20:23:45 INFO latency lcm_official_s1: rep 8/20 0.0925s
+20:23:45 INFO latency lcm_official_s1: rep 9/20 0.0919s
+20:23:45 INFO latency lcm_official_s1: rep 10/20 0.0905s
+20:23:45 INFO latency lcm_official_s1: rep 11/20 0.0901s
+20:23:45 INFO latency lcm_official_s1: rep 12/20 0.0919s
+20:23:45 INFO latency lcm_official_s1: rep 13/20 0.0925s
+20:23:45 INFO latency lcm_official_s1: rep 14/20 0.0903s
+20:23:45 INFO latency lcm_official_s1: rep 15/20 0.0911s
+20:23:46 INFO latency lcm_official_s1: rep 16/20 0.0951s
+20:23:46 INFO latency lcm_official_s1: rep 17/20 0.0914s
+20:23:46 INFO latency lcm_official_s1: rep 18/20 0.0908s
+20:23:46 INFO latency lcm_official_s1: rep 19/20 0.0914s
+20:23:46 INFO latency lcm_official_s1: rep 20/20 0.0904s
+20:23:46 INFO latency lcm_official_s1: gpu after: 1410 MHz, 1410 MHz, 38.72, 158.74 W, 65 %
+20:23:46 INFO latency lcm_official_s1: median=0.0919s min=0.0901s max=0.0951s
+20:23:47 INFO latency lcm_official_s2: prompt=f05 seed=1004 warmup=5 reps=20
+20:23:47 INFO latency lcm_official_s2: gpu before: 1410 MHz, 1410 MHz, 32.31, 73.92 W, 0 %
+20:23:47 INFO latency lcm_official_s2: warmup 1/5 0.1288s (not recorded)
+20:23:47 INFO latency lcm_official_s2: warmup 2/5 0.1304s (not recorded)
+20:23:47 INFO latency lcm_official_s2: warmup 3/5 0.1286s (not recorded)
+20:23:47 INFO latency lcm_official_s2: warmup 4/5 0.1454s (not recorded)
+20:23:47 INFO latency lcm_official_s2: warmup 5/5 0.1481s (not recorded)
+20:23:48 INFO latency lcm_official_s2: rep 1/20 0.1366s
+20:23:48 INFO latency lcm_official_s2: rep 2/20 0.1358s
+20:23:48 INFO latency lcm_official_s2: rep 3/20 0.1290s
+20:23:48 INFO latency lcm_official_s2: rep 4/20 0.1283s
+20:23:48 INFO latency lcm_official_s2: rep 5/20 0.1275s
+20:23:48 INFO latency lcm_official_s2: rep 6/20 0.1303s
+20:23:48 INFO latency lcm_official_s2: rep 7/20 0.1271s
+20:23:48 INFO latency lcm_official_s2: rep 8/20 0.1301s
+20:23:49 INFO latency lcm_official_s2: rep 9/20 0.1297s
+20:23:49 INFO latency lcm_official_s2: rep 10/20 0.1253s
+20:23:49 INFO latency lcm_official_s2: rep 11/20 0.1237s
+20:23:49 INFO latency lcm_official_s2: rep 12/20 0.1270s
+20:23:49 INFO latency lcm_official_s2: rep 13/20 0.1269s
+20:23:49 INFO latency lcm_official_s2: rep 14/20 0.1269s
+20:23:49 INFO latency lcm_official_s2: rep 15/20 0.1285s
+20:23:49 INFO latency lcm_official_s2: rep 16/20 0.1253s
+20:23:50 INFO latency lcm_official_s2: rep 17/20 0.1265s
+20:23:50 INFO latency lcm_official_s2: rep 18/20 0.1253s
+20:23:50 INFO latency lcm_official_s2: rep 19/20 0.1290s
+20:23:50 INFO latency lcm_official_s2: rep 20/20 0.1296s
+20:23:50 INFO latency lcm_official_s2: gpu after: 1410 MHz, 1410 MHz, 39.97, 168.55 W, 61 %
+20:23:50 INFO latency lcm_official_s2: median=0.1283s min=0.1237s max=0.1366s
+20:23:51 INFO latency lcm_official_s4: prompt=f05 seed=1004 warmup=5 reps=20
+20:23:51 INFO latency lcm_official_s4: gpu before: 1410 MHz, 1410 MHz, 32.75, 73.92 W, 0 %
+20:23:51 INFO latency lcm_official_s4: warmup 1/5 0.2370s (not recorded)
+20:23:51 INFO latency lcm_official_s4: warmup 2/5 0.2305s (not recorded)
+20:23:51 INFO latency lcm_official_s4: warmup 3/5 0.2289s (not recorded)
+20:23:52 INFO latency lcm_official_s4: warmup 4/5 0.2383s (not recorded)
+20:23:52 INFO latency lcm_official_s4: warmup 5/5 0.2346s (not recorded)
+20:23:52 INFO latency lcm_official_s4: rep 1/20 0.2344s
+20:23:52 INFO latency lcm_official_s4: rep 2/20 0.2339s
+20:23:53 INFO latency lcm_official_s4: rep 3/20 0.2019s
+20:23:53 INFO latency lcm_official_s4: rep 4/20 0.2022s
+20:23:53 INFO latency lcm_official_s4: rep 5/20 0.2013s
+20:23:53 INFO latency lcm_official_s4: rep 6/20 0.2013s
+20:23:53 INFO latency lcm_official_s4: rep 7/20 0.2014s
+20:23:54 INFO latency lcm_official_s4: rep 8/20 0.2013s
+20:23:54 INFO latency lcm_official_s4: rep 9/20 0.2015s
+20:23:54 INFO latency lcm_official_s4: rep 10/20 0.2005s
+20:23:54 INFO latency lcm_official_s4: rep 11/20 0.2014s
+20:23:54 INFO latency lcm_official_s4: rep 12/20 0.2014s
+20:23:55 INFO latency lcm_official_s4: rep 13/20 0.2020s
+20:23:55 INFO latency lcm_official_s4: rep 14/20 0.2007s
+20:23:55 INFO latency lcm_official_s4: rep 15/20 0.2020s
+20:23:55 INFO latency lcm_official_s4: rep 16/20 0.2018s
+20:23:55 INFO latency lcm_official_s4: rep 17/20 0.2029s
+20:23:56 INFO latency lcm_official_s4: rep 18/20 0.2015s
+20:23:56 INFO latency lcm_official_s4: rep 19/20 0.2009s
+20:23:56 INFO latency lcm_official_s4: rep 20/20 0.2036s
+20:23:56 INFO latency lcm_official_s4: gpu after: 1410 MHz, 1410 MHz, 38.09, 158.14 W, 56 %
+20:23:56 INFO latency lcm_official_s4: median=0.2015s min=0.2005s max=0.2344s
+20:23:57 INFO latency lcm_official_s8: prompt=f05 seed=1004 warmup=5 reps=20
+20:23:57 INFO latency lcm_official_s8: gpu before: 1410 MHz, 1410 MHz, 32.16, 73.92 W, 0 %
+20:23:58 INFO latency lcm_official_s8: warmup 1/5 0.3495s (not recorded)
+20:23:58 INFO latency lcm_official_s8: warmup 2/5 0.3459s (not recorded)
+20:23:59 INFO latency lcm_official_s8: warmup 3/5 0.3440s (not recorded)
+20:23:59 INFO latency lcm_official_s8: warmup 4/5 0.3366s (not recorded)
+20:23:59 INFO latency lcm_official_s8: warmup 5/5 0.3359s (not recorded)
+20:24:00 INFO latency lcm_official_s8: rep 1/20 0.3395s
+20:24:00 INFO latency lcm_official_s8: rep 2/20 0.3375s
+20:24:00 INFO latency lcm_official_s8: rep 3/20 0.3401s
+20:24:01 INFO latency lcm_official_s8: rep 4/20 0.3562s
+20:24:01 INFO latency lcm_official_s8: rep 5/20 0.3599s
+20:24:01 INFO latency lcm_official_s8: rep 6/20 0.3589s
+20:24:02 INFO latency lcm_official_s8: rep 7/20 0.3529s
+20:24:02 INFO latency lcm_official_s8: rep 8/20 0.3559s
+20:24:02 INFO latency lcm_official_s8: rep 9/20 0.3536s
+20:24:03 INFO latency lcm_official_s8: rep 10/20 0.3549s
+20:24:03 INFO latency lcm_official_s8: rep 11/20 0.3551s
+20:24:03 INFO latency lcm_official_s8: rep 12/20 0.3567s
+20:24:04 INFO latency lcm_official_s8: rep 13/20 0.3539s
+20:24:04 INFO latency lcm_official_s8: rep 14/20 0.3587s
+20:24:04 INFO latency lcm_official_s8: rep 15/20 0.3514s
+20:24:05 INFO latency lcm_official_s8: rep 16/20 0.3521s
+20:24:05 INFO latency lcm_official_s8: rep 17/20 0.3557s
+20:24:06 INFO latency lcm_official_s8: rep 18/20 0.3548s
+20:24:06 INFO latency lcm_official_s8: rep 19/20 0.3508s
+20:24:06 INFO latency lcm_official_s8: rep 20/20 0.3512s
+20:24:06 INFO latency lcm_official_s8: gpu after: 1410 MHz, 1410 MHz, 37.94, 167.88 W, 49 %
+20:24:06 INFO latency lcm_official_s8: median=0.3548s min=0.3375s max=0.3599s
+20:24:07 INFO latency lcm_official_s16: prompt=f05 seed=1004 warmup=5 reps=20
+20:24:07 INFO latency lcm_official_s16: gpu before: 1410 MHz, 1410 MHz, 32.47, 74.05 W, 0 %
+20:24:08 INFO latency lcm_official_s16: warmup 1/5 0.6386s (not recorded)
+20:24:09 INFO latency lcm_official_s16: warmup 2/5 0.6365s (not recorded)
+20:24:09 INFO latency lcm_official_s16: warmup 3/5 0.6363s (not recorded)
+20:24:10 INFO latency lcm_official_s16: warmup 4/5 0.6351s (not recorded)
+20:24:10 INFO latency lcm_official_s16: warmup 5/5 0.6429s (not recorded)
+20:24:11 INFO latency lcm_official_s16: rep 1/20 0.6351s
+20:24:12 INFO latency lcm_official_s16: rep 2/20 0.7362s
+20:24:13 INFO latency lcm_official_s16: rep 3/20 0.7584s
+20:24:13 INFO latency lcm_official_s16: rep 4/20 0.7458s
+20:24:14 INFO latency lcm_official_s16: rep 5/20 0.7502s
+20:24:15 INFO latency lcm_official_s16: rep 6/20 0.7504s
+20:24:16 INFO latency lcm_official_s16: rep 7/20 0.7495s
+20:24:16 INFO latency lcm_official_s16: rep 8/20 0.7471s
+20:24:17 INFO latency lcm_official_s16: rep 9/20 0.7484s
+20:24:18 INFO latency lcm_official_s16: rep 10/20 0.7389s
+20:24:18 INFO latency lcm_official_s16: rep 11/20 0.6680s
+20:24:19 INFO latency lcm_official_s16: rep 12/20 0.6017s
+20:24:20 INFO latency lcm_official_s16: rep 13/20 0.6099s
+20:24:20 INFO latency lcm_official_s16: rep 14/20 0.6034s
+20:24:21 INFO latency lcm_official_s16: rep 15/20 0.6019s
+20:24:22 INFO latency lcm_official_s16: rep 16/20 0.6110s
+20:24:22 INFO latency lcm_official_s16: rep 17/20 0.6067s
+20:24:23 INFO latency lcm_official_s16: rep 18/20 0.6117s
+20:24:23 INFO latency lcm_official_s16: rep 19/20 0.6152s
+20:24:24 INFO latency lcm_official_s16: rep 20/20 0.6164s
+20:24:24 INFO latency lcm_official_s16: gpu after: 1410 MHz, 1410 MHz, 37.06, 171.28 W, 53 %
+20:24:24 INFO latency lcm_official_s16: median=0.6680s min=0.6017s max=0.7584s
+20:24:28 INFO loaded student pipeline lcm_lora_ours_portrait (lora=/vol/ckpt/portrait/final rev=None) in 3.3s
+20:24:28 INFO latency lcm_ours_portrait_s1: prompt=f05 seed=1004 warmup=5 reps=20
+20:24:28 INFO latency lcm_ours_portrait_s1: gpu before: 1395 MHz, 1410 MHz, 29.53, 72.54 W, 46 %
+20:24:28 INFO latency lcm_ours_portrait_s1: warmup 1/5 0.0980s (not recorded)
+20:24:29 INFO latency lcm_ours_portrait_s1: warmup 2/5 0.0880s (not recorded)
+20:24:29 INFO latency lcm_ours_portrait_s1: warmup 3/5 0.0873s (not recorded)
+20:24:29 INFO latency lcm_ours_portrait_s1: warmup 4/5 0.0874s (not recorded)
+20:24:29 INFO latency lcm_ours_portrait_s1: warmup 5/5 0.0873s (not recorded)
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 1/20 0.0873s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 2/20 0.0876s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 3/20 0.0876s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 4/20 0.0878s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 5/20 0.0890s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 6/20 0.0886s
+20:24:29 INFO latency lcm_ours_portrait_s1: rep 7/20 0.0888s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 8/20 0.0894s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 9/20 0.0943s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 10/20 0.0924s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 11/20 0.0990s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 12/20 0.0970s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 13/20 0.0972s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 14/20 0.0971s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 15/20 0.0971s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 16/20 0.0972s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 17/20 0.0975s
+20:24:30 INFO latency lcm_ours_portrait_s1: rep 18/20 0.0875s
+20:24:31 INFO latency lcm_ours_portrait_s1: rep 19/20 0.0870s
+20:24:31 INFO latency lcm_ours_portrait_s1: rep 20/20 0.0872s
+20:24:31 INFO latency lcm_ours_portrait_s1: gpu after: 1410 MHz, 1410 MHz, 37.16, 146.50 W, 59 %
+20:24:31 INFO latency lcm_ours_portrait_s1: median=0.0894s min=0.0870s max=0.0990s
+20:24:32 INFO latency lcm_ours_portrait_s2: prompt=f05 seed=1004 warmup=5 reps=20
+20:24:32 INFO latency lcm_ours_portrait_s2: gpu before: 1410 MHz, 1410 MHz, 30.69, 73.04 W, 0 %
+20:24:32 INFO latency lcm_ours_portrait_s2: warmup 1/5 0.1268s (not recorded)
+20:24:32 INFO latency lcm_ours_portrait_s2: warmup 2/5 0.1249s (not recorded)
+20:24:32 INFO latency lcm_ours_portrait_s2: warmup 3/5 0.1230s (not recorded)
+20:24:32 INFO latency lcm_ours_portrait_s2: warmup 4/5 0.1217s (not recorded)
+20:24:32 INFO latency lcm_ours_portrait_s2: warmup 5/5 0.1233s (not recorded)
+20:24:32 INFO latency lcm_ours_portrait_s2: rep 1/20 0.1253s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 2/20 0.1227s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 3/20 0.1218s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 4/20 0.1219s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 5/20 0.1288s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 6/20 0.1230s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 7/20 0.1234s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 8/20 0.1248s
+20:24:33 INFO latency lcm_ours_portrait_s2: rep 9/20 0.1251s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 10/20 0.1246s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 11/20 0.1243s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 12/20 0.1235s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 13/20 0.1230s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 14/20 0.1227s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 15/20 0.1231s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 16/20 0.1237s
+20:24:34 INFO latency lcm_ours_portrait_s2: rep 17/20 0.1240s
+20:24:35 INFO latency lcm_ours_portrait_s2: rep 18/20 0.1231s
+20:24:35 INFO latency lcm_ours_portrait_s2: rep 19/20 0.1241s
+20:24:35 INFO latency lcm_ours_portrait_s2: rep 20/20 0.1229s
+20:24:35 INFO latency lcm_ours_portrait_s2: gpu after: 1410 MHz, 1410 MHz, 38.16, 206.73 W, 61 %
+20:24:35 INFO latency lcm_ours_portrait_s2: median=0.1235s min=0.1218s max=0.1288s
+20:24:36 INFO latency lcm_ours_portrait_s4: prompt=f05 seed=1004 warmup=5 reps=20
+20:24:36 INFO latency lcm_ours_portrait_s4: gpu before: 1410 MHz, 1410 MHz, 30.91, 73.75 W, 0 %
+20:24:36 INFO latency lcm_ours_portrait_s4: warmup 1/5 0.1977s (not recorded)
+20:24:36 INFO latency lcm_ours_portrait_s4: warmup 2/5 0.1924s (not recorded)
+20:24:36 INFO latency lcm_ours_portrait_s4: warmup 3/5 0.1934s (not recorded)
+20:24:37 INFO latency lcm_ours_portrait_s4: warmup 4/5 0.1952s (not recorded)
+20:24:37 INFO latency lcm_ours_portrait_s4: warmup 5/5 0.1938s (not recorded)
+20:24:37 INFO latency lcm_ours_portrait_s4: rep 1/20 0.1947s
+20:24:37 INFO latency lcm_ours_portrait_s4: rep 2/20 0.1951s
+20:24:37 INFO latency lcm_ours_portrait_s4: rep 3/20 0.1986s
+20:24:38 INFO latency lcm_ours_portrait_s4: rep 4/20 0.1950s
+20:24:38 INFO latency lcm_ours_portrait_s4: rep 5/20 0.1927s
+20:24:38 INFO latency lcm_ours_portrait_s4: rep 6/20 0.1955s
+20:24:38 INFO latency lcm_ours_portrait_s4: rep 7/20 0.1956s
+20:24:38 INFO latency lcm_ours_portrait_s4: rep 8/20 0.1922s
+20:24:39 INFO latency lcm_ours_portrait_s4: rep 9/20 0.1933s
+20:24:39 INFO latency lcm_ours_portrait_s4: rep 10/20 0.1922s
+20:24:39 INFO latency lcm_ours_portrait_s4: rep 11/20 0.1916s
+20:24:39 INFO latency lcm_ours_portrait_s4: rep 12/20 0.1945s
+20:24:39 INFO latency lcm_ours_portrait_s4: rep 13/20 0.1939s
+20:24:40 INFO latency lcm_ours_portrait_s4: rep 14/20 0.1952s
+20:24:40 INFO latency lcm_ours_portrait_s4: rep 15/20 0.1909s
+20:24:40 INFO latency lcm_ours_portrait_s4: rep 16/20 0.1934s
+20:24:40 INFO latency lcm_ours_portrait_s4: rep 17/20 0.2012s
+20:24:40 INFO latency lcm_ours_portrait_s4: rep 18/20 0.1936s
+20:24:41 INFO latency lcm_ours_portrait_s4: rep 19/20 0.1950s
+20:24:41 INFO latency lcm_ours_portrait_s4: rep 20/20 0.1944s
+20:24:41 INFO latency lcm_ours_portrait_s4: gpu after: 1410 MHz, 1410 MHz, 37.72, 163.99 W, 58 %
+20:24:41 INFO latency lcm_ours_portrait_s4: median=0.1945s min=0.1909s max=0.2012s
+20:24:42 INFO latency lcm_ours_portrait_s8: prompt=f05 seed=1004 warmup=5 reps=20
+20:24:42 INFO latency lcm_ours_portrait_s8: gpu before: 1410 MHz, 1410 MHz, 31.16, 73.04 W, 0 %
+20:24:42 INFO latency lcm_ours_portrait_s8: warmup 1/5 0.3355s (not recorded)
+20:24:42 INFO latency lcm_ours_portrait_s8: warmup 2/5 0.3319s (not recorded)
+20:24:43 INFO latency lcm_ours_portrait_s8: warmup 3/5 0.3331s (not recorded)
+20:24:43 INFO latency lcm_ours_portrait_s8: warmup 4/5 0.3310s (not recorded)
+20:24:43 INFO latency lcm_ours_portrait_s8: warmup 5/5 0.3355s (not recorded)
+20:24:44 INFO latency lcm_ours_portrait_s8: rep 1/20 0.3367s
+20:24:44 INFO latency lcm_ours_portrait_s8: rep 2/20 0.3391s
+20:24:44 INFO latency lcm_ours_portrait_s8: rep 3/20 0.3365s
+20:24:45 INFO latency lcm_ours_portrait_s8: rep 4/20 0.3362s
+20:24:45 INFO latency lcm_ours_portrait_s8: rep 5/20 0.3363s
+20:24:45 INFO latency lcm_ours_portrait_s8: rep 6/20 0.3396s
+20:24:46 INFO latency lcm_ours_portrait_s8: rep 7/20 0.3338s
+20:24:46 INFO latency lcm_ours_portrait_s8: rep 8/20 0.3351s
+20:24:46 INFO latency lcm_ours_portrait_s8: rep 9/20 0.3315s
+20:24:47 INFO latency lcm_ours_portrait_s8: rep 10/20 0.3343s
+20:24:47 INFO latency lcm_ours_portrait_s8: rep 11/20 0.3331s
+20:24:47 INFO latency lcm_ours_portrait_s8: rep 12/20 0.3319s
+20:24:48 INFO latency lcm_ours_portrait_s8: rep 13/20 0.3387s
+20:24:48 INFO latency lcm_ours_portrait_s8: rep 14/20 0.3366s
+08:47:59 INFO run s2 on NVIDIA A100-SXM4-40GB | versions {'torch': '2.5.1', 'diffusers': '0.31.0', 'transformers': '4.46.3', 'peft': '0.13.2', 'accelerate': '1.1.1', 'numpy': '1.26.4', 'lpips': '0.1.4', 'insightface': '0.7.3', 'onnxruntime': '1.19.2', 'huggingface_hub': '0.26.2'}
+08:48:00 INFO generate teacher_dpm50: all 60 images present, skip
+08:48:00 INFO generate lcm_official_s1: all 60 images present, skip
+08:48:00 INFO generate lcm_official_s2: all 60 images present, skip
+08:48:00 INFO generate lcm_official_s4: all 60 images present, skip
+08:48:00 INFO generate lcm_official_s8: all 60 images present, skip
+08:48:00 INFO generate lcm_official_s16: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_portrait_s1: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_portrait_s2: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_portrait_s4: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_portrait_s8: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_portrait_s16: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_neutral_s1: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_neutral_s2: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_neutral_s4: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_neutral_s8: all 60 images present, skip
+08:48:00 INFO generate lcm_ours_neutral_s16: all 60 images present, skip
+08:48:07 INFO loaded teacher pipeline in 7.6s
+08:48:07 INFO latency teacher_dpm50: prompt=f05 seed=1004 warmup=5 reps=20
+08:48:07 INFO latency teacher_dpm50: gpu before: 1095 MHz, 1410 MHz, 34.38, 67.10 W, 2 %
+08:48:10 INFO latency teacher_dpm50: warmup 1/5 2.2699s (not recorded)
+08:48:11 INFO latency teacher_dpm50: warmup 2/5 1.6137s (not recorded)
+08:48:13 INFO latency teacher_dpm50: warmup 3/5 1.5520s (not recorded)
+08:48:14 INFO latency teacher_dpm50: warmup 4/5 1.5598s (not recorded)
+08:48:16 INFO latency teacher_dpm50: warmup 5/5 1.5610s (not recorded)
+08:48:18 INFO latency teacher_dpm50: rep 1/20 1.5531s
+08:48:19 INFO latency teacher_dpm50: rep 2/20 1.5497s
+08:48:21 INFO latency teacher_dpm50: rep 3/20 1.5457s
+08:48:22 INFO latency teacher_dpm50: rep 4/20 1.5504s
+08:48:24 INFO latency teacher_dpm50: rep 5/20 1.5456s
+08:48:25 INFO latency teacher_dpm50: rep 6/20 1.5317s
+08:48:27 INFO latency teacher_dpm50: rep 7/20 1.5564s
+08:48:28 INFO latency teacher_dpm50: rep 8/20 1.5800s
+08:48:30 INFO latency teacher_dpm50: rep 9/20 1.5562s
+08:48:32 INFO latency teacher_dpm50: rep 10/20 1.5417s
+08:48:33 INFO latency teacher_dpm50: rep 11/20 1.5456s
+08:48:35 INFO latency teacher_dpm50: rep 12/20 1.5442s
+08:48:36 INFO latency teacher_dpm50: rep 13/20 1.5451s
+08:48:38 INFO latency teacher_dpm50: rep 14/20 1.5665s
+08:48:39 INFO latency teacher_dpm50: rep 15/20 1.5511s
+08:48:41 INFO latency teacher_dpm50: rep 16/20 1.5525s
+08:48:42 INFO latency teacher_dpm50: rep 17/20 1.5541s
+08:48:44 INFO latency teacher_dpm50: rep 18/20 1.5447s
+08:48:46 INFO latency teacher_dpm50: rep 19/20 1.5346s
+08:48:47 INFO latency teacher_dpm50: rep 20/20 1.5416s
+08:48:47 INFO latency teacher_dpm50: gpu after: 1410 MHz, 1410 MHz, 56.66, 303.81 W, 83 %
+08:48:47 INFO latency teacher_dpm50: median=1.5497s min=1.5317s max=1.5800s
+08:48:52 INFO loaded student pipeline lcm_lora_official (lora=latent-consistency/lcm-lora-sdv1-5 rev=cf2fced511dbe7e26c8d1d397e728fbab875db4b) in 3.6s
+08:48:52 INFO latency lcm_official_s1: prompt=f05 seed=1004 warmup=5 reps=20
+08:48:52 INFO latency lcm_official_s1: gpu before: 1095 MHz, 1410 MHz, 42.94, 70.73 W, 37 %
+08:48:52 INFO latency lcm_official_s1: warmup 1/5 0.2035s (not recorded)
+08:48:52 INFO latency lcm_official_s1: warmup 2/5 0.0952s (not recorded)
+08:48:52 INFO latency lcm_official_s1: warmup 3/5 0.0908s (not recorded)
+08:48:52 INFO latency lcm_official_s1: warmup 4/5 0.0861s (not recorded)
+08:48:52 INFO latency lcm_official_s1: warmup 5/5 0.0895s (not recorded)
+08:48:52 INFO latency lcm_official_s1: rep 1/20 0.0862s
+08:48:53 INFO latency lcm_official_s1: rep 2/20 0.0825s
+08:48:53 INFO latency lcm_official_s1: rep 3/20 0.0821s
+08:48:53 INFO latency lcm_official_s1: rep 4/20 0.0857s
+08:48:53 INFO latency lcm_official_s1: rep 5/20 0.0882s
+08:48:53 INFO latency lcm_official_s1: rep 6/20 0.0888s
+08:48:53 INFO latency lcm_official_s1: rep 7/20 0.0863s
+08:48:53 INFO latency lcm_official_s1: rep 8/20 0.0876s
+08:48:53 INFO latency lcm_official_s1: rep 9/20 0.0870s
+08:48:53 INFO latency lcm_official_s1: rep 10/20 0.0863s
+08:48:53 INFO latency lcm_official_s1: rep 11/20 0.0831s
+08:48:53 INFO latency lcm_official_s1: rep 12/20 0.0830s
+08:48:54 INFO latency lcm_official_s1: rep 13/20 0.0831s
+08:48:54 INFO latency lcm_official_s1: rep 14/20 0.0900s
+08:48:54 INFO latency lcm_official_s1: rep 15/20 0.0904s
+08:48:54 INFO latency lcm_official_s1: rep 16/20 0.0849s
+08:48:54 INFO latency lcm_official_s1: rep 17/20 0.0834s
+08:48:54 INFO latency lcm_official_s1: rep 18/20 0.0825s
+08:48:54 INFO latency lcm_official_s1: rep 19/20 0.0827s
+08:48:54 INFO latency lcm_official_s1: rep 20/20 0.0820s
+08:48:54 INFO latency lcm_official_s1: gpu after: 1410 MHz, 1410 MHz, 50.78, 197.78 W, 61 %
+08:48:54 INFO latency lcm_official_s1: median=0.0857s min=0.0820s max=0.0904s
+08:48:55 INFO latency lcm_official_s2: prompt=f05 seed=1004 warmup=5 reps=20
+08:48:55 INFO latency lcm_official_s2: gpu before: 1410 MHz, 1410 MHz, 44.84, 89.08 W, 0 %
+08:48:55 INFO latency lcm_official_s2: warmup 1/5 0.1270s (not recorded)
+08:48:55 INFO latency lcm_official_s2: warmup 2/5 0.1189s (not recorded)
+08:48:55 INFO latency lcm_official_s2: warmup 3/5 0.1150s (not recorded)
+08:48:55 INFO latency lcm_official_s2: warmup 4/5 0.1159s (not recorded)
+08:48:55 INFO latency lcm_official_s2: warmup 5/5 0.1206s (not recorded)
+08:48:55 INFO latency lcm_official_s2: rep 1/20 0.1202s
+08:48:56 INFO latency lcm_official_s2: rep 2/20 0.1169s
+08:48:56 INFO latency lcm_official_s2: rep 3/20 0.1169s
+08:48:56 INFO latency lcm_official_s2: rep 4/20 0.1215s
+08:48:56 INFO latency lcm_official_s2: rep 5/20 0.1201s
+08:48:56 INFO latency lcm_official_s2: rep 6/20 0.1206s
+08:48:56 INFO latency lcm_official_s2: rep 7/20 0.1214s
+08:48:56 INFO latency lcm_official_s2: rep 8/20 0.1158s
+08:48:56 INFO latency lcm_official_s2: rep 9/20 0.1129s
+08:48:57 INFO latency lcm_official_s2: rep 10/20 0.1163s
+08:48:57 INFO latency lcm_official_s2: rep 11/20 0.1183s
+08:48:57 INFO latency lcm_official_s2: rep 12/20 0.1170s
+08:48:57 INFO latency lcm_official_s2: rep 13/20 0.1193s
+08:48:57 INFO latency lcm_official_s2: rep 14/20 0.1193s
+08:48:57 INFO latency lcm_official_s2: rep 15/20 0.1191s
+08:48:57 INFO latency lcm_official_s2: rep 16/20 0.1144s
+08:48:57 INFO latency lcm_official_s2: rep 17/20 0.1190s
+08:48:57 INFO latency lcm_official_s2: rep 18/20 0.1179s
+08:48:58 INFO latency lcm_official_s2: rep 19/20 0.1139s
+08:48:58 INFO latency lcm_official_s2: rep 20/20 0.1146s
+08:48:58 INFO latency lcm_official_s2: gpu after: 1410 MHz, 1410 MHz, 50.62, 291.52 W, 68 %
+08:48:58 INFO latency lcm_official_s2: median=0.1183s min=0.1129s max=0.1215s
+08:48:58 INFO latency lcm_official_s4: prompt=f05 seed=1004 warmup=5 reps=20
+08:48:58 INFO latency lcm_official_s4: gpu before: 1410 MHz, 1410 MHz, 45.03, 89.35 W, 0 %
+08:48:59 INFO latency lcm_official_s4: warmup 1/5 0.1839s (not recorded)
+08:48:59 INFO latency lcm_official_s4: warmup 2/5 0.1821s (not recorded)
+08:48:59 INFO latency lcm_official_s4: warmup 3/5 0.1895s (not recorded)
+08:48:59 INFO latency lcm_official_s4: warmup 4/5 0.1813s (not recorded)
+08:48:59 INFO latency lcm_official_s4: warmup 5/5 0.1817s (not recorded)
+08:48:59 INFO latency lcm_official_s4: rep 1/20 0.1818s
+08:49:00 INFO latency lcm_official_s4: rep 2/20 0.1818s
+08:49:00 INFO latency lcm_official_s4: rep 3/20 0.1785s
+08:49:00 INFO latency lcm_official_s4: rep 4/20 0.1826s
+08:49:00 INFO latency lcm_official_s4: rep 5/20 0.1808s
+08:49:00 INFO latency lcm_official_s4: rep 6/20 0.1776s
+08:49:01 INFO latency lcm_official_s4: rep 7/20 0.1787s
+08:49:01 INFO latency lcm_official_s4: rep 8/20 0.1888s
+08:49:01 INFO latency lcm_official_s4: rep 9/20 0.1897s
+08:49:01 INFO latency lcm_official_s4: rep 10/20 0.1845s
+08:49:01 INFO latency lcm_official_s4: rep 11/20 0.1790s
+08:49:01 INFO latency lcm_official_s4: rep 12/20 0.1754s
+08:49:02 INFO latency lcm_official_s4: rep 13/20 0.1794s
+08:49:02 INFO latency lcm_official_s4: rep 14/20 0.1859s
+08:49:02 INFO latency lcm_official_s4: rep 15/20 0.1892s
+08:49:02 INFO latency lcm_official_s4: rep 16/20 0.1822s
+08:49:02 INFO latency lcm_official_s4: rep 17/20 0.1823s
+08:49:03 INFO latency lcm_official_s4: rep 18/20 0.1884s
+08:49:03 INFO latency lcm_official_s4: rep 19/20 0.1816s
+08:49:03 INFO latency lcm_official_s4: rep 20/20 0.1826s
+08:49:03 INFO latency lcm_official_s4: gpu after: 1410 MHz, 1410 MHz, 50.78, 284.52 W, 61 %
+08:49:03 INFO latency lcm_official_s4: median=0.1822s min=0.1754s max=0.1897s
+08:49:04 INFO latency lcm_official_s8: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:04 INFO latency lcm_official_s8: gpu before: 1410 MHz, 1410 MHz, 44.50, 88.71 W, 0 %
+08:49:04 INFO latency lcm_official_s8: warmup 1/5 0.3117s (not recorded)
+08:49:04 INFO latency lcm_official_s8: warmup 2/5 0.3121s (not recorded)
+08:49:05 INFO latency lcm_official_s8: warmup 3/5 0.3083s (not recorded)
+08:49:05 INFO latency lcm_official_s8: warmup 4/5 0.3088s (not recorded)
+08:49:05 INFO latency lcm_official_s8: warmup 5/5 0.3094s (not recorded)
+08:49:06 INFO latency lcm_official_s8: rep 1/20 0.3054s
+08:49:06 INFO latency lcm_official_s8: rep 2/20 0.3023s
+08:49:06 INFO latency lcm_official_s8: rep 3/20 0.3060s
+08:49:07 INFO latency lcm_official_s8: rep 4/20 0.3139s
+08:49:07 INFO latency lcm_official_s8: rep 5/20 0.3069s
+08:49:07 INFO latency lcm_official_s8: rep 6/20 0.3087s
+08:49:08 INFO latency lcm_official_s8: rep 7/20 0.3095s
+08:49:08 INFO latency lcm_official_s8: rep 8/20 0.3048s
+08:49:08 INFO latency lcm_official_s8: rep 9/20 0.3017s
+08:49:08 INFO latency lcm_official_s8: rep 10/20 0.3010s
+08:49:09 INFO latency lcm_official_s8: rep 11/20 0.3258s
+08:49:09 INFO latency lcm_official_s8: rep 12/20 0.3074s
+08:49:09 INFO latency lcm_official_s8: rep 13/20 0.3048s
+08:49:10 INFO latency lcm_official_s8: rep 14/20 0.3034s
+08:49:10 INFO latency lcm_official_s8: rep 15/20 0.3030s
+08:49:10 INFO latency lcm_official_s8: rep 16/20 0.3109s
+08:49:11 INFO latency lcm_official_s8: rep 17/20 0.3036s
+08:49:11 INFO latency lcm_official_s8: rep 18/20 0.3040s
+08:49:11 INFO latency lcm_official_s8: rep 19/20 0.3039s
+08:49:12 INFO latency lcm_official_s8: rep 20/20 0.3143s
+08:49:12 INFO latency lcm_official_s8: gpu after: 1410 MHz, 1410 MHz, 51.44, 197.24 W, 58 %
+08:49:12 INFO latency lcm_official_s8: median=0.3054s min=0.3010s max=0.3258s
+08:49:12 INFO latency lcm_official_s16: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:12 INFO latency lcm_official_s16: gpu before: 1410 MHz, 1410 MHz, 44.31, 89.08 W, 0 %
+08:49:13 INFO latency lcm_official_s16: warmup 1/5 0.5613s (not recorded)
+08:49:13 INFO latency lcm_official_s16: warmup 2/5 0.5620s (not recorded)
+08:49:14 INFO latency lcm_official_s16: warmup 3/5 0.5552s (not recorded)
+08:49:14 INFO latency lcm_official_s16: warmup 4/5 0.5519s (not recorded)
+08:49:15 INFO latency lcm_official_s16: warmup 5/5 0.5516s (not recorded)
+08:49:16 INFO latency lcm_official_s16: rep 1/20 0.5466s
+08:49:16 INFO latency lcm_official_s16: rep 2/20 0.5575s
+08:49:17 INFO latency lcm_official_s16: rep 3/20 0.5519s
+08:49:17 INFO latency lcm_official_s16: rep 4/20 0.5521s
+08:49:18 INFO latency lcm_official_s16: rep 5/20 0.5590s
+08:49:18 INFO latency lcm_official_s16: rep 6/20 0.5723s
+08:49:19 INFO latency lcm_official_s16: rep 7/20 0.5768s
+08:49:20 INFO latency lcm_official_s16: rep 8/20 0.5957s
+08:49:20 INFO latency lcm_official_s16: rep 9/20 0.5525s
+08:49:21 INFO latency lcm_official_s16: rep 10/20 0.5601s
+08:49:21 INFO latency lcm_official_s16: rep 11/20 0.5514s
+08:49:22 INFO latency lcm_official_s16: rep 12/20 0.5606s
+08:49:22 INFO latency lcm_official_s16: rep 13/20 0.5551s
+08:49:23 INFO latency lcm_official_s16: rep 14/20 0.5484s
+08:49:23 INFO latency lcm_official_s16: rep 15/20 0.5514s
+08:49:24 INFO latency lcm_official_s16: rep 16/20 0.5578s
+08:49:25 INFO latency lcm_official_s16: rep 17/20 0.5603s
+08:49:25 INFO latency lcm_official_s16: rep 18/20 0.5505s
+08:49:26 INFO latency lcm_official_s16: rep 19/20 0.5475s
+08:49:26 INFO latency lcm_official_s16: rep 20/20 0.5532s
+08:49:26 INFO latency lcm_official_s16: gpu after: 1410 MHz, 1410 MHz, 51.09, 201.44 W, 60 %
+08:49:26 INFO latency lcm_official_s16: median=0.5551s min=0.5466s max=0.5957s
+08:49:30 INFO loaded student pipeline lcm_lora_ours_portrait (lora=/vol/ckpt/portrait/final rev=None) in 3.3s
+08:49:30 INFO latency lcm_ours_portrait_s1: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:30 INFO latency lcm_ours_portrait_s1: gpu before: 1245 MHz, 1410 MHz, 41.69, 70.24 W, 0 %
+08:49:30 INFO latency lcm_ours_portrait_s1: warmup 1/5 0.0977s (not recorded)
+08:49:30 INFO latency lcm_ours_portrait_s1: warmup 2/5 0.0897s (not recorded)
+08:49:30 INFO latency lcm_ours_portrait_s1: warmup 3/5 0.0876s (not recorded)
+08:49:30 INFO latency lcm_ours_portrait_s1: warmup 4/5 0.0821s (not recorded)
+08:49:31 INFO latency lcm_ours_portrait_s1: warmup 5/5 0.0864s (not recorded)
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 1/20 0.0849s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 2/20 0.0863s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 3/20 0.0836s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 4/20 0.0810s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 5/20 0.0863s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 6/20 0.0899s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 7/20 0.0876s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 8/20 0.0903s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 9/20 0.0846s
+08:49:31 INFO latency lcm_ours_portrait_s1: rep 10/20 0.0861s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 11/20 0.0899s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 12/20 0.0862s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 13/20 0.0890s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 14/20 0.0859s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 15/20 0.0874s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 16/20 0.0875s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 17/20 0.0882s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 18/20 0.0857s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 19/20 0.0882s
+08:49:32 INFO latency lcm_ours_portrait_s1: rep 20/20 0.0843s
+08:49:32 INFO latency lcm_ours_portrait_s1: gpu after: 1410 MHz, 1410 MHz, 50.72, 190.04 W, 65 %
+08:49:32 INFO latency lcm_ours_portrait_s1: median=0.0863s min=0.0810s max=0.0903s
+08:49:33 INFO latency lcm_ours_portrait_s2: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:34 INFO latency lcm_ours_portrait_s2: gpu before: 1410 MHz, 1410 MHz, 43.03, 88.03 W, 0 %
+08:49:34 INFO latency lcm_ours_portrait_s2: warmup 1/5 0.1170s (not recorded)
+08:49:34 INFO latency lcm_ours_portrait_s2: warmup 2/5 0.1192s (not recorded)
+08:49:34 INFO latency lcm_ours_portrait_s2: warmup 3/5 0.1145s (not recorded)
+08:49:34 INFO latency lcm_ours_portrait_s2: warmup 4/5 0.1172s (not recorded)
+08:49:34 INFO latency lcm_ours_portrait_s2: warmup 5/5 0.1170s (not recorded)
+08:49:34 INFO latency lcm_ours_portrait_s2: rep 1/20 0.1163s
+08:49:34 INFO latency lcm_ours_portrait_s2: rep 2/20 0.1187s
+08:49:34 INFO latency lcm_ours_portrait_s2: rep 3/20 0.1201s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 4/20 0.1192s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 5/20 0.1220s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 6/20 0.1207s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 7/20 0.1200s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 8/20 0.1153s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 9/20 0.1121s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 10/20 0.1123s
+08:49:35 INFO latency lcm_ours_portrait_s2: rep 11/20 0.1162s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 12/20 0.1178s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 13/20 0.1128s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 14/20 0.1163s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 15/20 0.1169s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 16/20 0.1154s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 17/20 0.1173s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 18/20 0.1207s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 19/20 0.1206s
+08:49:36 INFO latency lcm_ours_portrait_s2: rep 20/20 0.1217s
+08:49:37 INFO latency lcm_ours_portrait_s2: gpu after: 1410 MHz, 1410 MHz, 49.72, 197.57 W, 67 %
+08:49:37 INFO latency lcm_ours_portrait_s2: median=0.1178s min=0.1121s max=0.1220s
+08:49:37 INFO latency lcm_ours_portrait_s4: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:37 INFO latency lcm_ours_portrait_s4: gpu before: 1410 MHz, 1410 MHz, 43.47, 88.48 W, 0 %
+08:49:38 INFO latency lcm_ours_portrait_s4: warmup 1/5 0.1805s (not recorded)
+08:49:38 INFO latency lcm_ours_portrait_s4: warmup 2/5 0.1785s (not recorded)
+08:49:38 INFO latency lcm_ours_portrait_s4: warmup 3/5 0.1847s (not recorded)
+08:49:38 INFO latency lcm_ours_portrait_s4: warmup 4/5 0.1818s (not recorded)
+08:49:38 INFO latency lcm_ours_portrait_s4: warmup 5/5 0.1892s (not recorded)
+08:49:38 INFO latency lcm_ours_portrait_s4: rep 1/20 0.1867s
+08:49:39 INFO latency lcm_ours_portrait_s4: rep 2/20 0.1799s
+08:49:39 INFO latency lcm_ours_portrait_s4: rep 3/20 0.1808s
+08:49:39 INFO latency lcm_ours_portrait_s4: rep 4/20 0.1866s
+08:49:39 INFO latency lcm_ours_portrait_s4: rep 5/20 0.1805s
+08:49:39 INFO latency lcm_ours_portrait_s4: rep 6/20 0.1844s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 7/20 0.1815s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 8/20 0.2383s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 9/20 0.1838s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 10/20 0.1818s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 11/20 0.1774s
+08:49:40 INFO latency lcm_ours_portrait_s4: rep 12/20 0.1803s
+08:49:41 INFO latency lcm_ours_portrait_s4: rep 13/20 0.1845s
+08:49:41 INFO latency lcm_ours_portrait_s4: rep 14/20 0.1912s
+08:49:41 INFO latency lcm_ours_portrait_s4: rep 15/20 0.1780s
+08:49:41 INFO latency lcm_ours_portrait_s4: rep 16/20 0.1793s
+08:49:41 INFO latency lcm_ours_portrait_s4: rep 17/20 0.1827s
+08:49:42 INFO latency lcm_ours_portrait_s4: rep 18/20 0.1876s
+08:49:42 INFO latency lcm_ours_portrait_s4: rep 19/20 0.1898s
+08:49:42 INFO latency lcm_ours_portrait_s4: rep 20/20 0.1939s
+08:49:42 INFO latency lcm_ours_portrait_s4: gpu after: 1410 MHz, 1410 MHz, 49.47, 185.50 W, 59 %
+08:49:42 INFO latency lcm_ours_portrait_s4: median=0.1838s min=0.1774s max=0.2383s
+08:49:43 INFO latency lcm_ours_portrait_s8: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:43 INFO latency lcm_ours_portrait_s8: gpu before: 1410 MHz, 1410 MHz, 43.88, 89.77 W, 0 %
+08:49:43 INFO latency lcm_ours_portrait_s8: warmup 1/5 0.3436s (not recorded)
+08:49:44 INFO latency lcm_ours_portrait_s8: warmup 2/5 0.3388s (not recorded)
+08:49:44 INFO latency lcm_ours_portrait_s8: warmup 3/5 0.3377s (not recorded)
+08:49:44 INFO latency lcm_ours_portrait_s8: warmup 4/5 0.3509s (not recorded)
+08:49:45 INFO latency lcm_ours_portrait_s8: warmup 5/5 0.3039s (not recorded)
+08:49:45 INFO latency lcm_ours_portrait_s8: rep 1/20 0.3018s
+08:49:45 INFO latency lcm_ours_portrait_s8: rep 2/20 0.3046s
+08:49:45 INFO latency lcm_ours_portrait_s8: rep 3/20 0.3188s
+08:49:46 INFO latency lcm_ours_portrait_s8: rep 4/20 0.3053s
+08:49:46 INFO latency lcm_ours_portrait_s8: rep 5/20 0.3018s
+08:49:46 INFO latency lcm_ours_portrait_s8: rep 6/20 0.3030s
+08:49:47 INFO latency lcm_ours_portrait_s8: rep 7/20 0.3020s
+08:49:47 INFO latency lcm_ours_portrait_s8: rep 8/20 0.3004s
+08:49:47 INFO latency lcm_ours_portrait_s8: rep 9/20 0.2985s
+08:49:48 INFO latency lcm_ours_portrait_s8: rep 10/20 0.3121s
+08:49:48 INFO latency lcm_ours_portrait_s8: rep 11/20 0.3000s
+08:49:48 INFO latency lcm_ours_portrait_s8: rep 12/20 0.3025s
+08:49:48 INFO latency lcm_ours_portrait_s8: rep 13/20 0.3168s
+08:49:49 INFO latency lcm_ours_portrait_s8: rep 14/20 0.3019s
+08:49:49 INFO latency lcm_ours_portrait_s8: rep 15/20 0.3024s
+08:49:49 INFO latency lcm_ours_portrait_s8: rep 16/20 0.3011s
+08:49:50 INFO latency lcm_ours_portrait_s8: rep 17/20 0.3020s
+08:49:50 INFO latency lcm_ours_portrait_s8: rep 18/20 0.3039s
+08:49:50 INFO latency lcm_ours_portrait_s8: rep 19/20 0.3072s
+08:49:51 INFO latency lcm_ours_portrait_s8: rep 20/20 0.2968s
+08:49:51 INFO latency lcm_ours_portrait_s8: gpu after: 1410 MHz, 1410 MHz, 50.09, 204.85 W, 56 %
+08:49:51 INFO latency lcm_ours_portrait_s8: median=0.3024s min=0.2968s max=0.3188s
+08:49:51 INFO latency lcm_ours_portrait_s16: prompt=f05 seed=1004 warmup=5 reps=20
+08:49:51 INFO latency lcm_ours_portrait_s16: gpu before: 1410 MHz, 1410 MHz, 44.19, 89.26 W, 0 %
+08:49:52 INFO latency lcm_ours_portrait_s16: warmup 1/5 0.5584s (not recorded)
+08:49:52 INFO latency lcm_ours_portrait_s16: warmup 2/5 0.5752s (not recorded)
+08:49:53 INFO latency lcm_ours_portrait_s16: warmup 3/5 0.5533s (not recorded)
+08:49:54 INFO latency lcm_ours_portrait_s16: warmup 4/5 0.5494s (not recorded)
+08:49:54 INFO latency lcm_ours_portrait_s16: warmup 5/5 0.5469s (not recorded)
+08:49:55 INFO latency lcm_ours_portrait_s16: rep 1/20 0.5426s
+08:49:55 INFO latency lcm_ours_portrait_s16: rep 2/20 0.5463s
+08:49:56 INFO latency lcm_ours_portrait_s16: rep 3/20 0.5524s
+08:49:56 INFO latency lcm_ours_portrait_s16: rep 4/20 0.5442s
+08:49:57 INFO latency lcm_ours_portrait_s16: rep 5/20 0.5490s
+08:49:57 INFO latency lcm_ours_portrait_s16: rep 6/20 0.5580s
+08:49:58 INFO latency lcm_ours_portrait_s16: rep 7/20 0.5487s
+08:49:59 INFO latency lcm_ours_portrait_s16: rep 8/20 0.5510s
+08:49:59 INFO latency lcm_ours_portrait_s16: rep 9/20 0.5443s
+08:50:00 INFO latency lcm_ours_portrait_s16: rep 10/20 0.5638s
+08:50:00 INFO latency lcm_ours_portrait_s16: rep 11/20 0.5450s
+08:50:01 INFO latency lcm_ours_portrait_s16: rep 12/20 0.5538s
+08:50:01 INFO latency lcm_ours_portrait_s16: rep 13/20 0.5508s
+08:50:02 INFO latency lcm_ours_portrait_s16: rep 14/20 0.5475s
+08:50:02 INFO latency lcm_ours_portrait_s16: rep 15/20 0.5697s
+08:50:03 INFO latency lcm_ours_portrait_s16: rep 16/20 0.5505s
+08:50:04 INFO latency lcm_ours_portrait_s16: rep 17/20 0.5484s
+08:50:04 INFO latency lcm_ours_portrait_s16: rep 18/20 0.5712s
+08:50:05 INFO latency lcm_ours_portrait_s16: rep 19/20 0.5513s
+08:50:05 INFO latency lcm_ours_portrait_s16: rep 20/20 0.5463s
+08:50:05 INFO latency lcm_ours_portrait_s16: gpu after: 1410 MHz, 1410 MHz, 50.09, 202.96 W, 60 %
+08:50:05 INFO latency lcm_ours_portrait_s16: median=0.5505s min=0.5426s max=0.5712s
+08:50:09 INFO loaded student pipeline lcm_lora_ours_neutral (lora=/vol/ckpt/neutral/final rev=None) in 3.3s
+08:50:09 INFO latency lcm_ours_neutral_s1: prompt=f05 seed=1004 warmup=5 reps=20
+08:50:09 INFO latency lcm_ours_neutral_s1: gpu before: 1095 MHz, 1410 MHz, 41.66, 69.37 W, 30 %
+08:50:09 INFO latency lcm_ours_neutral_s1: warmup 1/5 0.0962s (not recorded)
+08:50:09 INFO latency lcm_ours_neutral_s1: warmup 2/5 0.0896s (not recorded)
+08:50:10 INFO latency lcm_ours_neutral_s1: warmup 3/5 0.0850s (not recorded)
+08:50:10 INFO latency lcm_ours_neutral_s1: warmup 4/5 0.0866s (not recorded)
+08:50:10 INFO latency lcm_ours_neutral_s1: warmup 5/5 0.0865s (not recorded)
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 1/20 0.0854s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 2/20 0.0884s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 3/20 0.0891s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 4/20 0.0885s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 5/20 0.0900s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 6/20 0.0870s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 7/20 0.0871s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 8/20 0.0884s
+08:50:10 INFO latency lcm_ours_neutral_s1: rep 9/20 0.0854s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 10/20 0.0842s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 11/20 0.0898s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 12/20 0.0899s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 13/20 0.0871s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 14/20 0.0898s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 15/20 0.0887s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 16/20 0.0867s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 17/20 0.0871s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 18/20 0.0872s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 19/20 0.0855s
+08:50:11 INFO latency lcm_ours_neutral_s1: rep 20/20 0.0831s
+08:50:11 INFO latency lcm_ours_neutral_s1: gpu after: 1410 MHz, 1410 MHz, 50.94, 193.91 W, 60 %
+08:50:11 INFO latency lcm_ours_neutral_s1: median=0.0872s min=0.0831s max=0.0900s
+08:50:12 INFO latency lcm_ours_neutral_s2: prompt=f05 seed=1004 warmup=5 reps=20
+08:50:12 INFO latency lcm_ours_neutral_s2: gpu before: 1410 MHz, 1410 MHz, 43.66, 88.39 W, 0 %
+08:50:12 INFO latency lcm_ours_neutral_s2: warmup 1/5 0.1204s (not recorded)
+08:50:12 INFO latency lcm_ours_neutral_s2: warmup 2/5 0.1155s (not recorded)
+08:50:13 INFO latency lcm_ours_neutral_s2: warmup 3/5 0.1147s (not recorded)
+08:50:13 INFO latency lcm_ours_neutral_s2: warmup 4/5 0.1186s (not recorded)
+08:50:13 INFO latency lcm_ours_neutral_s2: warmup 5/5 0.1191s (not recorded)
+08:50:13 INFO latency lcm_ours_neutral_s2: rep 1/20 0.1226s
+08:50:13 INFO latency lcm_ours_neutral_s2: rep 2/20 0.1199s
+08:50:13 INFO latency lcm_ours_neutral_s2: rep 3/20 0.1135s
+08:50:13 INFO latency lcm_ours_neutral_s2: rep 4/20 0.1136s
+08:50:13 INFO latency lcm_ours_neutral_s2: rep 5/20 0.1166s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 6/20 0.1212s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 7/20 0.1231s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 8/20 0.1190s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 9/20 0.1235s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 10/20 0.1171s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 11/20 0.1186s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 12/20 0.1240s
+08:50:14 INFO latency lcm_ours_neutral_s2: rep 13/20 0.1195s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 14/20 0.1143s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 15/20 0.1149s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 16/20 0.1306s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 17/20 0.1183s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 18/20 0.1132s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 19/20 0.1131s
+08:50:15 INFO latency lcm_ours_neutral_s2: rep 20/20 0.1161s
+08:50:15 INFO latency lcm_ours_neutral_s2: gpu after: 1410 MHz, 1410 MHz, 49.88, 200.57 W, 66 %
+08:50:15 INFO latency lcm_ours_neutral_s2: median=0.1186s min=0.1131s max=0.1306s
+08:50:16 INFO latency lcm_ours_neutral_s4: prompt=f05 seed=1004 warmup=5 reps=20
+08:50:16 INFO latency lcm_ours_neutral_s4: gpu before: 1410 MHz, 1410 MHz, 43.66, 88.12 W, 0 %
+08:50:16 INFO latency lcm_ours_neutral_s4: warmup 1/5 0.1817s (not recorded)
+08:50:16 INFO latency lcm_ours_neutral_s4: warmup 2/5 0.1800s (not recorded)
+08:50:17 INFO latency lcm_ours_neutral_s4: warmup 3/5 0.1785s (not recorded)
+08:50:17 INFO latency lcm_ours_neutral_s4: warmup 4/5 0.1752s (not recorded)
+08:50:17 INFO latency lcm_ours_neutral_s4: warmup 5/5 0.1780s (not recorded)
+08:50:17 INFO latency lcm_ours_neutral_s4: rep 1/20 0.1813s
+08:50:17 INFO latency lcm_ours_neutral_s4: rep 2/20 0.1762s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 3/20 0.1777s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 4/20 0.1770s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 5/20 0.1812s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 6/20 0.1845s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 7/20 0.1796s
+08:50:18 INFO latency lcm_ours_neutral_s4: rep 8/20 0.1802s
+08:50:19 INFO latency lcm_ours_neutral_s4: rep 9/20 0.1826s
+08:50:19 INFO latency lcm_ours_neutral_s4: rep 10/20 0.1820s
+08:50:19 INFO latency lcm_ours_neutral_s4: rep 11/20 0.1849s
+08:50:19 INFO latency lcm_ours_neutral_s4: rep 12/20 0.1811s
+08:50:19 INFO latency lcm_ours_neutral_s4: rep 13/20 0.1836s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 14/20 0.1834s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 15/20 0.1878s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 16/20 0.1847s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 17/20 0.1842s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 18/20 0.1817s
+08:50:20 INFO latency lcm_ours_neutral_s4: rep 19/20 0.1763s
+08:50:21 INFO latency lcm_ours_neutral_s4: rep 20/20 0.1761s
+08:50:21 INFO latency lcm_ours_neutral_s4: gpu after: 1410 MHz, 1410 MHz, 51.34, 207.24 W, 68 %
+08:50:21 INFO latency lcm_ours_neutral_s4: median=0.1817s min=0.1761s max=0.1878s
+08:50:22 INFO latency lcm_ours_neutral_s8: prompt=f05 seed=1004 warmup=5 reps=20
+08:50:22 INFO latency lcm_ours_neutral_s8: gpu before: 1410 MHz, 1410 MHz, 43.47, 88.30 W, 0 %
+08:50:22 INFO latency lcm_ours_neutral_s8: warmup 1/5 0.3083s (not recorded)
+08:50:22 INFO latency lcm_ours_neutral_s8: warmup 2/5 0.3073s (not recorded)
+08:50:23 INFO latency lcm_ours_neutral_s8: warmup 3/5 0.3091s (not recorded)
+08:50:23 INFO latency lcm_ours_neutral_s8: warmup 4/5 0.3002s (not recorded)
+08:50:23 INFO latency lcm_ours_neutral_s8: warmup 5/5 0.3003s (not recorded)
+08:50:24 INFO latency lcm_ours_neutral_s8: rep 1/20 0.3035s
+08:50:24 INFO latency lcm_ours_neutral_s8: rep 2/20 0.3141s
+08:50:24 INFO latency lcm_ours_neutral_s8: rep 3/20 0.3086s
+08:50:25 INFO latency lcm_ours_neutral_s8: rep 4/20 0.3107s
+08:50:25 INFO latency lcm_ours_neutral_s8: rep 5/20 0.3035s
+08:50:25 INFO latency lcm_ours_neutral_s8: rep 6/20 0.3004s
+08:50:25 INFO latency lcm_ours_neutral_s8: rep 7/20 0.3041s
+08:50:26 INFO latency lcm_ours_neutral_s8: rep 8/20 0.3077s
+08:50:26 INFO latency lcm_ours_neutral_s8: rep 9/20 0.3098s
+08:50:26 INFO latency lcm_ours_neutral_s8: rep 10/20 0.3046s
+08:50:27 INFO latency lcm_ours_neutral_s8: rep 11/20 0.3057s
+08:50:27 INFO latency lcm_ours_neutral_s8: rep 12/20 0.3210s
+08:50:27 INFO latency lcm_ours_neutral_s8: rep 13/20 0.3100s
+08:50:28 INFO latency lcm_ours_neutral_s8: rep 14/20 0.3042s
+08:50:28 INFO latency lcm_ours_neutral_s8: rep 15/20 0.3111s
+08:50:28 INFO latency lcm_ours_neutral_s8: rep 16/20 0.3088s
+08:50:29 INFO latency lcm_ours_neutral_s8: rep 17/20 0.3139s
+08:50:29 INFO latency lcm_ours_neutral_s8: rep 18/20 0.3067s
+08:50:29 INFO latency lcm_ours_neutral_s8: rep 19/20 0.3070s
+08:50:30 INFO latency lcm_ours_neutral_s8: rep 20/20 0.3074s
+08:50:30 INFO latency lcm_ours_neutral_s8: gpu after: 1410 MHz, 1410 MHz, 50.06, 199.97 W, 61 %
+08:50:30 INFO latency lcm_ours_neutral_s8: median=0.3077s min=0.3004s max=0.3210s
+08:50:30 INFO latency lcm_ours_neutral_s16: prompt=f05 seed=1004 warmup=5 reps=20
+08:50:30 INFO latency lcm_ours_neutral_s16: gpu before: 1410 MHz, 1410 MHz, 44.62, 89.76 W, 0 %
+08:50:31 INFO latency lcm_ours_neutral_s16: warmup 1/5 0.5599s (not recorded)
+08:50:31 INFO latency lcm_ours_neutral_s16: warmup 2/5 0.5531s (not recorded)
+08:50:32 INFO latency lcm_ours_neutral_s16: warmup 3/5 0.5654s (not recorded)
+08:50:32 INFO latency lcm_ours_neutral_s16: warmup 4/5 0.5532s (not recorded)
+08:50:33 INFO latency lcm_ours_neutral_s16: warmup 5/5 0.5541s (not recorded)
+08:50:33 INFO latency lcm_ours_neutral_s16: rep 1/20 0.5618s
+08:50:34 INFO latency lcm_ours_neutral_s16: rep 2/20 0.5741s
+08:50:35 INFO latency lcm_ours_neutral_s16: rep 3/20 0.5593s
+08:50:35 INFO latency lcm_ours_neutral_s16: rep 4/20 0.5557s
+08:50:36 INFO latency lcm_ours_neutral_s16: rep 5/20 0.5575s
+08:50:36 INFO latency lcm_ours_neutral_s16: rep 6/20 0.5498s
+08:50:37 INFO latency lcm_ours_neutral_s16: rep 7/20 0.5481s
+08:50:37 INFO latency lcm_ours_neutral_s16: rep 8/20 0.5484s
+08:50:38 INFO latency lcm_ours_neutral_s16: rep 9/20 0.5485s
+08:50:38 INFO latency lcm_ours_neutral_s16: rep 10/20 0.5510s
+08:50:39 INFO latency lcm_ours_neutral_s16: rep 11/20 0.5562s
+08:50:40 INFO latency lcm_ours_neutral_s16: rep 12/20 0.5503s
+08:50:40 INFO latency lcm_ours_neutral_s16: rep 13/20 0.5571s
+08:50:41 INFO latency lcm_ours_neutral_s16: rep 14/20 0.5502s
+08:50:41 INFO latency lcm_ours_neutral_s16: rep 15/20 0.5533s
+08:50:42 INFO latency lcm_ours_neutral_s16: rep 16/20 0.5607s
+08:50:42 INFO latency lcm_ours_neutral_s16: rep 17/20 0.5663s
+08:50:43 INFO latency lcm_ours_neutral_s16: rep 18/20 0.5521s
+08:50:43 INFO latency lcm_ours_neutral_s16: rep 19/20 0.5468s
+08:50:44 INFO latency lcm_ours_neutral_s16: rep 20/20 0.5537s
+08:50:44 INFO latency lcm_ours_neutral_s16: gpu after: 1410 MHz, 1410 MHz, 50.12, 201.50 W, 60 %
+08:50:44 INFO latency lcm_ours_neutral_s16: median=0.5537s min=0.5468s max=0.5741s
+08:50:49 INFO evaluator ready: lpips=alex clip=openai/clip-vit-large-patch14@32bd6428 face=buffalo_l(cpu, det_thresh=0.5, det_size=640)
+08:51:17 INFO metrics teacher_dpm50: 28.1s | faces detected 27/30 | noface detected 0/30 | impostor rows 702
+08:51:29 INFO metrics lcm_official_s1: 10.9s | faces detected 19/30 | noface detected 0/30 | impostor rows 494
+08:51:41 INFO metrics lcm_official_s2: 11.0s | faces detected 22/30 | noface detected 0/30 | impostor rows 572
+08:51:52 INFO metrics lcm_official_s4: 10.6s | faces detected 26/30 | noface detected 0/30 | impostor rows 676
+08:52:03 INFO metrics lcm_official_s8: 10.8s | faces detected 28/30 | noface detected 0/30 | impostor rows 729
+08:52:15 INFO metrics lcm_official_s16: 11.2s | faces detected 28/30 | noface detected 0/30 | impostor rows 729
+08:52:41 INFO metrics lcm_ours_portrait_s1: 25.2s | faces detected 23/30 | noface detected 0/30 | impostor rows 600
+08:53:08 INFO metrics lcm_ours_portrait_s2: 26.2s | faces detected 28/30 | noface detected 0/30 | impostor rows 731
+08:53:36 INFO metrics lcm_ours_portrait_s4: 27.2s | faces detected 27/30 | noface detected 0/30 | impostor rows 704
+08:54:04 INFO metrics lcm_ours_portrait_s8: 27.1s | faces detected 30/30 | noface detected 0/30 | impostor rows 783
+08:54:30 INFO metrics lcm_ours_portrait_s16: 25.7s | faces detected 30/30 | noface detected 0/30 | impostor rows 783
+08:54:57 INFO metrics lcm_ours_neutral_s1: 25.6s | faces detected 24/30 | noface detected 0/30 | impostor rows 625
+08:55:25 INFO metrics lcm_ours_neutral_s2: 27.9s | faces detected 25/30 | noface detected 0/30 | impostor rows 650
+08:55:52 INFO metrics lcm_ours_neutral_s4: 25.9s | faces detected 26/30 | noface detected 0/30 | impostor rows 676
+08:56:20 INFO metrics lcm_ours_neutral_s8: 27.5s | faces detected 26/30 | noface detected 0/30 | impostor rows 676
+08:56:50 INFO metrics lcm_ours_neutral_s16: 28.9s | faces detected 27/30 | noface detected 0/30 | impostor rows 704
+08:56:52 INFO run s2 finished: 12114 csv rows, 535.3s

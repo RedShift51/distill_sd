@@ -1,0 +1,58 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-7qynRipjJUDxOBlbE9jzx0
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $0.69 (budget $15, warn at $10). Expected for this call: ~10-20 min A100 (download dominated), ~$0.4-0.7
+17:58:48 INFO prep ffhq: file data/train-00000-of-00042.parquet done in 38.5s, 1181/12000 images
+17:59:23 INFO prep ffhq: file data/train-00001-of-00042.parquet done in 35.2s, 2362/12000 images
+18:00:02 INFO prep ffhq: file data/train-00002-of-00042.parquet done in 38.6s, 3543/12000 images
+18:00:39 INFO prep ffhq: file data/train-00003-of-00042.parquet done in 36.5s, 4724/12000 images
+18:01:14 INFO prep ffhq: file data/train-00004-of-00042.parquet done in 35.2s, 5905/12000 images
+18:01:50 INFO prep ffhq: file data/train-00005-of-00042.parquet done in 36.3s, 7086/12000 images
+18:02:28 INFO prep ffhq: file data/train-00006-of-00042.parquet done in 38.2s, 8267/12000 images
+18:03:08 INFO prep ffhq: file data/train-00007-of-00042.parquet done in 39.5s, 9448/12000 images
+18:03:45 INFO prep ffhq: file data/train-00008-of-00042.parquet done in 37.1s, 10629/12000 images
+18:04:23 INFO prep ffhq: file data/train-00009-of-00042.parquet done in 38.2s, 11810/12000 images
+18:04:34 INFO cache ffhq: 12000 items in 385s
+18:05:01 INFO prep coco: file data/train-00000-of-00182-5c0b9bd6a017ebf2.parquet done in 17.1s, 623/16000 images
+18:05:18 INFO prep coco: file data/train-00001-of-00182-da54490dde6f6b5a.parquet done in 16.9s, 1245/16000 images
+18:05:36 INFO prep coco: file data/train-00002-of-00182-8e857bc953d617a4.parquet done in 17.9s, 1867/16000 images
+18:05:54 INFO prep coco: file data/train-00003-of-00182-075b6a43d1577909.parquet done in 17.4s, 2490/16000 images
+18:06:11 INFO prep coco: file data/train-00004-of-00182-0285ea89bebafc68.parquet done in 17.5s, 3111/16000 images
+18:06:28 INFO prep coco: file data/train-00005-of-00182-fa0a15e0e5bbb4ed.parquet done in 16.8s, 3733/16000 images
+18:06:45 INFO prep coco: file data/train-00006-of-00182-7a0797e255043789.parquet done in 17.3s, 4356/16000 images
+18:07:02 INFO prep coco: file data/train-00007-of-00182-b94c3c647d347017.parquet done in 16.6s, 4978/16000 images
+18:07:19 INFO prep coco: file data/train-00008-of-00182-ab2cc93449850b39.parquet done in 17.3s, 5601/16000 images
+18:07:36 INFO prep coco: file data/train-00009-of-00182-d392a5c702e40ace.parquet done in 16.7s, 6224/16000 images
+18:07:53 INFO prep coco: file data/train-00010-of-00182-98e3d93988131320.parquet done in 16.8s, 6846/16000 images
+18:08:10 INFO prep coco: file data/train-00011-of-00182-f499a31d286235db.parquet done in 17.3s, 7468/16000 images
+18:08:27 INFO prep coco: file data/train-00012-of-00182-32e395b26256453d.parquet done in 16.9s, 8091/16000 images
+18:08:44 INFO prep coco: file data/train-00013-of-00182-479d0e516fab0662.parquet done in 17.2s, 8713/16000 images
+18:09:01 INFO prep coco: file data/train-00014-of-00182-9befd01ace27a8b8.parquet done in 16.9s, 9335/16000 images
+18:09:19 INFO prep coco: file data/train-00015-of-00182-c7aa89832360198b.parquet done in 17.7s, 9957/16000 images
+18:09:35 INFO prep coco: file data/train-00016-of-00182-e94ee44358179956.parquet done in 16.7s, 10579/16000 images
+18:09:53 INFO prep coco: file data/train-00017-of-00182-b6f0ce967700c510.parquet done in 17.6s, 11202/16000 images
+18:10:09 INFO prep coco: file data/train-00018-of-00182-61082af7d2d2098c.parquet done in 16.4s, 11824/16000 images
+18:10:26 INFO prep coco: file data/train-00019-of-00182-8113d7ec01378409.parquet done in 16.9s, 12447/16000 images
+18:10:44 INFO prep coco: file data/train-00020-of-00182-8bc96a9e850b28ee.parquet done in 17.4s, 13069/16000 images
+18:11:00 INFO prep coco: file data/train-00021-of-00182-7435c4d88351824e.parquet done in 16.8s, 13691/16000 images
+18:11:18 INFO prep coco: file data/train-00022-of-00182-584a87b8a94fd60b.parquet done in 17.5s, 14313/16000 images
+18:11:35 INFO prep coco: file data/train-00023-of-00182-29645b39f6d24fcc.parquet done in 16.9s, 14936/16000 images
+18:11:52 INFO prep coco: file data/train-00024-of-00182-7f46665f204b0e49.parquet done in 17.2s, 15558/16000 images
+18:12:05 INFO cache coco: 16000 items in 440s
+18:12:12 INFO prep done in 850s
+[cost] this call: 855s ~ $0.50; cumulative estimate $1.19
+[done] {'seconds': 850.2632029056549, 'n_ffhq': 12000, 'n_coco': 16000}
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-17T18:12:22+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-7qynRipjJUDxOBlbE9jzx0

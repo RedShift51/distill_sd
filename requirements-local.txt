@@ -1,0 +1,5 @@
+# Local (Mac) environment: analysis, plots, tests only. No GPU code runs here.
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.2
+pytest==8.3.3

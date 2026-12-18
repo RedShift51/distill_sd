@@ -1,0 +1,21 @@
+run_id,record_type,model,config,ref_config,sampler,steps,guidance,prompt_id,group,seed,ref_prompt_id,rep,latency_s,peak_mem_gb,psnr,lpips,clip_score,face_detected,n_faces,face_det_score,face_area_frac,ref_face_detected,arcface_cos,img_sha256,gpu,torch_version,diffusers_version
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,1,1.7339593770000015,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,2,1.7392900749999995,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,3,1.7437391700000013,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,4,1.80033873,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,5,1.8018383709999988,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,6,1.7584827490000023,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,7,1.7169870419999995,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,8,1.723198527000001,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,9,1.7722673390000026,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,10,1.7713081219999935,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,11,1.7559332310000002,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,12,1.7466787400000001,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,13,1.9020686530000006,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,14,2.1199661319999947,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,15,2.1649061319999987,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,16,1.7747432059999966,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,17,1.7518667610000023,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,18,1.843305328999996,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,19,1.8307836859999966,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0
+s2,latency,teacher,teacher_dpm50,,dpmpp,50,7.5,f05,face,1004,,20,1.830743298999998,2.809386496,,,,,,,,,,,NVIDIA A100-SXM4-40GB,2.5.1,0.31.0

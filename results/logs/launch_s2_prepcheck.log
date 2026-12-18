@@ -1,0 +1,52 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-RmgvWiuMgxNS0EKEAWWTNg
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $0.69 (budget $15, warn at $10). Expected for this call: CPU only, ~2-5 min, pennies (ledger uses the GPU rate as an upper bound)
+[cost] this call: 11s ~ $0.01; cumulative estimate $0.69
+{
+  "ffhq": {
+    "n": 12,
+    "sizes": [
+      [
+        512,
+        512
+      ]
+    ],
+    "unique_src": 12,
+    "captions": [
+      "a baby laying on a blue blanket",
+      "a woman smiling while holding a pizza",
+      "a woman with a black shirt on is looking at the camera"
+    ],
+    "seconds": 4.3
+  },
+  "coco": {
+    "n": 12,
+    "sizes": [
+      [
+        512,
+        512
+      ]
+    ],
+    "unique_src": 12,
+    "captions": [
+      "A woman wearing a net on her head cutting a cake.",
+      "A young boy standing in front of a computer keyboard.",
+      "a boy wearing headphones using one computer in a long row of computers"
+    ],
+    "seconds": 0.9
+  }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-RmgvWiuMgxNS0EKEAWWTNg

@@ -1,0 +1,464 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-HgiN9YzBa4km6o2wg9CUAa
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function lora_loadcheck.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $1.23 (budget $15, warn at $10). Expected for this call: ~3-5 min A100, ~$0.1-0.2
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  17%|█▋        | 1/6 [00:00<00:02,  2.47it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:02<00:01,  1.30it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:03<00:00,  1.26it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:03<00:00,  1.57it/s]
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/revision/451f4fe16113bff5a5d2269ed5ad43b0592e9a14: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  33%|███▎      | 2/6 [00:00<00:00, 16.32it/s]
+[1ALoading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  5.36it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  4.31it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  5.93it/s]
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 945, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 225, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_app.py", line 162, in lora_loadcheck
+    pipe.load_lora_weights(src[0], weight_name=C.LORA_WEIGHT_NAME, adapter_name="a", **kw)
+  File "/usr/local/lib/python3.11/site-packages/diffusers/loaders/lora_pipeline.py", line 129, in load_lora_weights
+    self.load_lora_into_unet(
+  File "/usr/local/lib/python3.11/site-packages/diffusers/loaders/lora_pipeline.py", line 303, in load_lora_into_unet
+    unet.load_attn_procs(
+  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/diffusers/loaders/unet.py", line 215, in load_attn_procs
+    is_model_cpu_offload, is_sequential_cpu_offload = self._process_lora(
+                                                      ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/diffusers/loaders/unet.py", line 354, in _process_lora
+    inject_adapter_in_model(lora_config, self, adapter_name=adapter_name, **peft_kwargs)
+  File "/usr/local/lib/python3.11/site-packages/peft/mapping.py", line 227, in inject_adapter_in_model
+    peft_model = tuner_cls(model, peft_config, adapter_name=adapter_name, low_cpu_mem_usage=low_cpu_mem_usage)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/peft/tuners/lora/model.py", line 141, in __init__
+    super().__init__(model, config, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage)
+  File "/usr/local/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 184, in __init__
+    self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage)
+  File "/usr/local/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 509, in inject_adapter
+    raise ValueError(
+ValueError: Target modules {'base_model.model.down_blocks.1.resnets.0.conv1', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.0.resnets.0.conv2', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.2.attentions.1.proj_out', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.0.resnets.2.time_emb_proj', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.0.resnets.1.conv1', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.1.resnets.1.conv1', 'base_model.model.up_blocks.3.attentions.0.proj_out', 'base_model.model.up_blocks.2.resnets.0.conv_shortcut', 'base_model.model.up_blocks.2.resnets.2.conv_shortcut', 'base_model.model.down_blocks.0.resnets.0.time_emb_proj', 'base_model.model.down_blocks.3.resnets.0.time_emb_proj', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.1.resnets.0.conv2', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.2.resnets.1.conv1', 'base_model.model.up_blocks.3.attentions.2.proj_out', 'base_model.model.down_blocks.1.attentions.1.proj_out', 'base_model.model.down_blocks.2.attentions.1.proj_out', 'base_model.model.down_blocks.2.attentions.1.proj_in', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.1.attentions.1.proj_in', 'base_model.model.up_blocks.2.attentions.0.proj_in', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.resnets.1.conv2', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.3.resnets.1.conv2', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.0.attentions.0.proj_out', 'base_model.model.up_blocks.2.resnets.0.conv2', 'base_model.model.up_blocks.2.resnets.1.conv_shortcut', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.1.resnets.1.conv1', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.1.resnets.1.conv_shortcut', 'base_model.model.up_blocks.1.attentions.0.proj_out', 'base_model.model.up_blocks.1.resnets.1.time_emb_proj', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.0.resnets.0.conv_shortcut', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.3.resnets.0.conv2', 'base_model.model.down_blocks.0.attentions.0.proj_in', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_q', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.resnets.0.conv_shortcut', 'base_model.model.up_blocks.2.upsamplers.0.conv', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.mid_block.resnets.1.conv1', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.0.resnets.2.conv1', 'base_model.model.up_blocks.2.resnets.1.conv1', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.3.resnets.1.conv2', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.0.resnets.2.conv_shortcut', 'base_model.model.down_blocks.1.downsamplers.0.conv', 'base_model.model.up_blocks.1.attentions.2.proj_in', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.mid_block.attentions.0.proj_in', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.2.downsamplers.0.conv', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.2.resnets.0.conv2', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.2.resnets.0.conv1', 'base_model.model.up_blocks.3.attentions.1.proj_in', 'base_model.model.up_blocks.1.resnets.2.conv1', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.mid_block.attentions.0.proj_out', 'base_model.model.up_blocks.1.attentions.0.proj_in', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.resnets.2.conv1', 'base_model.model.down_blocks.0.resnets.0.conv1', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.3.resnets.0.conv_shortcut', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.1.resnets.0.conv_shortcut', 'base_model.model.up_blocks.1.resnets.2.conv_shortcut', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.0.resnets.0.conv2', 'base_model.model.up_blocks.3.attentions.2.proj_in', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.0.resnets.1.conv_shortcut', 'base_model.model.up_blocks.2.attentions.2.proj_out', 'base_model.model.up_blocks.3.resnets.1.conv_shortcut', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.1.resnets.1.time_emb_proj', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.2.resnets.0.time_emb_proj', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.1.attentions.0.proj_out', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.0.resnets.0.conv1', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.2.attentions.0.proj_in', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.down_blocks.2.resnets.1.conv2', 'base_model.model.up_blocks.2.attentions.0.proj_out', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.3.resnets.2.time_emb_proj', 'base_model.model.down_blocks.0.attentions.1.proj_out', 'base_model.model.down_blocks.0.resnets.1.conv2', 'base_model.model.up_blocks.3.resnets.1.time_emb_proj', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.0.resnets.2.conv2', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.2.resnets.0.time_emb_proj', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.mid_block.resnets.0.conv1', 'base_model.model.up_blocks.0.upsamplers.0.conv', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.down_blocks.2.resnets.0.conv1', 'base_model.model.up_blocks.3.resnets.0.time_emb_proj', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.1.resnets.0.time_emb_proj', 'base_model.model.up_blocks.3.resnets.2.conv_shortcut', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.0.resnets.1.conv2', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.mid_block.resnets.0.time_emb_proj', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.1.attentions.2.proj_out', 'base_model.model.up_blocks.0.resnets.1.conv1', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.0.resnets.1.time_emb_proj', 'base_model.model.up_blocks.1.resnets.1.conv2', 'base_model.model.mid_block.resnets.1.conv2', 'base_model.model.up_blocks.3.resnets.2.conv2', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.2.attentions.0.proj_out', 'base_model.model.down_blocks.0.resnets.1.time_emb_proj', 'base_model.model.down_blocks.3.resnets.0.conv2', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.2.attentions.2.proj_in', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.1.resnets.0.conv2', 'base_model.model.up_blocks.1.resnets.2.conv2', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.3.resnets.0.conv1', 'base_model.model.up_blocks.3.attentions.1.proj_out', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.0.resnets.0.time_emb_proj', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_q', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.down_blocks.2.resnets.0.conv_shortcut', 'base_model.model.up_blocks.3.attentions.0.proj_in', 'base_model.model.up_blocks.1.attentions.1.proj_out', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.2.attentions.1.proj_in', 'base_model.model.down_blocks.1.attentions.0.proj_in', 'base_model.model.mid_block.resnets.0.conv2', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.3.resnets.0.conv1', 'base_model.model.down_blocks.2.resnets.1.time_emb_proj', 'base_model.model.up_blocks.2.resnets.2.time_emb_proj', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.mid_block.resnets.1.time_emb_proj', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_out.0', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.3.resnets.2.conv1', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_out.0', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.down_blocks.0.attentions.1.proj_in', 'base_model.model.up_blocks.1.resnets.2.time_emb_proj', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.3.resnets.1.time_emb_proj', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_out.0', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_q', 'base_model.model.down_blocks.3.resnets.1.conv1', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.1.resnets.0.conv1', 'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.1.resnets.0.time_emb_proj', 'base_model.model.down_blocks.0.downsamplers.0.conv', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.down_blocks.1.attentions.1.proj_in', 'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.ff.net.2', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.3.resnets.1.conv1', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.1.upsamplers.0.conv', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.2.resnets.2.conv2', 'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_k', 'base_model.model.up_blocks.2.resnets.1.time_emb_proj', 'base_model.model.down_blocks.1.resnets.1.conv2', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q'} not found in the base model. Please check the target modules and try again.
+[cost] this call: 22s ~ $0.01; cumulative estimate $1.24
+Stopping app - uncaught exception raised locally: ValueError("Target modules {'base_model.model.down_blocks.1.resnets.0.conv1', 'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_v', 'base_model.model.up_blocks.0.resnets.0.conv2', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_q', 'base_model.model.up_blocks.2.attentions.1.proj_out', 'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.ff.net.0.proj', 'base_model.model.up_blocks.0.resnets.2.time_emb_proj', 'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v', 'base_model.model.down_blocks.0.resnets.1.conv1', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k', 'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k', 'base_model.model.up_blocks.1.resnets.1.conv1', 'base_model.model.up_blocks.3.attentions..
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:369 in loadcheck         │
+│                                                                              │
+│   368 def loadcheck(lora_dir: str = "/vol/ckpt/smoke_portrait/final", confir │
+│ ❱ 369 │   out = _paid_call("s2-loadcheck", lambda: lora_loadcheck.remote(lor │
+│   370 │   d = RESULTS / "loadcheck"                                          │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:327 in _paid_call        │
+│                                                                              │
+│   326 │   try:                                                               │
+│ ❱ 327 │   │   out = fn()                                                     │
+│   328 │   finally:                                                           │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:369 in <lambda>          │
+│                                                                              │
+│   368 def loadcheck(lora_dir: str = "/vol/ckpt/smoke_portrait/final", confir │
+│ ❱ 369 │   out = _paid_call("s2-loadcheck", lambda: lora_loadcheck.remote(lor │
+│   370 │   d = RESULTS / "loadcheck"                                          │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_object │
+│ .py:46 in wrapped                                                            │
+│                                                                              │
+│    45 │   │   await self.hydrate()                                           │
+│ ❱  46 │   │   return await method(self, *args, **kwargs)                     │
+│    47                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1696 in remote                                                        │
+│                                                                              │
+│   1695 │   │                                                                 │
+│ ❱ 1696 │   │   return await self._call_function(args, kwargs)                │
+│   1697                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1640 in _call_function                                                │
+│                                                                              │
+│   1639 │   │                                                                 │
+│ ❱ 1640 │   │   return await invocation.run_function()                        │
+│   1641                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:493 in run_function                                                   │
+│                                                                              │
+│    492 │   │   │   # No more retries left.                                   │
+│ ❱  493 │   │   │   return await _process_result(                             │
+│    494 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/ │
+│ function_utils.py:548 in _process_result                                     │
+│                                                                              │
+│   547 │   │   │                                                              │
+│ ❱ 548 │   │   │   raise exc_with_hints(exc)                                  │
+│   549                                                                        │
+│                                                                              │
+│     ...Remote call to Modal Function (ta-01MA2M5RBWM1DR97NV85AHVHFR)...      │
+│                                                                              │
+│ /root/modal_app.py:162 in lora_loadcheck                                     │
+│                                                                              │
+│ ❱ 162 pipe.load_lora_weights(src[0], weight_name=C.LORA_WEIGHT_NAME, adapter │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/diffusers/loaders/lora_pipeline.py:1 │
+│ 29 in load_lora_weights                                                      │
+│                                                                              │
+│ ❱ 129 self.load_lora_into_unet(                                              │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/diffusers/loaders/lora_pipeline.py:3 │
+│ 03 in load_lora_into_unet                                                    │
+│                                                                              │
+│ ❱ 303 unet.load_attn_procs(                                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py │
+│ :114 in _inner_fn                                                            │
+│                                                                              │
+│ ❱ 114 return fn(*args, **kwargs)                                             │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/diffusers/loaders/unet.py:215 in     │
+│ load_attn_procs                                                              │
+│                                                                              │
+│ ❱ 215 is_model_cpu_offload, is_sequential_cpu_offload = self._process_lora(  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/diffusers/loaders/unet.py:354 in     │
+│ _process_lora                                                                │
+│                                                                              │
+│ ❱ 354 inject_adapter_in_model(lora_config, self, adapter_name=adapter_name,  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/peft/mapping.py:227 in               │
+│ inject_adapter_in_model                                                      │
+│                                                                              │
+│ ❱ 227 peft_model = tuner_cls(model, peft_config, adapter_name=adapter_name,  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/peft/tuners/lora/model.py:141 in     │
+│ __init__                                                                     │
+│                                                                              │
+│ ❱ 141 super().__init__(model, config, adapter_name, low_cpu_mem_usage=low_cp │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:184 in   │
+│ __init__                                                                     │
+│                                                                              │
+│ ❱ 184 self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cp │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/peft/tuners/tuners_utils.py:509 in   │
+│ inject_adapter                                                               │
+│                                                                              │
+│ ❱ 509 raise ValueError(                                                      │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ValueError: Target modules {'base_model.model.down_blocks.1.resnets.0.conv1', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.0.resnets.0.conv2', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.2.attentions.1.proj_out', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.0.resnets.2.time_emb_proj', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.0.resnets.1.conv1', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.1.resnets.1.conv1', 
+'base_model.model.up_blocks.3.attentions.0.proj_out', 
+'base_model.model.up_blocks.2.resnets.0.conv_shortcut', 
+'base_model.model.up_blocks.2.resnets.2.conv_shortcut', 
+'base_model.model.down_blocks.0.resnets.0.time_emb_proj', 
+'base_model.model.down_blocks.3.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0
+', 'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.down_blocks.1.resnets.0.conv2', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.2.resnets.1.conv1', 
+'base_model.model.up_blocks.3.attentions.2.proj_out', 
+'base_model.model.down_blocks.1.attentions.1.proj_out', 
+'base_model.model.down_blocks.2.attentions.1.proj_out', 
+'base_model.model.down_blocks.2.attentions.1.proj_in', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.1.attentions.1.proj_in', 
+'base_model.model.up_blocks.2.attentions.0.proj_in', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.2.resnets.1.conv2', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0
+', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.down_blocks.3.resnets.1.conv2', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.0.attentions.0.proj_out', 
+'base_model.model.up_blocks.2.resnets.0.conv2', 
+'base_model.model.up_blocks.2.resnets.1.conv_shortcut', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.1.resnets.1.conv1', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.1.resnets.1.conv_shortcut', 
+'base_model.model.up_blocks.1.attentions.0.proj_out', 
+'base_model.model.up_blocks.1.resnets.1.time_emb_proj', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.0.resnets.0.conv_shortcut', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.3.resnets.0.conv2', 
+'base_model.model.down_blocks.0.attentions.0.proj_in', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_q', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.1.resnets.0.conv_shortcut', 
+'base_model.model.up_blocks.2.upsamplers.0.conv', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.mid_block.resnets.1.conv1', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.0.resnets.2.conv1', 
+'base_model.model.up_blocks.2.resnets.1.conv1', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0
+', 'base_model.model.up_blocks.3.resnets.1.conv2', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.0.resnets.2.conv_shortcut', 
+'base_model.model.down_blocks.1.downsamplers.0.conv', 
+'base_model.model.up_blocks.1.attentions.2.proj_in', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.mid_block.attentions.0.proj_in', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.2.downsamplers.0.conv', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.2.resnets.0.conv2', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.2.resnets.0.conv1', 
+'base_model.model.up_blocks.3.attentions.1.proj_in', 
+'base_model.model.up_blocks.1.resnets.2.conv1', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.mid_block.attentions.0.proj_out', 
+'base_model.model.up_blocks.1.attentions.0.proj_in', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.up_blocks.2.resnets.2.conv1', 
+'base_model.model.down_blocks.0.resnets.0.conv1', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.3.resnets.0.conv_shortcut', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.1.resnets.0.conv_shortcut', 
+'base_model.model.up_blocks.1.resnets.2.conv_shortcut', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.0.resnets.0.conv2', 
+'base_model.model.up_blocks.3.attentions.2.proj_in', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.0.resnets.1.conv_shortcut', 
+'base_model.model.up_blocks.2.attentions.2.proj_out', 
+'base_model.model.up_blocks.3.resnets.1.conv_shortcut', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.1.resnets.1.time_emb_proj', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.2.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0
+', 'base_model.model.down_blocks.1.attentions.0.proj_out', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.0.resnets.0.conv1', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_out.0
+', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.2.attentions.0.proj_in', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_out.0', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.down_blocks.2.resnets.1.conv2', 
+'base_model.model.up_blocks.2.attentions.0.proj_out', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.3.resnets.2.time_emb_proj', 
+'base_model.model.down_blocks.0.attentions.1.proj_out', 
+'base_model.model.down_blocks.0.resnets.1.conv2', 
+'base_model.model.up_blocks.3.resnets.1.time_emb_proj', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.0.resnets.2.conv2', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.down_blocks.2.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.mid_block.resnets.0.conv1', 
+'base_model.model.up_blocks.0.upsamplers.0.conv', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_out.0
+', 'base_model.model.down_blocks.2.resnets.0.conv1', 
+'base_model.model.up_blocks.3.resnets.0.time_emb_proj', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.1.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.3.resnets.2.conv_shortcut', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0
+', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn2.to_out.0', 
+'base_model.model.up_blocks.0.resnets.1.conv2', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.mid_block.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.1.attentions.2.proj_out', 
+'base_model.model.up_blocks.0.resnets.1.conv1', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.0.resnets.1.time_emb_proj', 
+'base_model.model.up_blocks.1.resnets.1.conv2', 
+'base_model.model.mid_block.resnets.1.conv2', 
+'base_model.model.up_blocks.3.resnets.2.conv2', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.down_blocks.2.attentions.0.proj_out', 
+'base_model.model.down_blocks.0.resnets.1.time_emb_proj', 
+'base_model.model.down_blocks.3.resnets.0.conv2', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.2.attentions.2.proj_in', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.1.resnets.0.conv2', 
+'base_model.model.up_blocks.1.resnets.2.conv2', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.3.resnets.0.conv1', 
+'base_model.model.up_blocks.3.attentions.1.proj_out', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.0.resnets.0.time_emb_proj', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_q', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.down_blocks.2.resnets.0.conv_shortcut', 
+'base_model.model.up_blocks.3.attentions.0.proj_in', 
+'base_model.model.up_blocks.1.attentions.1.proj_out', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.2.attentions.1.proj_in', 
+'base_model.model.down_blocks.1.attentions.0.proj_in', 
+'base_model.model.mid_block.resnets.0.conv2', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.3.resnets.0.conv1', 
+'base_model.model.down_blocks.2.resnets.1.time_emb_proj', 
+'base_model.model.up_blocks.2.resnets.2.time_emb_proj', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0
+', 'base_model.model.mid_block.resnets.1.time_emb_proj', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_out.0
+', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.3.resnets.2.conv1', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_out.0
+', 'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj', 
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.down_blocks.0.attentions.1.proj_in', 
+'base_model.model.up_blocks.1.resnets.2.time_emb_proj', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0
+', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.3.resnets.1.time_emb_proj', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_out.0',
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_q', 
+'base_model.model.down_blocks.3.resnets.1.conv1', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.1.resnets.0.conv1', 
+'base_model.model.up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v', 
+'base_model.model.down_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj'
+, 'base_model.model.up_blocks.1.resnets.0.time_emb_proj', 
+'base_model.model.down_blocks.0.downsamplers.0.conv', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.down_blocks.1.attentions.1.proj_in', 
+'base_model.model.down_blocks.2.attentions.1.transformer_blocks.0.ff.net.2', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_k', 
+'base_model.model.up_blocks.3.resnets.1.conv1', 
+'base_model.model.up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.1.upsamplers.0.conv', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_q', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_out.0',
+'base_model.model.up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v', 
+'base_model.model.up_blocks.2.resnets.2.conv2', 
+'base_model.model.down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.mid_block.attentions.0.transformer_blocks.0.attn1.to_k', 
+'base_model.model.up_blocks.2.resnets.1.time_emb_proj', 
+'base_model.model.down_blocks.1.resnets.1.conv2', 
+'base_model.model.down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0
+', 'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q', 
+'base_model.model.up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q'} not
+found in the base model. Please check the target modules and try again.

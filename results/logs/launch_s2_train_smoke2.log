@@ -1,0 +1,158 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-wwb73RoLMv95TTk05JgE63
+Building image im-j3WFi0RolyUSF2OlsVrSoN
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 786.96ms
+
+Built image im-j3WFi0RolyUSF2OlsVrSoN in 2.30s
+
+
+Building image im-kNY70A63VKYnV8zoXoawLx
+
+=> Step 0: running function '_download_models'
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+
+[1A0it [00:00, ?it/s]
+[1A0it [00:00, ?it/s]
+
+[1AFetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]
+[1AFetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 15.99it/s]
+[1AFetching 13 files:  92%|█████████▏| 12/13 [00:16<00:01,  1.35s/it]
+[1AFetching 13 files: 100%|██████████| 13/13 [00:29<00:00,  2.27s/it]
+[1AFetching 13 files: 100%|██████████| 13/13 [00:29<00:00,  2.27s/it]
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  17%|█▋        | 1/6 [00:00<00:03,  1.59it/s]
+[1ALoading pipeline components...:  33%|███▎      | 2/6 [00:01<00:03,  1.20it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.23it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  3.26it/s]
+
+[1AFetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+[1AFetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.27it/s]
+[1AFetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00,  9.18it/s]Fetching 4 files: 100%|██████████| 4/4 [00:01<00:00,  2.28it/s]
+
+[1AFetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+[1AFetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  6.64it/s]
+[1AFetching 8 files: 100%|██████████| 8/8 [00:12<00:00,  1.57s/it]
+[1AFetching 8 files: 100%|██████████| 8/8 [00:12<00:00,  1.57s/it]
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /models/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+
+[1A  0%|          | 0.00/233M [00:00<?, ?B/s]
+[1A  5%|▍         | 10.5M/233M [00:00<00:02, 109MB/s]
+[1A 10%|▉         | 23.2M/233M [00:00<00:01, 123MB/s]
+[1A 15%|█▌        | 35.1M/233M [00:00<00:01, 123MB/s]
+[1A 20%|██        | 46.9M/233M [00:00<00:01, 119MB/s]
+[1A 25%|██▌       | 59.0M/233M [00:00<00:01, 121MB/s]
+[1A 30%|███       | 71.0M/233M [00:00<00:01, 123MB/s]
+[1A 36%|███▌      | 83.1M/233M [00:00<00:01, 124MB/s]
+[1A 41%|████      | 95.0M/233M [00:00<00:01, 124MB/s]
+[1A 47%|████▋     | 108M/233M [00:00<00:01, 129MB/s] 
+[1A 52%|█████▏    | 121M/233M [00:01<00:00, 122MB/s]
+[1A 57%|█████▋    | 133M/233M [00:01<00:00, 114MB/s]
+[1A 62%|██████▏   | 144M/233M [00:01<00:00, 117MB/s]
+[1A 67%|██████▋   | 156M/233M [00:01<00:00, 119MB/s]
+[1A 72%|███████▏  | 169M/233M [00:01<00:00, 122MB/s]
+[1A 78%|███████▊  | 182M/233M [00:01<00:00, 125MB/s]
+[1A 83%|████████▎ | 194M/233M [00:01<00:00, 123MB/s]
+[1A 88%|████████▊ | 206M/233M [00:01<00:00, 123MB/s]
+[1A 93%|█████████▎| 218M/233M [00:01<00:00, 124MB/s]
+[1A 99%|█████████▊| 230M/233M [00:01<00:00, 125MB/s]
+[1A100%|██████████| 233M/233M [00:01<00:00, 123MB/s]
+/usr/local/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+download_path: /models/insightface/models/buffalo_l
+Downloading /models/insightface/models/buffalo_l.zip from https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip...
+
+[1A  0%|          | 0/281857 [00:00<?, ?KB/s]
+[1A  2%|▏         | 4833/281857 [00:00<00:05, 48322.10KB/s]
+[1A  4%|▍         | 11733/281857 [00:00<00:04, 60480.29KB/s]
+[1A  7%|▋         | 18948/281857 [00:00<00:03, 65806.68KB/s]
+[1A  9%|▉         | 26401/281857 [00:00<00:03, 69228.66KB/s]
+[1A 12%|█▏        | 33324/281857 [00:00<00:03, 69090.56KB/s]
+[1A 14%|█▍        | 40353/281857 [00:00<00:03, 69478.33KB/s]
+[1A 17%|█▋        | 47633/281857 [00:00<00:03, 70548.44KB/s]
+[1A 19%|█▉        | 54688/281857 [00:00<00:03, 70424.85KB/s]
+[1A 22%|██▏       | 61731/281857 [00:00<00:03, 69172.59KB/s]
+[1A 24%|██▍       | 68941/281857 [00:01<00:03, 70055.53KB/s]
+[1A 27%|██▋       | 75951/281857 [00:01<00:02, 68695.70KB/s]
+[1A 29%|██▉       | 82829/281857 [00:01<00:02, 67533.24KB/s]
+[1A 32%|███▏      | 89734/281857 [00:01<00:02, 67980.03KB/s]
+[1A 34%|███▍      | 96539/281857 [00:01<00:02, 62275.20KB/s]
+[1A 37%|███▋      | 102957/281857 [00:01<00:02, 62779.26KB/s]
+[1A 39%|███▉      | 109622/281857 [00:01<00:02, 63882.25KB/s]
+[1A 41%|████▏     | 116530/281857 [00:01<00:02, 65386.04KB/s]
+[1A 44%|████▎     | 123112/281857 [00:01<00:02, 65460.28KB/s]
+[1A 46%|████▌     | 129689/281857 [00:01<00:02, 64761.89KB/s]
+[1A 48%|████▊     | 136510/281857 [00:02<00:02, 65773.02KB/s]
+[1A 51%|█████     | 143129/281857 [00:02<00:02, 65884.20KB/s]
+[1A 53%|█████▎    | 149830/281857 [00:02<00:01, 66217.49KB/s]
+[1A 56%|█████▌    | 156573/281857 [00:02<00:01, 66575.39KB/s]
+[1A 58%|█████▊    | 163725/281857 [00:02<00:01, 68050.42KB/s]
+[1A 61%|██████    | 170536/281857 [00:02<00:01, 64401.74KB/s]
+[1A 63%|██████▎   | 177020/281857 [00:02<00:01, 62418.94KB/s]
+[1A 65%|██████▌   | 183300/281857 [00:02<00:01, 61979.20KB/s]
+[1A 67%|██████▋   | 190115/281857 [00:02<00:01, 63750.10KB/s]
+[1A 70%|██████▉   | 196793/281857 [00:02<00:01, 64627.71KB/s]
+[1A 72%|███████▏  | 203277/281857 [00:03<00:01, 62901.96KB/s]
+[1A 74%|███████▍  | 209732/281857 [00:03<00:01, 63364.95KB/s]
+[1A 77%|███████▋  | 217037/281857 [00:03<00:00, 66197.97KB/s]
+[1A 79%|███████▉  | 223935/281857 [00:03<00:00, 67016.08KB/s]
+[1A 82%|████████▏ | 230652/281857 [00:03<00:00, 66505.42KB/s]
+[1A 84%|████████▍ | 237357/281857 [00:03<00:00, 66663.69KB/s]
+[1A 87%|████████▋ | 244420/281857 [00:03<00:00, 67839.20KB/s]
+[1A 89%|████████▉ | 251684/281857 [00:03<00:00, 69263.53KB/s]
+[1A 92%|█████████▏| 258735/281857 [00:03<00:00, 69634.60KB/s]
+[1A 94%|█████████▍| 265732/281857 [00:04<00:00, 69729.32KB/s]
+[1A 97%|█████████▋| 273332/281857 [00:04<00:00, 71592.26KB/s]
+[1A100%|█████████▉| 280494/281857 [00:04<00:00, 68819.77KB/s]
+[1A100%|██████████| 281857/281857 [00:04<00:00, 66621.14KB/s]
+models ready
+Saving image...
+Image saved, took 9.10s
+Finished image build for im-kNY70A63VKYnV8zoXoawLx
+Building image im-IFFndn0FIPVBGM4vYJyFWk
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HUB_OFFLINE=1
+
+=> Step 2: ENV TRANSFORMERS_OFFLINE=1
+Saving image...
+Image saved, took 1.02s
+
+Built image im-IFFndn0FIPVBGM4vYJyFWk in 2.63s
+
+
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function lora_loadcheck.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $1.24 (budget $15, warn at $10). Expected for this call: depends on measured s/step; see the smoke run
+18:33:25 INFO trainable params: 67.25M (rank 64)
+18:33:27 INFO step 1/30 loss 0.00229 grad_norm 0.017 2.13s/step peak_mem 15.7GB
+18:33:38 INFO step 10/30 loss 0.00566 grad_norm 0.048 1.09s/step peak_mem 16.3GB
+18:33:50 INFO step 20/30 loss 0.02591 grad_norm 0.279 1.17s/step peak_mem 16.3GB
+18:34:02 INFO step 30/30 loss 0.01238 grad_norm 0.112 1.16s/step peak_mem 16.3GB
+18:34:04 INFO checkpoint saved: /vol/ckpt/smoke2_portrait/step_30
+[cost] this call: 60s ~ $0.04; cumulative estimate $1.28
+[done] /vol/ckpt/smoke2_portrait/final in 54s; per-step log -> results/train_log_smoke2_portrait.csv
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-17T18:34:19+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-wwb73RoLMv95TTk05JgE63

@@ -1,0 +1,26 @@
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-9EqC0j4sI6K8eizdRFdKy0
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:bench
+├── 🔨 Created function _download_models.
+├── 🔨 Created function prep_data.
+├── 🔨 Created function prep_check.
+├── 🔨 Created function stage1.
+├── 🔨 Created function train_lora.
+├── 🔨 Created function stage2_eval.
+└── 🔨 Created function pairwise_cpu.
+[cost] ledger so far: $1.19 (budget $15, warn at $10). Expected for this call: depends on measured s/step; see the smoke run
+18:12:49 INFO trainable params: 67.25M (rank 64)
+18:12:52 INFO step 1/30 loss 0.00229 grad_norm 0.017 2.34s/step peak_mem 15.7GB
+18:13:03 INFO step 10/30 loss 0.00553 grad_norm 0.047 1.08s/step peak_mem 16.3GB
+18:13:15 INFO step 20/30 loss 0.02504 grad_norm 0.264 1.17s/step peak_mem 16.3GB
+18:13:26 INFO step 30/30 loss 0.01205 grad_norm 0.103 1.17s/step peak_mem 16.3GB
+18:13:29 INFO checkpoint saved: /vol/ckpt/smoke_portrait/step_30
+[cost] this call: 67s ~ $0.04; cumulative estimate $1.23
+[done] /vol/ckpt/smoke_portrait/final in 59s; per-step log -> results/train_log_smoke_portrait.csv
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-9EqC0j4sI6K8eizdRFdKy0

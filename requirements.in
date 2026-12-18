@@ -1,0 +1,18 @@
+# Direct pins for the Modal GPU image (Python 3.11, CUDA 12.4 wheels for torch).
+torch==2.5.1
+torchvision==0.20.1
+diffusers==0.31.0
+transformers==4.46.3
+accelerate==1.1.1
+peft==0.13.2
+huggingface_hub==0.26.2
+safetensors==0.4.5
+numpy==1.26.4
+pillow==10.4.0
+pandas==2.2.3
+lpips==0.1.4
+scikit-image==0.24.0
+insightface==0.7.3
+onnxruntime==1.19.2
+opencv-python-headless==4.10.0.84
+pyarrow==17.0.0
