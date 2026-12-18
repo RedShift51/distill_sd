@@ -1,0 +1,242 @@
+[
+ {
+  "id": "h01",
+  "group": "human",
+  "prompt": "close-up of a young woman talking to the camera, head turning slightly left then right, soft window light, shallow depth of field",
+  "seed": 2000
+ },
+ {
+  "id": "h02",
+  "group": "human",
+  "prompt": "close-up of an elderly man with a grey beard speaking and nodding, warm indoor light, handheld camera",
+  "seed": 2001
+ },
+ {
+  "id": "h03",
+  "group": "human",
+  "prompt": "close-up portrait of a teenage boy laughing and tilting his head back, overcast daylight, 85mm lens",
+  "seed": 2002
+ },
+ {
+  "id": "h04",
+  "group": "human",
+  "prompt": "a woman in her thirties speaking to a webcam, small head movements, ring light reflection in her eyes, home office background",
+  "seed": 2003
+ },
+ {
+  "id": "h05",
+  "group": "human",
+  "prompt": "close-up of a middle-aged man with glasses explaining something, head moving side to side, neutral studio lighting",
+  "seed": 2004
+ },
+ {
+  "id": "h06",
+  "group": "human",
+  "prompt": "close-up of a smiling girl with braids turning her head toward the camera, golden hour sunlight",
+  "seed": 2005
+ },
+ {
+  "id": "h07",
+  "group": "human",
+  "prompt": "a news anchor in a suit speaking directly to the camera, subtle head nods, studio background",
+  "seed": 2006
+ },
+ {
+  "id": "h08",
+  "group": "human",
+  "prompt": "close-up of an old woman with white hair telling a story, expressive mouth movements, soft lamp light",
+  "seed": 2007
+ },
+ {
+  "id": "h09",
+  "group": "human",
+  "prompt": "a young man with a beard talking and gesturing, head tilting, cafe background with blurred lights",
+  "seed": 2008
+ },
+ {
+  "id": "h10",
+  "group": "human",
+  "prompt": "close-up of a woman with curly hair singing, eyes closing, head swaying, stage lighting",
+  "seed": 2009
+ },
+ {
+  "id": "h11",
+  "group": "human",
+  "prompt": "close-up of a man with dark skin speaking calmly, slow head turn to the left, evening light on his face",
+  "seed": 2010
+ },
+ {
+  "id": "h12",
+  "group": "human",
+  "prompt": "a female doctor in a white coat talking to the camera, nodding, bright clinic background",
+  "seed": 2011
+ },
+ {
+  "id": "h13",
+  "group": "human",
+  "prompt": "close-up of a child with freckles speaking excitedly, head bobbing, sunny garden behind",
+  "seed": 2012
+ },
+ {
+  "id": "h14",
+  "group": "human",
+  "prompt": "a man in a hoodie talking while looking down then up at the camera, cool blue monitor light",
+  "seed": 2013
+ },
+ {
+  "id": "h15",
+  "group": "human",
+  "prompt": "close-up of an Asian woman with short hair speaking and smiling, head rotating slowly from profile to frontal",
+  "seed": 2014
+ },
+ {
+  "id": "h16",
+  "group": "human",
+  "prompt": "a bald man with a thick mustache speaking to the camera, strong side light, subtle head movement",
+  "seed": 2015
+ },
+ {
+  "id": "h17",
+  "group": "human",
+  "prompt": "close-up of a young woman putting on a smile, head turning from three-quarter view to frontal, soft studio light",
+  "seed": 2016
+ },
+ {
+  "id": "h18",
+  "group": "human",
+  "prompt": "an elderly woman wearing a headscarf speaking warmly, small nods, kitchen background",
+  "seed": 2017
+ },
+ {
+  "id": "h19",
+  "group": "human",
+  "prompt": "close-up of a man in his twenties speaking, then looking away and back at the camera, car interior, daylight",
+  "seed": 2018
+ },
+ {
+  "id": "h20",
+  "group": "human",
+  "prompt": "a woman with red hair speaking to the camera with a surprised expression, head moving forward and back, neon sign glow",
+  "seed": 2019
+ },
+ {
+  "id": "s01",
+  "group": "scene",
+  "prompt": "a drone shot flying forward over a pine forest in morning mist",
+  "seed": 2020
+ },
+ {
+  "id": "s02",
+  "group": "scene",
+  "prompt": "ocean waves rolling onto a sandy beach at sunset, camera slowly panning right",
+  "seed": 2021
+ },
+ {
+  "id": "s03",
+  "group": "scene",
+  "prompt": "a river flowing over rocks in a forest, leaves falling, camera tracking along the bank",
+  "seed": 2022
+ },
+ {
+  "id": "s04",
+  "group": "scene",
+  "prompt": "a busy city crosswalk seen from above, crowds of people crossing in both directions",
+  "seed": 2023
+ },
+ {
+  "id": "s05",
+  "group": "scene",
+  "prompt": "tall grass swaying in strong wind on a hill, camera moving low through the field",
+  "seed": 2024
+ },
+ {
+  "id": "s06",
+  "group": "scene",
+  "prompt": "rain falling on a city street at night, car headlights streaking, reflections on wet asphalt",
+  "seed": 2025
+ },
+ {
+  "id": "s07",
+  "group": "scene",
+  "prompt": "a waterfall in a tropical jungle, camera slowly tilting up from the pool to the top",
+  "seed": 2026
+ },
+ {
+  "id": "s08",
+  "group": "scene",
+  "prompt": "a train moving through a snowy landscape seen from a parallel road, camera tracking the train",
+  "seed": 2027
+ },
+ {
+  "id": "s09",
+  "group": "scene",
+  "prompt": "autumn leaves blown across a park path, camera walking forward",
+  "seed": 2028
+ },
+ {
+  "id": "s10",
+  "group": "scene",
+  "prompt": "a crowded market square, vendors and shoppers moving, camera dollying forward",
+  "seed": 2029
+ },
+ {
+  "id": "s11",
+  "group": "scene",
+  "prompt": "clouds moving fast over a mountain ridge, time-lapse style, camera static",
+  "seed": 2030
+ },
+ {
+  "id": "s12",
+  "group": "scene",
+  "prompt": "a boat sailing on a lake, ripples spreading, camera orbiting around the boat",
+  "seed": 2031
+ },
+ {
+  "id": "s13",
+  "group": "scene",
+  "prompt": "fireworks bursting over a harbour at night, reflection on the water",
+  "seed": 2032
+ },
+ {
+  "id": "s14",
+  "group": "scene",
+  "prompt": "a field of sunflowers in the wind, camera moving sideways at walking speed",
+  "seed": 2033
+ },
+ {
+  "id": "s15",
+  "group": "scene",
+  "prompt": "cars driving through a tunnel, camera mounted on the front of a car",
+  "seed": 2034
+ },
+ {
+  "id": "s16",
+  "group": "scene",
+  "prompt": "a campfire with sparks rising, camera slowly circling",
+  "seed": 2035
+ },
+ {
+  "id": "s17",
+  "group": "scene",
+  "prompt": "a flock of birds taking off from a lake at dawn, camera panning to follow",
+  "seed": 2036
+ },
+ {
+  "id": "s18",
+  "group": "scene",
+  "prompt": "a stadium crowd waving and cheering, camera sweeping across the stands",
+  "seed": 2037
+ },
+ {
+  "id": "s19",
+  "group": "scene",
+  "prompt": "snow falling in a quiet street, camera slowly pushing in toward a lit window",
+  "seed": 2038
+ },
+ {
+  "id": "s20",
+  "group": "scene",
+  "prompt": "a rushing mountain stream with white water, camera descending along the stream",
+  "seed": 2039
+ }
+]

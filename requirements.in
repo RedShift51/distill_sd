@@ -1,0 +1,21 @@
+# video experiment (Wan 2.1 1.3B). diffusers/transformers/peft/accelerate/einops pins follow the NVLabs/AnyFlow requirements.txt at the pinned commit.
+torch==2.5.1
+torchvision==0.20.1
+diffusers==0.38.0
+transformers==4.50.0
+accelerate==1.10.0
+peft==0.17.0
+einops==0.8.1
+ftfy
+regex
+sentencepiece
+tqdm
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+opencv-python-headless
+numpy==1.26.4
+lpips==0.1.4
+insightface==0.7.3
+onnxruntime==1.19.2
+pandas
+matplotlib
