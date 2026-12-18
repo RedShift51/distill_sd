@@ -20,3 +20,148 @@ Building image im-TvaIb14pMe6JF4Bi9uzvvv
 [1AFetching 21 files:  38%|███▊      | 8/21 [00:00<00:01, 10.15it/s]
 [1AFetching 21 files:  62%|██████▏   | 13/21 [00:20<00:12,  1.54s/it]
 [1AFetching 21 files:  67%|██████▋   | 14/21 [01:09<00:34,  4.93s/it]
+[1AFetching 21 files:  71%|███████▏  | 15/21 [01:31<00:36,  6.07s/it]
+[1AFetching 21 files:  76%|███████▌  | 16/21 [01:55<00:36,  7.20s/it]
+[1AFetching 21 files:  81%|████████  | 17/21 [02:33<00:36,  9.03s/it]
+[1AFetching 21 files:  86%|████████▌ | 18/21 [02:37<00:26,  8.72s/it]
+[1AFetching 21 files:  90%|█████████ | 19/21 [02:38<00:16,  8.32s/it]
+[1AFetching 21 files:  95%|█████████▌| 20/21 [02:39<00:07,  7.99s/it]
+[1AFetching 21 files: 100%|██████████| 21/21 [02:43<00:00,  7.79s/it]Fetching 21 files: 100%|██████████| 21/21 [02:43<00:00,  7.79s/it]
+
+[1AFetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s]
+[1AFetching 20 files:  40%|████      | 8/20 [00:00<00:00, 12.95it/s]
+[1AFetching 20 files:  65%|██████▌   | 13/20 [00:16<00:08,  1.25s/it]
+[1AFetching 20 files:  70%|███████   | 14/20 [01:07<00:28,  4.82s/it]
+[1AFetching 20 files:  75%|███████▌  | 15/20 [01:28<00:29,  5.91s/it]
+[1AFetching 20 files:  80%|████████  | 16/20 [01:40<00:25,  6.30s/it]
+[1AFetching 20 files:  85%|████████▌ | 17/20 [02:07<00:22,  7.49s/it]
+[1AFetching 20 files:  90%|█████████ | 18/20 [02:25<00:16,  8.09s/it]
+[1AFetching 20 files:  95%|█████████▌| 19/20 [02:26<00:07,  7.70s/it]
+[1AFetching 20 files: 100%|██████████| 20/20 [02:26<00:00,  7.32s/it]
+[1AFetching 20 files: 100%|██████████| 20/20 [02:26<00:00,  7.32s/it]
+
+[1AFetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]
+[1AFetching 19 files:  42%|████▏     | 8/19 [00:00<00:01,  8.78it/s]
+[1AFetching 19 files:  58%|█████▊    | 11/19 [00:19<00:14,  1.79s/it]
+[1AFetching 19 files:  63%|██████▎   | 12/19 [00:38<00:22,  3.21s/it]
+[1AFetching 19 files:  68%|██████▊   | 13/19 [00:42<00:19,  3.26s/it]
+[1AFetching 19 files:  74%|███████▎  | 14/19 [01:29<00:31,  6.39s/it]
+[1AFetching 19 files:  79%|███████▉  | 15/19 [01:33<00:24,  6.23s/it]
+[1AFetching 19 files:  84%|████████▍ | 16/19 [01:54<00:21,  7.17s/it]
+[1AFetching 19 files:  89%|████████▉ | 17/19 [02:03<00:14,  7.26s/it]
+[1AFetching 19 files:  95%|█████████▍| 18/19 [02:31<00:08,  8.44s/it]
+[1AFetching 19 files: 100%|██████████| 19/19 [02:33<00:00,  8.10s/it]
+[1AFetching 19 files: 100%|██████████| 19/19 [02:33<00:00,  8.10s/it]
+
+[1AFetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+[1AFetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  6.99it/s]
+[1AFetching 8 files: 100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+[1AFetching 8 files: 100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /models/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+
+[1A  0%|          | 0.00/233M [00:00<?, ?B/s]
+[1A  4%|▍         | 8.88M/233M [00:00<00:02, 92.7MB/s]
+[1A  8%|▊         | 19.4M/233M [00:00<00:02, 103MB/s] 
+[1A 13%|█▎        | 31.1M/233M [00:00<00:01, 112MB/s]
+[1A 19%|█▉        | 43.9M/233M [00:00<00:01, 120MB/s]
+[1A 26%|██▌       | 59.9M/233M [00:00<00:01, 137MB/s]
+[1A 32%|███▏      | 74.1M/233M [00:00<00:01, 141MB/s]
+[1A 38%|███▊      | 87.6M/233M [00:00<00:01, 137MB/s]
+[1A 43%|████▎     | 101M/233M [00:00<00:01, 127MB/s] 
+[1A 49%|████▊     | 113M/233M [00:00<00:00, 127MB/s]
+[1A 54%|█████▍    | 126M/233M [00:01<00:00, 130MB/s]
+[1A 60%|██████    | 140M/233M [00:01<00:00, 135MB/s]
+[1A 66%|██████▌   | 154M/233M [00:01<00:00, 137MB/s]
+[1A 72%|███████▏  | 168M/233M [00:01<00:00, 139MB/s]
+[1A 78%|███████▊  | 181M/233M [00:01<00:00, 140MB/s]
+[1A 84%|████████▎ | 195M/233M [00:01<00:00, 141MB/s]
+[1A 89%|████████▉ | 208M/233M [00:01<00:00, 137MB/s]
+[1A 95%|█████████▌| 222M/233M [00:01<00:00, 136MB/s]
+[1A100%|██████████| 233M/233M [00:01<00:00, 134MB/s]
+/usr/local/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Downloading: "https://download.pytorch.org/models/raft_large_C_T_SKHT_V2-ff5fadd5.pth" to /models/torch/hub/checkpoints/raft_large_C_T_SKHT_V2-ff5fadd5.pth
+
+[1A  0%|          | 0.00/20.1M [00:00<?, ?B/s]
+[1A 57%|█████▋    | 11.4M/20.1M [00:00<00:00, 118MB/s]
+[1A100%|██████████| 20.1M/20.1M [00:00<00:00, 132MB/s]
+download_path: /models/insightface/models/buffalo_l
+Downloading /models/insightface/models/buffalo_l.zip from https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip...
+
+[1A  0%|          | 0/281857 [00:00<?, ?KB/s]
+[1A  1%|▏         | 4127/281857 [00:00<00:06, 41249.48KB/s]
+[1A  4%|▍         | 11310/281857 [00:00<00:04, 59221.67KB/s]
+[1A  6%|▋         | 18261/281857 [00:00<00:04, 63917.52KB/s]
+[1A  9%|▉         | 25842/281857 [00:00<00:03, 68610.20KB/s]
+[1A 12%|█▏        | 33257/281857 [00:00<00:03, 70604.84KB/s]
+[1A 14%|█▍        | 40318/281857 [00:00<00:03, 69624.11KB/s]
+[1A 17%|█▋        | 47284/281857 [00:00<00:03, 69318.07KB/s]
+[1A 19%|█▉        | 54330/281857 [00:00<00:03, 69676.63KB/s]
+[1A 22%|██▏       | 61325/281857 [00:00<00:03, 69746.15KB/s]
+[1A 24%|██▍       | 68413/281857 [00:01<00:03, 70064.48KB/s]
+[1A 27%|██▋       | 75421/281857 [00:01<00:02, 69883.98KB/s]
+[1A 29%|██▉       | 82411/281857 [00:01<00:02, 68885.88KB/s]
+[1A 32%|███▏      | 89305/281857 [00:01<00:02, 68901.05KB/s]
+[1A 34%|███▍      | 96453/281857 [00:01<00:02, 69671.51KB/s]
+[1A 37%|███▋      | 103423/281857 [00:01<00:02, 68099.47KB/s]
+[1A 39%|███▉      | 110242/281857 [00:01<00:02, 65763.30KB/s]
+[1A 41%|████▏     | 116838/281857 [00:01<00:02, 65382.94KB/s]
+[1A 44%|████▍     | 123389/281857 [00:01<00:02, 63907.96KB/s]
+[1A 46%|████▌     | 130052/281857 [00:01<00:02, 64679.15KB/s]
+[1A 48%|████▊     | 136532/281857 [00:02<00:02, 63939.48KB/s]
+[1A 51%|█████     | 143148/281857 [00:02<00:02, 64585.43KB/s]
+[1A 53%|█████▎    | 149844/281857 [00:02<00:02, 65270.86KB/s]
+[1A 55%|█████▌    | 156378/281857 [00:02<00:01, 64981.53KB/s]
+[1A 58%|█████▊    | 162897/281857 [00:02<00:01, 65026.80KB/s]
+[1A 60%|██████    | 169776/281857 [00:02<00:01, 66144.16KB/s]
+[1A 63%|██████▎   | 176577/281857 [00:02<00:01, 66696.74KB/s]
+[1A 65%|██████▌   | 183627/281857 [00:02<00:01, 67831.91KB/s]
+[1A 68%|██████▊   | 190413/281857 [00:02<00:01, 66529.59KB/s]
+[1A 70%|███████   | 197302/281857 [00:02<00:01, 67225.33KB/s]
+[1A 72%|███████▏  | 204113/281857 [00:03<00:01, 67457.06KB/s]
+[1A 75%|███████▍  | 210864/281857 [00:03<00:01, 64506.73KB/s]
+[1A 77%|███████▋  | 217370/281857 [00:03<00:00, 64665.64KB/s]
+[1A 80%|███████▉  | 224282/281857 [00:03<00:00, 65965.77KB/s]
+[1A 82%|████████▏ | 231657/281857 [00:03<00:00, 68255.07KB/s]
+[1A 85%|████████▍ | 238500/281857 [00:03<00:00, 67900.87KB/s]
+[1A 87%|████████▋ | 245316/281857 [00:03<00:00, 67959.32KB/s]
+[1A 89%|████████▉ | 252159/281857 [00:03<00:00, 68098.04KB/s]
+[1A 92%|█████████▏| 259131/281857 [00:03<00:00, 68558.45KB/s]
+[1A 94%|█████████▍| 266051/281857 [00:03<00:00, 68748.13KB/s]
+[1A 97%|█████████▋| 273963/281857 [00:04<00:00, 71839.64KB/s]
+[1A100%|█████████▉| 281812/281857 [00:04<00:00, 73829.11KB/s]
+[1A100%|██████████| 281857/281857 [00:04<00:00, 67532.80KB/s]
+models ready
+Saving image...
+Image saved, took 48.94s
+Finished image build for im-TvaIb14pMe6JF4Bi9uzvvv
+Building image im-wSQ75EzWKTw85ReDX9agPE
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HUB_OFFLINE=1
+
+=> Step 2: ENV TRANSFORMERS_OFFLINE=1
+Saving image...
+Image saved, took 875.13ms
+
+Built image im-wSQ75EzWKTw85ReDX9agPE in 2.53s
+
+
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:vdbench
+├── 🔨 Created mount PythonPackage:pins
+├── 🔨 Created function _download.
+├── 🔨 Created function stage1.
+└── 🔨 Created function latency.
+cumulative ~$0.16 (assumed price) of $40; see results/cost_ledger.csv
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-5jXhDW07Qlzw5IsCTZgGEU
+exit 0

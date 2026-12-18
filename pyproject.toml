@@ -1,7 +1,7 @@
 [tool.ruff]
 line-length = 150
 target-version = "py311"
-extend-exclude = ["experiments", ".venv", ".venv-torch"]
+extend-exclude = ["experiments", ".venv", ".venv-torch", "notebooks"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM"]
