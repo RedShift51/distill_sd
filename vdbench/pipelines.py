@@ -43,9 +43,11 @@ class WanBase:
 
 class AnyFlow:
     """NVIDIA AnyFlow (flow-map distillation, any step count) through diffusers' own `AnyFlowPipeline` (added in diffusers 0.39.0).
-    The weights repo already declares AnyFlowPipeline / AnyFlowTransformer3DModel / FlowMapEulerDiscreteScheduler, so NVLabs' separate code is NOT used
-    (its pipeline calls the transformer with an `is_causal` argument that diffusers' class does not take: the second smoke run failed on that).
-    The released checkpoints have guidance folded in: guidance_scale 1.0 means no CFG. Sampling is plain Euler in mean-velocity form, no re-noising."""
+    The weights repo already declares AnyFlowPipeline / AnyFlowTransformer3DModel / FlowMapEulerDiscreteScheduler,
+    so NVLabs' separate code is NOT used (its pipeline calls the transformer with an `is_causal` argument that
+    diffusers' class does not take: the second smoke run failed on that).
+    The released checkpoints have guidance folded in: guidance_scale 1.0 means no CFG.
+    Sampling is plain Euler in mean-velocity form, no re-noising."""
 
     def __init__(self, path):
         import torch
