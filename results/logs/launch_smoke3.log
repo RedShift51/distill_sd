@@ -1,0 +1,925 @@
+modal run modal_app.py::smoke --confirm --run-id smoke2
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-fMhQpTUf5mEwxlJYea9Eac
+Building image im-TPk5kqMcQghwKfhMvIEBHb
+
+=> Step 0: FROM base
+
+=> Step 1: COPY /.requirements.txt /.requirements.txt
+
+=> Step 2: RUN python -m pip install -r /.requirements.txt --no-build-isolation
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting accelerate==1.10.0 (from -r /.requirements.txt (line 3))
+  Downloading http://pypi-mirror.modal.local:5555/simple/accelerate/accelerate-1.10.0-py3-none-any.whl.metadata (19 kB)
+Collecting albucore==0.0.24 (from -r /.requirements.txt (line 7))
+  Downloading http://pypi-mirror.modal.local:5555/simple/albucore/albucore-0.0.24-py3-none-any.whl.metadata (5.3 kB)
+Collecting albumentations==2.0.8 (from -r /.requirements.txt (line 9))
+  Downloading http://pypi-mirror.modal.local:5555/simple/albumentations/albumentations-2.0.8-py3-none-any.whl.metadata (43 kB)
+Collecting annotated-types==0.8.0 (from -r /.requirements.txt (line 11))
+  Downloading http://pypi-mirror.modal.local:5555/simple/annotated-types/annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting anyio==4.16.0 (from -r /.requirements.txt (line 13))
+  Downloading http://pypi-mirror.modal.local:5555/simple/anyio/anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting certifi==2026.11.20 (from -r /.requirements.txt (line 15))
+  Downloading http://pypi-mirror.modal.local:5555/simple/certifi/certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting charset-normalizer==3.5.3 (from -r /.requirements.txt (line 20))
+  Downloading http://pypi-mirror.modal.local:5555/simple/charset-normalizer/charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting cloudpickle==3.1.3 (from -r /.requirements.txt (line 22))
+  Downloading http://pypi-mirror.modal.local:5555/simple/cloudpickle/cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting coloredlogs==15.0.1 (from -r /.requirements.txt (line 24))
+  Downloading http://pypi-mirror.modal.local:5555/simple/coloredlogs/coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+Collecting contourpy==1.3.3 (from -r /.requirements.txt (line 26))
+  Downloading http://pypi-mirror.modal.local:5555/simple/contourpy/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler==0.12.1 (from -r /.requirements.txt (line 28))
+  Downloading http://pypi-mirror.modal.local:5555/simple/cycler/cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: cython==3.3.2 in /usr/local/lib/python3.11/site-packages (from -r /.requirements.txt (line 30)) (3.3.2)
+Collecting diffusers==0.39.0 (from -r /.requirements.txt (line 32))
+  Downloading http://pypi-mirror.modal.local:5555/simple/diffusers/diffusers-0.39.0-py3-none-any.whl.metadata (20 kB)
+Collecting easydict==1.15 (from -r /.requirements.txt (line 34))
+  Downloading http://pypi-mirror.modal.local:5555/simple/easydict/easydict-1.15-py3-none-any.whl.metadata (2.9 kB)
+Collecting einops==0.8.1 (from -r /.requirements.txt (line 36))
+  Downloading http://pypi-mirror.modal.local:5555/simple/einops/einops-0.8.1-py3-none-any.whl.metadata (13 kB)
+Collecting filelock==4.6.2 (from -r /.requirements.txt (line 38))
+  Downloading http://pypi-mirror.modal.local:5555/simple/filelock/filelock-4.6.2-py3-none-any.whl.metadata (2.3 kB)
+Collecting flatbuffers==26.12.11 (from -r /.requirements.txt (line 45))
+  Downloading http://pypi-mirror.modal.local:5555/simple/flatbuffers/flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+Collecting fonttools==4.69.1 (from -r /.requirements.txt (line 47))
+  Downloading http://pypi-mirror.modal.local:5555/simple/fonttools/fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+Collecting fsspec==2026.9.0 (from -r /.requirements.txt (line 49))
+  Downloading http://pypi-mirror.modal.local:5555/simple/fsspec/fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting ftfy==6.3.1 (from -r /.requirements.txt (line 53))
+  Downloading http://pypi-mirror.modal.local:5555/simple/ftfy/ftfy-6.3.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting h11==0.16.0 (from -r /.requirements.txt (line 55))
+  Downloading http://pypi-mirror.modal.local:5555/simple/h11/h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting hf-xet==1.8.2 (from -r /.requirements.txt (line 57))
+  Downloading http://pypi-mirror.modal.local:5555/simple/hf-xet/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpcore==1.0.9 (from -r /.requirements.txt (line 59))
+  Downloading http://pypi-mirror.modal.local:5555/simple/httpcore/httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting httpx==0.29.0 (from -r /.requirements.txt (line 61))
+  Downloading http://pypi-mirror.modal.local:5555/simple/httpx/httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Collecting huggingface-hub==0.36.2 (from -r /.requirements.txt (line 63))
+  Downloading http://pypi-mirror.modal.local:5555/simple/huggingface-hub/huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Collecting humanfriendly==10.1 (from -r /.requirements.txt (line 70))
+  Downloading http://pypi-mirror.modal.local:5555/simple/humanfriendly/humanfriendly-10.1-py2.py3-none-any.whl.metadata (9.2 kB)
+Collecting idna==3.22 (from -r /.requirements.txt (line 72))
+  Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting imageio==2.37.0 (from -r /.requirements.txt (line 77))
+  Downloading http://pypi-mirror.modal.local:5555/simple/imageio/imageio-2.37.0-py3-none-any.whl.metadata (5.2 kB)
+Collecting imageio-ffmpeg==0.6.0 (from -r /.requirements.txt (line 81))
+  Downloading http://pypi-mirror.modal.local:5555/simple/imageio-ffmpeg/imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting importlib-metadata==10.2.0 (from -r /.requirements.txt (line 83))
+  Downloading http://pypi-mirror.modal.local:5555/simple/importlib-metadata/importlib_metadata-10.2.0-py3-none-any.whl.metadata (4.6 kB)
+Collecting insightface==0.7.3 (from -r /.requirements.txt (line 85))
+  Downloading http://pypi-mirror.modal.local:5555/simple/insightface/insightface-0.7.3.tar.gz (439 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting jinja2==3.1.6 (from -r /.requirements.txt (line 87))
+  Downloading http://pypi-mirror.modal.local:5555/simple/jinja2/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting joblib==1.6.0 (from -r /.requirements.txt (line 89))
+  Downloading http://pypi-mirror.modal.local:5555/simple/joblib/joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting kiwisolver==1.5.1 (from -r /.requirements.txt (line 91))
+  Downloading http://pypi-mirror.modal.local:5555/simple/kiwisolver/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting lazy-importer==0.1.0 (from -r /.requirements.txt (line 93))
+  Downloading http://pypi-mirror.modal.local:5555/simple/lazy-importer/lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting lazy-loader==0.6 (from -r /.requirements.txt (line 95))
+  Downloading http://pypi-mirror.modal.local:5555/simple/lazy-loader/lazy_loader-0.6-py3-none-any.whl.metadata (6.0 kB)
+Collecting lpips==0.1.4 (from -r /.requirements.txt (line 97))
+  Downloading http://pypi-mirror.modal.local:5555/simple/lpips/lpips-0.1.4-py3-none-any.whl.metadata (10 kB)
+Collecting markupsafe==3.0.4 (from -r /.requirements.txt (line 99))
+  Downloading http://pypi-mirror.modal.local:5555/simple/markupsafe/markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting matplotlib==3.11.2 (from -r /.requirements.txt (line 101))
+  Downloading http://pypi-mirror.modal.local:5555/simple/matplotlib/matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+Collecting ml-dtypes==0.5.4 (from -r /.requirements.txt (line 105))
+  Downloading http://pypi-mirror.modal.local:5555/simple/ml-dtypes/ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.9 kB)
+Collecting mpmath==1.3.0 (from -r /.requirements.txt (line 107))
+  Downloading http://pypi-mirror.modal.local:5555/simple/mpmath/mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting narwhals==2.31.0 (from -r /.requirements.txt (line 109))
+  Downloading http://pypi-mirror.modal.local:5555/simple/narwhals/narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Collecting networkx==3.6.1 (from -r /.requirements.txt (line 111))
+  Downloading http://pypi-mirror.modal.local:5555/simple/networkx/networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Requirement already satisfied: numpy==1.26.4 in /usr/local/lib/python3.11/site-packages (from -r /.requirements.txt (line 115)) (1.26.4)
+Collecting nvidia-cublas-cu12==12.4.5.8 (from -r /.requirements.txt (line 139))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cublas-cu12/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cuda-cupti-cu12==12.4.127 (from -r /.requirements.txt (line 144))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cupti-cu12/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.4.127 (from -r /.requirements.txt (line 146))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-nvrtc-cu12/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cuda-runtime-cu12==12.4.127 (from -r /.requirements.txt (line 148))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-runtime-cu12/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cudnn-cu12==9.1.0.70 (from -r /.requirements.txt (line 150))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cudnn-cu12/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cufft-cu12==11.2.1.3 (from -r /.requirements.txt (line 152))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufft-cu12/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-curand-cu12==10.3.5.147 (from -r /.requirements.txt (line 154))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-curand-cu12/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-cusolver-cu12==11.6.1.9 (from -r /.requirements.txt (line 156))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusolver-cu12/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-cusparse-cu12==12.3.1.170 (from -r /.requirements.txt (line 158))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparse-cu12/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl.metadata (1.6 kB)
+Collecting nvidia-nccl-cu12==2.21.5 (from -r /.requirements.txt (line 162))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nccl-cu12/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink-cu12==12.4.127 (from -r /.requirements.txt (line 164))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvjitlink-cu12/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting nvidia-nvtx-cu12==12.4.127 (from -r /.requirements.txt (line 169))
+  Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvtx-cu12/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl.metadata (1.7 kB)
+Collecting onnx==1.24.0 (from -r /.requirements.txt (line 171))
+  Downloading http://pypi-mirror.modal.local:5555/simple/onnx/onnx-1.24.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+Collecting onnxruntime==1.19.2 (from -r /.requirements.txt (line 173))
+  Downloading http://pypi-mirror.modal.local:5555/simple/onnxruntime/onnxruntime-1.19.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.5 kB)
+Collecting opencv-python-headless==4.11.0.86 (from -r /.requirements.txt (line 175))
+  Downloading http://pypi-mirror.modal.local:5555/simple/opencv-python-headless/opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (20 kB)
+Collecting packaging==26.4 (from -r /.requirements.txt (line 180))
+  Downloading http://pypi-mirror.modal.local:5555/simple/packaging/packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pandas==3.0.6 (from -r /.requirements.txt (line 190))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.0.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+Collecting peft==0.17.0 (from -r /.requirements.txt (line 192))
+  Downloading http://pypi-mirror.modal.local:5555/simple/peft/peft-0.17.0-py3-none-any.whl.metadata (14 kB)
+Collecting pillow==13.0.0 (from -r /.requirements.txt (line 194))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pillow/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting prettytable==3.19.0 (from -r /.requirements.txt (line 202))
+  Downloading http://pypi-mirror.modal.local:5555/simple/prettytable/prettytable-3.19.0-py3-none-any.whl.metadata (37 kB)
+Collecting protobuf==7.37.0 (from -r /.requirements.txt (line 204))
+  Downloading http://pypi-mirror.modal.local:5555/simple/protobuf/protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl.metadata (587 bytes)
+Collecting psutil==7.2.2 (from -r /.requirements.txt (line 208))
+  Downloading http://pypi-mirror.modal.local:5555/simple/psutil/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting pydantic==2.14.4 (from -r /.requirements.txt (line 212))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pydantic/pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting pydantic-core==2.50.5 (from -r /.requirements.txt (line 214))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pydantic-core/pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Collecting pyparsing==3.3.4 (from -r /.requirements.txt (line 216))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pyparsing/pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil==4.0.0 (from -r /.requirements.txt (line 218))
+  Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pyyaml==6.0.5 (from -r /.requirements.txt (line 222))
+  Downloading http://pypi-mirror.modal.local:5555/simple/pyyaml/pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting regex==2026.12.10 (from -r /.requirements.txt (line 229))
+  Downloading http://pypi-mirror.modal.local:5555/simple/regex/regex-2026.12.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+Collecting requests==2.34.2 (from -r /.requirements.txt (line 234))
+  Downloading http://pypi-mirror.modal.local:5555/simple/requests/requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting safetensors==0.8.0 (from -r /.requirements.txt (line 240))
+  Downloading http://pypi-mirror.modal.local:5555/simple/safetensors/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting scikit-image==0.26.0 (from -r /.requirements.txt (line 246))
+  Downloading http://pypi-mirror.modal.local:5555/simple/scikit-image/scikit_image-0.26.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (15 kB)
+Collecting scikit-learn==1.9.1 (from -r /.requirements.txt (line 248))
+  Downloading http://pypi-mirror.modal.local:5555/simple/scikit-learn/scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.17.1 (from -r /.requirements.txt (line 250))
+  Downloading http://pypi-mirror.modal.local:5555/simple/scipy/scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting sentencepiece==0.2.3 (from -r /.requirements.txt (line 257))
+  Downloading http://pypi-mirror.modal.local:5555/simple/sentencepiece/sentencepiece-0.2.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (34 kB)
+Collecting simsimd==6.5.16 (from -r /.requirements.txt (line 259))
+  Downloading http://pypi-mirror.modal.local:5555/simple/simsimd/simsimd-6.5.16-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (70 kB)
+Collecting stringzilla==5.3.2 (from -r /.requirements.txt (line 261))
+  Downloading http://pypi-mirror.modal.local:5555/simple/stringzilla/stringzilla-5.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (56 kB)
+Collecting sympy==1.13.1 (from -r /.requirements.txt (line 263))
+  Downloading http://pypi-mirror.modal.local:5555/simple/sympy/sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting threadpoolctl==3.8.0 (from -r /.requirements.txt (line 267))
+  Downloading http://pypi-mirror.modal.local:5555/simple/threadpoolctl/threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting tifffile==2026.3.3 (from -r /.requirements.txt (line 269))
+  Downloading http://pypi-mirror.modal.local:5555/simple/tifffile/tifffile-2026.3.3-py3-none-any.whl.metadata (31 kB)
+Collecting tokenizers==0.21.4 (from -r /.requirements.txt (line 271))
+  Downloading http://pypi-mirror.modal.local:5555/simple/tokenizers/tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+Collecting torch==2.5.1 (from -r /.requirements.txt (line 273))
+  Downloading http://pypi-mirror.modal.local:5555/simple/torch/torch-2.5.1-cp311-cp311-manylinux1_x86_64.whl.metadata (28 kB)
+Collecting torchvision==0.20.1 (from -r /.requirements.txt (line 280))
+  Downloading http://pypi-mirror.modal.local:5555/simple/torchvision/torchvision-0.20.1-cp311-cp311-manylinux1_x86_64.whl.metadata (6.1 kB)
+Collecting tqdm==4.70.2 (from -r /.requirements.txt (line 284))
+  Downloading http://pypi-mirror.modal.local:5555/simple/tqdm/tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+Collecting transformers==4.50.0 (from -r /.requirements.txt (line 292))
+  Downloading http://pypi-mirror.modal.local:5555/simple/transformers/transformers-4.50.0-py3-none-any.whl.metadata (39 kB)
+Collecting triton==3.1.0 (from -r /.requirements.txt (line 296))
+  Downloading http://pypi-mirror.modal.local:5555/simple/triton/triton-3.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.3 kB)
+Collecting typing-extensions==4.16.0 (from -r /.requirements.txt (line 298))
+  Downloading http://pypi-mirror.modal.local:5555/simple/typing-extensions/typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting typing-inspection==0.4.5 (from -r /.requirements.txt (line 306))
+  Downloading http://pypi-mirror.modal.local:5555/simple/typing-inspection/typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting tzdata==2026.6 (from -r /.requirements.txt (line 308))
+  Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting urllib3==2.8.1 (from -r /.requirements.txt (line 310))
+  Downloading http://pypi-mirror.modal.local:5555/simple/urllib3/urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting wcwidth==0.9.6 (from -r /.requirements.txt (line 312))
+  Downloading http://pypi-mirror.modal.local:5555/simple/wcwidth/wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Collecting zipp==4.1.2 (from -r /.requirements.txt (line 316))
+  Downloading http://pypi-mirror.modal.local:5555/simple/zipp/zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/accelerate/accelerate-1.10.0-py3-none-any.whl (374 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/albucore/albucore-0.0.24-py3-none-any.whl (15 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/albumentations/albumentations-2.0.8-py3-none-any.whl (369 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/annotated-types/annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/anyio/anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/certifi/certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/charset-normalizer/charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/cloudpickle/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/coloredlogs/coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/contourpy/contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/cycler/cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/diffusers/diffusers-0.39.0-py3-none-any.whl (5.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 260.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/httpx/httpx-0.29.0-py3-none-any.whl (73 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/httpcore/httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/huggingface-hub/huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 361.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/hf-xet/hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 295.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/easydict/easydict-1.15-py3-none-any.whl (7.0 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/einops/einops-0.8.1-py3-none-any.whl (64 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/filelock/filelock-4.6.2-py3-none-any.whl (250 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/flatbuffers/flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/fonttools/fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 315.5 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/fsspec/fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/ftfy/ftfy-6.3.1-py3-none-any.whl (44 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/h11/h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/humanfriendly/humanfriendly-10.1-py2.py3-none-any.whl (86 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/idna/idna-3.22-py3-none-any.whl (70 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/imageio/imageio-2.37.0-py3-none-any.whl (315 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/imageio-ffmpeg/imageio_ffmpeg-0.6.0-py3-none-manylinux2014_x86_64.whl (29.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.5/29.5 MB 304.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/importlib-metadata/importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/jinja2/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/joblib/joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/kiwisolver/kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 289.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/lazy-importer/lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/lazy-loader/lazy_loader-0.6-py3-none-any.whl (8.8 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/lpips/lpips-0.1.4-py3-none-any.whl (53 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/markupsafe/markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/matplotlib/matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 258.8 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/ml-dtypes/ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 302.9 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/mpmath/mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 607.7 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/narwhals/narwhals-2.31.0-py3-none-any.whl (510 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/networkx/networkx-3.6.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 298.9 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cublas-cu12/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl (363.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 363.4/363.4 MB 287.4 MB/s  0:00:01
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-cupti-cu12/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (13.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.8/13.8 MB 266.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-nvrtc-cu12/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (24.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.6/24.6 MB 268.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cuda-runtime-cu12/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (883 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 883.7/883.7 kB 316.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cudnn-cu12/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl (664.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 292.4 MB/s  0:00:02
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cufft-cu12/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl (211.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 211.5/211.5 MB 294.3 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-curand-cu12/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl (56.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.3/56.3 MB 301.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusolver-cu12/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl (127.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 MB 284.7 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-cusparse-cu12/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl (207.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 207.5/207.5 MB 298.9 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nccl-cu12/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl (188.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 295.4 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvjitlink-cu12/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (21.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.1/21.1 MB 291.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/nvidia-nvtx-cu12/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (99 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/onnx/onnx-1.24.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 193.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/onnxruntime/onnxruntime-1.19.2-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (13.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.2/13.2 MB 188.3 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/opencv-python-headless/opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (50.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.0/50.0 MB 304.8 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/packaging/packaging-26.4-py3-none-any.whl (140 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pandas/pandas-3.0.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (11.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.1/11.1 MB 329.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/peft/peft-0.17.0-py3-none-any.whl (503 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pillow/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 303.3 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/prettytable/prettytable-3.19.0-py3-none-any.whl (37 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/protobuf/protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/psutil/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pydantic/pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pydantic-core/pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 343.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/pyparsing/pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/python-dateutil/python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/pyyaml/pyyaml-6.0.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.8/828.8 kB 359.5 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/regex/regex-2026.12.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (817 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 817.0/817.0 kB 323.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/requests/requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/urllib3/urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/safetensors/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/scikit-image/scikit_image-0.26.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (13.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.7/13.7 MB 291.4 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/scikit-learn/scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 296.3 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/scipy/scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 307.1 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/sentencepiece/sentencepiece-0.2.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 349.4 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/simsimd/simsimd-6.5.16-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (583 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 583.8/583.8 kB 359.7 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/stringzilla/stringzilla-5.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 251.7 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/sympy/sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 330.9 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/threadpoolctl/threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/tifffile/tifffile-2026.3.3-py3-none-any.whl (243 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/tokenizers/tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 373.5 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/torch/torch-2.5.1-cp311-cp311-manylinux1_x86_64.whl (906.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 906.5/906.5 MB 197.3 MB/s  0:00:04
+Downloading http://pypi-mirror.modal.local:5555/simple/torchvision/torchvision-0.20.1-cp311-cp311-manylinux1_x86_64.whl (7.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.2/7.2 MB 207.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/tqdm/tqdm-4.70.2-py3-none-any.whl (80 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/transformers/transformers-4.50.0-py3-none-any.whl (10.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 208.6 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/triton/triton-3.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (209.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 186.6 MB/s  0:00:01
+Downloading http://pypi-mirror.modal.local:5555/simple/typing-extensions/typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/typing-inspection/typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/tzdata/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading http://pypi-mirror.modal.local:5555/simple/wcwidth/wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 272.2 MB/s  0:00:00
+Downloading http://pypi-mirror.modal.local:5555/simple/zipp/zipp-4.1.2-py3-none-any.whl (10 kB)
+Building wheels for collected packages: insightface
+  Building wheel for insightface (pyproject.toml): started
+  Building wheel for insightface (pyproject.toml): finished with status 'done'
+  Created wheel for insightface: filename=insightface-0.7.3-cp311-cp311-linux_x86_64.whl size=890930 sha256=24b16c602e358c4ada8fd76c79b36169a3355da41ff3d69c71b6b8af6f883d88
+  Stored in directory: /tmp/pip-ephem-wheel-cache-2s94bf3i/wheels/d8/e8/09/78ba9de1983c1d5f387d5f1f5ca85d4ffae1428b386c96229c
+Successfully built insightface
+Installing collected packages: simsimd, mpmath, flatbuffers, easydict, zipp, wcwidth, urllib3, tzdata, typing-extensions, tqdm, tifffile, threadpoolctl, sympy, stringzilla, sentencepiece, scipy, safetensors, regex, pyyaml, pyparsing, psutil, protobuf, pillow, packaging, opencv-python-headless, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, networkx, narwhals, ml-dtypes, markupsafe, lazy-importer, kiwisolver, imageio-ffmpeg, idna, humanfriendly, hf-xet, h11, fsspec, fonttools, filelock, einops, cycler, contourpy, cloudpickle, charset-normalizer, certifi, annotated-types, typing-inspection, triton, requests, python-dateutil, pydantic-core, prettytable, onnx, nvidia-cusparse-cu12, nvidia-cudnn-cu12, lazy-loader, joblib, jinja2, importlib-metadata, imageio, httpcore, ftfy, coloredlogs, anyio, albucore, scikit-learn, scikit-image, pydantic, pandas, onnxruntime, nvidia-cusolver-cu12, matplotlib, huggingface-hub, httpx, torch, tokenizers, diffusers, albumentations, transformers, torchvision, insightface, accelerate, peft, lpips
+
+Successfully installed accelerate-1.10.0 albucore-0.0.24 albumentations-2.0.8 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 charset-normalizer-3.5.3 cloudpickle-3.1.3 coloredlogs-15.0.1 contourpy-1.3.3 cycler-0.12.1 diffusers-0.39.0 easydict-1.15 einops-0.8.1 filelock-4.6.2 flatbuffers-26.12.11 fonttools-4.69.1 fsspec-2026.9.0 ftfy-6.3.1 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpx-0.29.0 huggingface-hub-0.36.2 humanfriendly-10.1 idna-3.22 imageio-2.37.0 imageio-ffmpeg-0.6.0 importlib-metadata-10.2.0 insightface-0.7.3 jinja2-3.1.6 joblib-1.6.0 kiwisolver-1.5.1 lazy-importer-0.1.0 lazy-loader-0.6 lpips-0.1.4 markupsafe-3.0.4 matplotlib-3.11.2 ml-dtypes-0.5.4 mpmath-1.3.0 narwhals-2.31.0 networkx-3.6.1 nvidia-cublas-cu12-12.4.5.8 nvidia-cuda-cupti-cu12-12.4.127 nvidia-cuda-nvrtc-cu12-12.4.127 nvidia-cuda-runtime-cu12-12.4.127 nvidia-cudnn-cu12-9.1.0.70 nvidia-cufft-cu12-11.2.1.3 nvidia-curand-cu12-10.3.5.147 nvidia-cusolver-cu12-11.6.1.9 nvidia-cusparse-cu12-12.3.1.170 nvidia-nccl-cu12-2.21.5 nvidia-nvjitlink-cu12-12.4.127 nvidia-nvtx-cu12-12.4.127 onnx-1.24.0 onnxruntime-1.19.2 opencv-python-headless-4.11.0.86 packaging-26.4 pandas-3.0.6 peft-0.17.0 pillow-13.0.0 prettytable-3.19.0 protobuf-7.37.0 psutil-7.2.2 pydantic-2.14.4 pydantic-core-2.50.5 pyparsing-3.3.4 python-dateutil-4.0.0 pyyaml-6.0.5 regex-2026.12.10 requests-2.34.2 safetensors-0.8.0 scikit-image-0.26.0 scikit-learn-1.9.1 scipy-1.17.1 sentencepiece-0.2.3 simsimd-6.5.16 stringzilla-5.3.2 sympy-1.13.1 threadpoolctl-3.8.0 tifffile-2026.3.3 tokenizers-0.21.4 torch-2.5.1 torchvision-0.20.1 tqdm-4.70.2 transformers-4.50.0 triton-3.1.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 wcwidth-0.9.6 zipp-4.1.2
+
+[notice] A new release of pip is available: 25.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 23.38s
+
+Built image im-TPk5kqMcQghwKfhMvIEBHb in 142.10s
+
+
+Building image im-W9tY3G2Y3VOpvOCBzK4HIG
+
+=> Step 0: FROM base
+
+=> Step 1: RUN git clone https://github.com/NVLabs/AnyFlow /opt/AnyFlow && git -C /opt/AnyFlow checkout 4574824f514fbd34db6e67e4e80ba52dd31e254c
+Cloning into '/opt/AnyFlow'...
+Note: switching to '4574824f514fbd34db6e67e4e80ba52dd31e254c'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 4574824 Merge pull request #17 from FrancescoSaverioZuppichini/docs/tela-inference
+Saving image...
+Image saved, took 1.42s
+
+Built image im-W9tY3G2Y3VOpvOCBzK4HIG in 11.91s
+
+
+Building image im-BnLyhHG9IDUiVKiQmGbPCf
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/models/hf
+
+=> Step 2: ENV TORCH_HOME=/models/torch
+
+=> Step 3: ENV INSIGHTFACE_ROOT=/models/insightface
+Saving image...
+Image saved, took 1.09s
+
+Built image im-BnLyhHG9IDUiVKiQmGbPCf in 1.97s
+
+
+Building image im-niI6gZDN21SzEb9MZTOf1a
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 1.20s
+
+Built image im-niI6gZDN21SzEb9MZTOf1a in 2.85s
+
+
+Building image im-ADdyif25uJiMMf9i6468vc
+
+=> Step 0: running function '_download'
+
+[1AFetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+[1AFetching 21 files:  38%|███▊      | 8/21 [00:00<00:00, 16.51it/s]
+[1AFetching 21 files:  62%|██████▏   | 13/21 [00:20<00:12,  1.54s/it]
+[1AFetching 21 files:  67%|██████▋   | 14/21 [00:41<00:20,  2.95s/it]
+[1AFetching 21 files:  71%|███████▏  | 15/21 [00:45<00:18,  3.02s/it]
+[1AFetching 21 files:  76%|███████▌  | 16/21 [00:51<00:15,  3.20s/it]
+[1AFetching 21 files:  81%|████████  | 17/21 [00:56<00:13,  3.34s/it]
+[1AFetching 21 files:  86%|████████▌ | 18/21 [01:00<00:10,  3.35s/it]
+[1AFetching 21 files:  90%|█████████ | 19/21 [01:00<00:06,  3.20s/it]
+[1AFetching 21 files:  95%|█████████▌| 20/21 [01:03<00:03,  3.16s/it]
+[1AFetching 21 files: 100%|██████████| 21/21 [01:03<00:00,  3.02s/it]
+[1AFetching 21 files: 100%|██████████| 21/21 [01:03<00:00,  3.02s/it]
+
+[1AFetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s]
+[1AFetching 20 files:  40%|████      | 8/20 [00:00<00:00, 64.62it/s]
+[1AFetching 20 files:  65%|██████▌   | 13/20 [00:16<00:08,  1.28s/it]
+[1AFetching 20 files:  70%|███████   | 14/20 [00:37<00:16,  2.71s/it]
+[1AFetching 20 files:  75%|███████▌  | 15/20 [00:44<00:14,  2.96s/it]
+[1AFetching 20 files:  80%|████████  | 16/20 [00:51<00:12,  3.20s/it]
+[1AFetching 20 files:  85%|████████▌ | 17/20 [01:00<00:10,  3.53s/it]
+[1AFetching 20 files:  90%|█████████ | 18/20 [01:00<00:06,  3.35s/it]
+[1AFetching 20 files:  95%|█████████▌| 19/20 [01:00<00:03,  3.20s/it]
+[1AFetching 20 files: 100%|██████████| 20/20 [01:01<00:00,  3.06s/it]
+[1AFetching 20 files: 100%|██████████| 20/20 [01:01<00:00,  3.06s/it]
+
+[1AFetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]
+[1AFetching 19 files:  42%|████▏     | 8/19 [00:00<00:00, 53.44it/s]
+[1AFetching 19 files:  63%|██████▎   | 12/19 [00:15<00:08,  1.27s/it]
+[1AFetching 19 files:  68%|██████▊   | 13/19 [00:38<00:17,  2.93s/it]
+[1AFetching 19 files:  74%|███████▎  | 14/19 [00:44<00:15,  3.17s/it]
+[1AFetching 19 files:  79%|███████▉  | 15/19 [00:53<00:14,  3.57s/it]
+[1AFetching 19 files:  84%|████████▍ | 16/19 [00:57<00:10,  3.59s/it]
+[1AFetching 19 files:  89%|████████▉ | 17/19 [01:04<00:07,  3.80s/it]
+[1AFetching 19 files:  95%|█████████▍| 18/19 [01:08<00:03,  3.82s/it]
+[1AFetching 19 files: 100%|██████████| 19/19 [01:09<00:00,  3.64s/it]Fetching 19 files: 100%|██████████| 19/19 [01:09<00:00,  3.64s/it]
+
+[1AFetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+[1AFetching 8 files:  62%|██████▎   | 5/8 [00:00<00:00, 48.75it/s]
+[1AFetching 8 files: 100%|██████████| 8/8 [00:02<00:00,  3.56it/s]
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Downloading: "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth" to /models/torch/hub/checkpoints/alexnet-owt-7be5be79.pth
+
+[1A  0%|          | 0.00/233M [00:00<?, ?B/s]
+[1A 14%|█▍        | 33.0M/233M [00:00<00:00, 345MB/s]
+[1A 29%|██▊       | 66.5M/233M [00:00<00:00, 348MB/s]
+[1A 44%|████▍     | 103M/233M [00:00<00:00, 365MB/s] 
+[1A 60%|██████    | 140M/233M [00:00<00:00, 374MB/s]
+[1A 76%|███████▌  | 176M/233M [00:00<00:00, 357MB/s]
+[1A 91%|█████████ | 212M/233M [00:00<00:00, 366MB/s]
+[1A100%|██████████| 233M/233M [00:00<00:00, 367MB/s]
+/usr/local/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Downloading: "https://download.pytorch.org/models/raft_large_C_T_SKHT_V2-ff5fadd5.pth" to /models/torch/hub/checkpoints/raft_large_C_T_SKHT_V2-ff5fadd5.pth
+
+[1A  0%|          | 0.00/20.1M [00:00<?, ?B/s]100%|██████████| 20.1M/20.1M [00:00<00:00, 267MB/s]
+download_path: /models/insightface/models/buffalo_l
+Downloading /models/insightface/models/buffalo_l.zip from https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip...
+
+[1A  0%|          | 0/281857 [00:00<?, ?KB/s]
+[1A  2%|▏         | 6849/281857 [00:00<00:04, 68486.96KB/s]
+[1A  6%|▌         | 16665/281857 [00:00<00:03, 85939.37KB/s]
+[1A  9%|▉         | 25259/281857 [00:00<00:06, 42194.08KB/s]
+[1A 12%|█▏        | 34267/281857 [00:00<00:04, 53806.47KB/s]
+[1A 16%|█▌        | 43773/281857 [00:00<00:03, 64419.02KB/s]
+[1A 19%|█▉        | 53281/281857 [00:00<00:03, 72656.89KB/s]
+[1A 22%|██▏       | 61775/281857 [00:00<00:02, 74877.12KB/s]
+[1A 25%|██▍       | 70166/281857 [00:01<00:02, 77411.62KB/s]
+[1A 28%|██▊       | 78525/281857 [00:01<00:02, 78504.16KB/s]
+[1A 31%|███       | 87649/281857 [00:01<00:02, 82175.75KB/s]
+[1A 34%|███▍      | 96832/281857 [00:01<00:02, 84985.73KB/s]
+[1A 38%|███▊      | 106322/281857 [00:01<00:01, 87900.74KB/s]
+[1A 41%|████      | 116125/281857 [00:01<00:01, 90894.10KB/s]
+[1A 45%|████▍     | 125597/281857 [00:01<00:01, 92026.69KB/s]
+[1A 48%|████▊     | 135092/281857 [00:01<00:01, 92890.24KB/s]
+[1A 51%|█████     | 144447/281857 [00:02<00:03, 43530.52KB/s]
+[1A 54%|█████▍    | 153580/281857 [00:02<00:02, 51477.70KB/s]
+[1A 58%|█████▊    | 162762/281857 [00:02<00:02, 59221.00KB/s]
+[1A 61%|██████    | 170927/281857 [00:02<00:01, 63937.01KB/s]
+[1A 64%|██████▎   | 179533/281857 [00:02<00:01, 69127.84KB/s]
+[1A 67%|██████▋   | 188238/281857 [00:02<00:01, 73627.97KB/s]
+[1A 70%|██████▉   | 196648/281857 [00:02<00:01, 75288.87KB/s]
+[1A 73%|███████▎  | 204925/281857 [00:02<00:01, 74761.49KB/s]
+[1A 76%|███████▌  | 213569/281857 [00:03<00:00, 77939.89KB/s]
+[1A 79%|███████▉  | 222261/281857 [00:03<00:00, 80453.12KB/s]
+[1A 82%|████████▏ | 230603/281857 [00:03<00:00, 79006.35KB/s]
+[1A 85%|████████▌ | 239662/281857 [00:03<00:00, 82296.14KB/s]
+[1A 88%|████████▊ | 248553/281857 [00:03<00:00, 84200.74KB/s]
+[1A 91%|█████████▏| 257285/281857 [00:03<00:00, 85109.56KB/s]
+[1A 94%|█████████▍| 266313/281857 [00:03<00:00, 86626.31KB/s]
+[1A 98%|█████████▊| 275999/281857 [00:03<00:00, 89654.52KB/s]100%|██████████| 281857/281857 [00:03<00:00, 73983.61KB/s]
+models ready
+Saving image...
+Image saved, took 25.11s
+Finished image build for im-ADdyif25uJiMMf9i6468vc
+Building image im-ndclNGOm5eofqA6bOpoSLk
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HUB_OFFLINE=1
+
+=> Step 2: ENV TRANSFORMERS_OFFLINE=1
+Saving image...
+Image saved, took 1.90s
+
+Built image im-ndclNGOm5eofqA6bOpoSLk in 2.92s
+
+
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:vdbench
+├── 🔨 Created mount PythonPackage:pins
+├── 🔨 Created function _download.
+├── 🔨 Created function stage1.
+└── 🔨 Created function latency.
+12:27:20 INFO stage1 run_id=smoke2 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.50, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+download_path: /root/.insightface/models/buffalo_l
+Downloading /root/.insightface/models/buffalo_l.zip from https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip...
+
+[1A  0%|          | 0/281857 [00:00<?, ?KB/s]
+[1A  0%|          | 639/281857 [00:00<00:44, 6379.15KB/s]
+[1A  3%|▎         | 8372/281857 [00:00<00:05, 48084.54KB/s]
+[1A  8%|▊         | 21831/281857 [00:00<00:02, 87566.27KB/s]
+[1A 13%|█▎        | 35456/281857 [00:00<00:02, 106772.09KB/s]
+[1A 17%|█▋        | 49152/281857 [00:00<00:01, 117654.11KB/s]
+[1A 22%|██▏       | 62985/281857 [00:00<00:01, 124673.79KB/s]
+[1A 27%|██▋       | 76855/281857 [00:00<00:01, 129256.72KB/s]
+[1A 32%|███▏      | 90911/281857 [00:00<00:01, 132851.25KB/s]
+[1A 37%|███▋      | 105290/281857 [00:00<00:01, 136268.95KB/s]
+[1A 42%|████▏     | 119197/281857 [00:01<00:01, 137125.39KB/s]
+[1A 47%|████▋     | 133415/281857 [00:01<00:01, 138670.74KB/s]
+[1A 52%|█████▏    | 147498/281857 [00:01<00:00, 139326.09KB/s]
+[1A 57%|█████▋    | 161666/281857 [00:01<00:00, 140037.55KB/s]
+[1A 62%|██████▏   | 176045/281857 [00:01<00:00, 141168.72KB/s]
+[1A 67%|██████▋   | 190162/281857 [00:01<00:00, 139997.38KB/s]
+[1A 73%|███████▎  | 204366/281857 [00:01<00:00, 140606.45KB/s]
+[1A 78%|███████▊  | 218482/281857 [00:01<00:00, 140770.85KB/s]
+[1A 83%|████████▎ | 232913/281857 [00:01<00:00, 141829.68KB/s]
+[1A 88%|████████▊ | 247098/281857 [00:01<00:00, 141632.67KB/s]
+[1A 93%|█████████▎| 261523/281857 [00:02<00:00, 142414.30KB/s]
+[1A 98%|█████████▊| 275766/281857 [00:02<00:00, 141896.25KB/s]100%|██████████| 281857/281857 [00:02<00:00, 131242.80KB/s]
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/1k3d68.onnx landmark_3d_68 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/2d106det.onnx landmark_2d_106 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/det_10g.onnx detection [1, 3, '?', '?'] 127.5 128.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/genderage.onnx genderage ['None', 3, 96, 96] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/w600k_r50.onnx recognition ['None', 3, 112, 112] 127.5 127.5
+set det-size: (640, 640)
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  5.21it/s]
+
+[1A
+[1ALoading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][A
+
+[1A
+[1ALoading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.75s/it][A
+
+[1A
+[1ALoading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.15it/s][ALoading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.00s/it]
+
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:02<00:01,  1.04it/s]
+
+[1A
+[1ALoading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+[1A
+[1ALoading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.07s/it][A
+
+[1A
+[1ALoading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.19s/it][A
+
+[1A
+[1ALoading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.21s/it][A
+
+[1A
+[1ALoading checkpoint shards:  80%|████████  | 4/5 [00:04<00:01,  1.23s/it][A
+
+[1A
+[1ALoading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.05s/it][ALoading checkpoint shards: 100%|██████████| 5/5 [00:05<00:00,  1.11s/it]
+
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:08<00:00,  1.96s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:08<00:00,  1.61s/it]
+
+[1A  0%|          | 0/50 [00:00<?, ?it/s]
+[1A  2%|▏         | 1/50 [00:02<01:42,  2.09s/it]
+[1A  4%|▍         | 2/50 [00:03<01:34,  1.98s/it]
+[1A  6%|▌         | 3/50 [00:05<01:32,  1.96s/it]
+[1A  8%|▊         | 4/50 [00:07<01:29,  1.94s/it]
+[1A 10%|█         | 5/50 [00:09<01:26,  1.92s/it]
+[1A 12%|█▏        | 6/50 [00:11<01:24,  1.92s/it]
+[1A 14%|█▍        | 7/50 [00:13<01:22,  1.91s/it]
+[1A 16%|█▌        | 8/50 [00:15<01:20,  1.91s/it]
+[1A 18%|█▊        | 9/50 [00:17<01:18,  1.90s/it]
+[1A 20%|██        | 10/50 [00:19<01:16,  1.90s/it]
+[1A 22%|██▏       | 11/50 [00:21<01:14,  1.90s/it]
+[1A 24%|██▍       | 12/50 [00:23<01:12,  1.90s/it]
+[1A 26%|██▌       | 13/50 [00:24<01:10,  1.90s/it]
+[1A 28%|██▊       | 14/50 [00:26<01:08,  1.90s/it]
+[1A 30%|███       | 15/50 [00:28<01:06,  1.90s/it]
+[1A 32%|███▏      | 16/50 [00:30<01:04,  1.90s/it]
+[1A 34%|███▍      | 17/50 [00:32<01:02,  1.91s/it]
+[1A 36%|███▌      | 18/50 [00:34<01:01,  1.91s/it]
+[1A 38%|███▊      | 19/50 [00:36<00:59,  1.91s/it]
+[1A 40%|████      | 20/50 [00:38<00:57,  1.91s/it]
+[1A 42%|████▏     | 21/50 [00:40<00:55,  1.91s/it]
+[1A 44%|████▍     | 22/50 [00:42<00:53,  1.91s/it]
+[1A 46%|████▌     | 23/50 [00:44<00:51,  1.91s/it]
+[1A 48%|████▊     | 24/50 [00:45<00:49,  1.91s/it]
+[1A 50%|█████     | 25/50 [00:47<00:47,  1.91s/it]
+[1A 52%|█████▏    | 26/50 [00:49<00:45,  1.91s/it]
+[1A 54%|█████▍    | 27/50 [00:51<00:43,  1.91s/it]
+[1A 56%|█████▌    | 28/50 [00:53<00:41,  1.91s/it]
+[1A 58%|█████▊    | 29/50 [00:55<00:40,  1.91s/it]
+[1A 60%|██████    | 30/50 [00:57<00:38,  1.91s/it]
+[1A 62%|██████▏   | 31/50 [00:59<00:36,  1.91s/it]
+[1A 64%|██████▍   | 32/50 [01:01<00:34,  1.91s/it]
+[1A 66%|██████▌   | 33/50 [01:03<00:32,  1.91s/it]
+[1A 68%|██████▊   | 34/50 [01:05<00:30,  1.91s/it]
+[1A 70%|███████   | 35/50 [01:06<00:28,  1.91s/it]
+[1A 72%|███████▏  | 36/50 [01:08<00:26,  1.91s/it]
+[1A 74%|███████▍  | 37/50 [01:10<00:24,  1.92s/it]
+[1A 76%|███████▌  | 38/50 [01:12<00:23,  1.93s/it]
+[1A 78%|███████▊  | 39/50 [01:14<00:21,  1.92s/it]
+[1A 80%|████████  | 40/50 [01:16<00:19,  1.92s/it]
+[1A 82%|████████▏ | 41/50 [01:18<00:17,  1.92s/it]
+[1A 84%|████████▍ | 42/50 [01:20<00:15,  1.92s/it]
+[1A 86%|████████▌ | 43/50 [01:22<00:13,  1.91s/it]
+[1A 88%|████████▊ | 44/50 [01:24<00:11,  1.91s/it]
+[1A 90%|█████████ | 45/50 [01:26<00:09,  1.91s/it]
+[1A 92%|█████████▏| 46/50 [01:28<00:07,  1.91s/it]
+[1A 94%|█████████▍| 47/50 [01:29<00:05,  1.92s/it]
+[1A 96%|█████████▌| 48/50 [01:31<00:03,  1.92s/it]
+[1A 98%|█████████▊| 49/50 [01:33<00:01,  1.92s/it]
+[1A100%|██████████| 50/50 [01:35<00:00,  1.92s/it]
+[1A100%|██████████| 50/50 [01:35<00:00,  1.91s/it]
+/usr/local/lib/python3.11/site-packages/insightface/utils/transform.py:68: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  P = np.linalg.lstsq(X_homo, Y)[0].T # Affine matrix. 3 x 4
+/usr/local/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:29:33 INFO done teacher_wan50/h01: generate 112.6s, evaluate 3.7s (1 new, 0 resumed)
+
+[1A  0%|          | 0/50 [00:00<?, ?it/s]
+[1A  2%|▏         | 1/50 [00:01<01:33,  1.90s/it]
+[1A  4%|▍         | 2/50 [00:03<01:31,  1.90s/it]
+[1A  6%|▌         | 3/50 [00:05<01:29,  1.91s/it]
+[1A  8%|▊         | 4/50 [00:07<01:27,  1.91s/it]
+[1A 10%|█         | 5/50 [00:09<01:25,  1.91s/it]
+[1A 12%|█▏        | 6/50 [00:11<01:23,  1.91s/it]
+[1A 14%|█▍        | 7/50 [00:13<01:22,  1.91s/it]
+[1A 16%|█▌        | 8/50 [00:15<01:20,  1.91s/it]
+[1A 18%|█▊        | 9/50 [00:17<01:18,  1.91s/it]
+[1A 20%|██        | 10/50 [00:19<01:16,  1.91s/it]
+[1A 22%|██▏       | 11/50 [00:20<01:14,  1.91s/it]
+[1A 24%|██▍       | 12/50 [00:22<01:12,  1.91s/it]
+[1A 26%|██▌       | 13/50 [00:24<01:10,  1.92s/it]
+[1A 28%|██▊       | 14/50 [00:26<01:08,  1.92s/it]
+[1A 30%|███       | 15/50 [00:28<01:07,  1.91s/it]
+[1A 32%|███▏      | 16/50 [00:30<01:05,  1.91s/it]
+[1A 34%|███▍      | 17/50 [00:32<01:03,  1.91s/it]
+[1A 36%|███▌      | 18/50 [00:34<01:01,  1.91s/it]
+[1A 38%|███▊      | 19/50 [00:36<00:59,  1.91s/it]
+[1A 40%|████      | 20/50 [00:38<00:57,  1.91s/it]
+[1A 42%|████▏     | 21/50 [00:40<00:55,  1.91s/it]
+[1A 44%|████▍     | 22/50 [00:42<00:53,  1.91s/it]
+[1A 46%|████▌     | 23/50 [00:43<00:51,  1.91s/it]
+[1A 48%|████▊     | 24/50 [00:45<00:49,  1.91s/it]
+[1A 50%|█████     | 25/50 [00:47<00:47,  1.91s/it]
+[1A 52%|█████▏    | 26/50 [00:49<00:45,  1.91s/it]
+[1A 54%|█████▍    | 27/50 [00:51<00:44,  1.91s/it]
+[1A 56%|█████▌    | 28/50 [00:53<00:42,  1.91s/it]
+[1A 58%|█████▊    | 29/50 [00:55<00:40,  1.91s/it]
+[1A 60%|██████    | 30/50 [00:57<00:38,  1.91s/it]
+[1A 62%|██████▏   | 31/50 [00:59<00:36,  1.91s/it]
+[1A 64%|██████▍   | 32/50 [01:01<00:34,  1.91s/it]
+[1A 66%|██████▌   | 33/50 [01:03<00:32,  1.91s/it]
+[1A 68%|██████▊   | 34/50 [01:05<00:30,  1.91s/it]
+[1A 70%|███████   | 35/50 [01:06<00:28,  1.91s/it]
+[1A 72%|███████▏  | 36/50 [01:08<00:26,  1.91s/it]
+[1A 74%|███████▍  | 37/50 [01:10<00:24,  1.91s/it]
+[1A 76%|███████▌  | 38/50 [01:12<00:22,  1.91s/it]
+[1A 78%|███████▊  | 39/50 [01:14<00:21,  1.91s/it]
+[1A 80%|████████  | 40/50 [01:16<00:19,  1.91s/it]
+[1A 82%|████████▏ | 41/50 [01:18<00:17,  1.91s/it]
+[1A 84%|████████▍ | 42/50 [01:20<00:15,  1.91s/it]
+[1A 86%|████████▌ | 43/50 [01:22<00:13,  1.91s/it]
+[1A 88%|████████▊ | 44/50 [01:24<00:11,  1.91s/it]
+[1A 90%|█████████ | 45/50 [01:26<00:09,  1.91s/it]
+[1A 92%|█████████▏| 46/50 [01:27<00:07,  1.91s/it]
+[1A 94%|█████████▍| 47/50 [01:29<00:05,  1.91s/it]
+[1A 96%|█████████▌| 48/50 [01:31<00:03,  1.91s/it]
+[1A 98%|█████████▊| 49/50 [01:33<00:01,  1.91s/it]
+[1A100%|██████████| 50/50 [01:35<00:00,  1.91s/it]
+[1A100%|██████████| 50/50 [01:35<00:00,  1.91s/it]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:31:15 INFO done teacher_wan50/s01: generate 98.8s, evaluate 2.7s (2 new, 0 resumed)
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  6.00it/s]
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:05<00:04,  2.05s/it]
+[1ALoading pipeline components...:  80%|████████  | 4/5 [00:05<00:01,  1.35s/it]
+
+[1A
+[1ALoading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+[1A
+[1ALoading checkpoint shards:  40%|████      | 2/5 [00:00<00:00,  3.76it/s][A
+
+[1A
+[1ALoading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00,  3.14it/s][A
+
+[1A
+[1ALoading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.88it/s][A
+
+[1A
+[1ALoading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.24it/s][ALoading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.22it/s]
+
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.43s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:06<00:00,  1.36s/it]
+Expected types for transformer: (<class 'anyflow.models.transformer_far_wan_model.FAR_Wan_Transformer3DModel'>,), got <class 'diffusers.models.transformers.transformer_anyflow.AnyFlowTransformer3DModel'>.
+There are modules in AnyFlowTransformer3DModel that should be kept in float32: ['time_embedder', 'scale_shift_table', 'norm1', 'norm2', 'norm3']. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+There are modules in AutoencoderKLWan that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+
+[1A  0%|          | 0/1 [00:00<?, ?it/s]
+[1A  0%|          | 0/1 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 945, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 225, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_app.py", line 116, in stage1
+    res = runner.run_stage1(
+          ^^^^^^^^^^^^^^^^^^
+  File "/root/vdbench/runner.py", line 52, in run_stage1
+    frames = generate_fn(cfg, p)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/root/vdbench/pipelines.py", line 148, in generate
+    return self.cur.generate(cfg, prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/vdbench/pipelines.py", line 61, in generate
+    out = self.pipe(
+          ^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py", line 551, in __call__
+    latents = self.training_rollout(
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py", line 437, in training_rollout
+    latents = inference_range(latents, timesteps)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py", line 412, in inference_range
+    noise_pred = self.transformer(
+                 ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/diffusers/utils/peft_utils.py", line 315, in wrapper
+    result = forward_fn(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: AnyFlowTransformer3DModel.forward() got an unexpected keyword argument 'is_causal'
+[ledger] cumulative ~$0.71 (assumed price)
+Stopping app - uncaught exception raised locally: TypeError("AnyFlowTransformer3DModel.forward() got an unexpected keyword argument 'is_causal'").
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:236 in smoke             │
+│                                                                              │
+│   235 def smoke(confirm: bool = False, run_id: str = "smoke1"):              │
+│ ❱ 236 │   _launch(run_id, 2.0, confirm, lambda: stage1.remote(run_id, smoke= │
+│   237 │   print(f"videos: modal volume get {VOL_NAME} runs/{run_id}/videos r │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:226 in _launch           │
+│                                                                              │
+│   225 │   try:                                                               │
+│ ❱ 226 │   │   out = call()                                                   │
+│   227 │   finally:                                                           │
+│                                                                              │
+│ /Users/alekseibuzovkin/code/distill_sd/modal_app.py:236 in <lambda>          │
+│                                                                              │
+│   235 def smoke(confirm: bool = False, run_id: str = "smoke1"):              │
+│ ❱ 236 │   _launch(run_id, 2.0, confirm, lambda: stage1.remote(run_id, smoke= │
+│   237 │   print(f"videos: modal volume get {VOL_NAME} runs/{run_id}/videos r │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_object │
+│ .py:46 in wrapped                                                            │
+│                                                                              │
+│    45 │   │   await self.hydrate()                                           │
+│ ❱  46 │   │   return await method(self, *args, **kwargs)                     │
+│    47                                                                        │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1696 in remote                                                        │
+│                                                                              │
+│   1695 │   │                                                                 │
+│ ❱ 1696 │   │   return await self._call_function(args, kwargs)                │
+│   1697                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:1640 in _call_function                                                │
+│                                                                              │
+│   1639 │   │                                                                 │
+│ ❱ 1640 │   │   return await invocation.run_function()                        │
+│   1641                                                                       │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_functi │
+│ ons.py:493 in run_function                                                   │
+│                                                                              │
+│    492 │   │   │   # No more retries left.                                   │
+│ ❱  493 │   │   │   return await _process_result(                             │
+│    494 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /Users/alekseibuzovkin/miniconda3/lib/python3.12/site-packages/modal/_utils/ │
+│ function_utils.py:548 in _process_result                                     │
+│                                                                              │
+│   547 │   │   │                                                              │
+│ ❱ 548 │   │   │   raise exc_with_hints(exc)                                  │
+│   549                                                                        │
+│                                                                              │
+│     ...Remote call to Modal Function (ta-01MA4HXY7Q8J8JGV2D09NFXHDR)...      │
+│                                                                              │
+│ /root/modal_app.py:116 in stage1                                             │
+│                                                                              │
+│ ❱ 116 res = runner.run_stage1(                                               │
+│                                                                              │
+│                                                                              │
+│ /root/vdbench/runner.py:52 in run_stage1                                     │
+│                                                                              │
+│ ❱ 52 frames = generate_fn(cfg, p)                                            │
+│                                                                              │
+│                                                                              │
+│ /root/vdbench/pipelines.py:148 in generate                                   │
+│                                                                              │
+│ ❱ 148 return self.cur.generate(cfg, prompt)                                  │
+│                                                                              │
+│                                                                              │
+│ /root/vdbench/pipelines.py:61 in generate                                    │
+│                                                                              │
+│ ❱ 61 out = self.pipe(                                                        │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/torch/utils/_contextlib.py:116 in    │
+│ decorate_context                                                             │
+│                                                                              │
+│ ❱ 116 return func(*args, **kwargs)                                           │
+│                                                                              │
+│                                                                              │
+│ /opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py:551 in     │
+│ __call__                                                                     │
+│                                                                              │
+│ ❱ 551 latents = self.training_rollout(                                       │
+│                                                                              │
+│                                                                              │
+│ /opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py:437 in     │
+│ training_rollout                                                             │
+│                                                                              │
+│ ❱ 437 latents = inference_range(latents, timesteps)                          │
+│                                                                              │
+│                                                                              │
+│ /opt/AnyFlow/AnyFlow1.0/anyflow/pipelines/pipeline_wan_anyflow.py:412 in     │
+│ inference_range                                                              │
+│                                                                              │
+│ ❱ 412 noise_pred = self.transformer(                                         │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py:1736 in   │
+│ _wrapped_call_impl                                                           │
+│                                                                              │
+│ ❱ 1736 return self._call_impl(*args, **kwargs)                               │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/torch/nn/modules/module.py:1747 in   │
+│ _call_impl                                                                   │
+│                                                                              │
+│ ❱ 1747 return forward_call(*args, **kwargs)                                  │
+│                                                                              │
+│                                                                              │
+│ /usr/local/lib/python3.11/site-packages/diffusers/utils/peft_utils.py:315 in │
+│ wrapper                                                                      │
+│                                                                              │
+│ ❱ 315 result = forward_fn(self, *args, **kwargs)                             │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TypeError: AnyFlowTransformer3DModel.forward() got an unexpected keyword 
+argument 'is_causal'
+make: *** [smoke] Error 1
+exit 2

@@ -1,8 +1,6 @@
 """Pipeline adapters (GPU). One `Runner` object per family; `generate(cfg, prompt) -> uint8 [T,H,W,3]`.
 NOT exercised on the Mac: these are verified only by the smoke run. Offline-mode at runtime: weights are baked into the Modal image."""
 
-import sys
-
 import numpy as np
 
 from . import config as C
@@ -44,16 +42,16 @@ class WanBase:
 
 
 class AnyFlow:
-    """NVIDIA AnyFlow (flow-map distillation, any step count). Code from NVLabs/AnyFlow at the pinned commit, package dir AnyFlow1.0/anyflow.
-    The README import path (`far.pipelines...`) is stale for this commit; guidance_scale defaults to 1.0 = no CFG (distilled)."""
+    """NVIDIA AnyFlow (flow-map distillation, any step count) through diffusers' own `AnyFlowPipeline` (added in diffusers 0.39.0).
+    The weights repo already declares AnyFlowPipeline / AnyFlowTransformer3DModel / FlowMapEulerDiscreteScheduler, so NVLabs' separate code is NOT used
+    (its pipeline calls the transformer with an `is_causal` argument that diffusers' class does not take: the second smoke run failed on that).
+    The released checkpoints have guidance folded in: guidance_scale 1.0 means no CFG. Sampling is plain Euler in mean-velocity form, no re-noising."""
 
-    def __init__(self, path, code_dir="/opt/AnyFlow/AnyFlow1.0"):
+    def __init__(self, path):
         import torch
+        from diffusers import AnyFlowPipeline
 
-        sys.path.insert(0, code_dir)
-        from anyflow.pipelines.pipeline_wan_anyflow import WanAnyFlowPipeline
-
-        self.pipe = WanAnyFlowPipeline.from_pretrained(path).to("cuda", dtype=torch.bfloat16)
+        self.pipe = AnyFlowPipeline.from_pretrained(path, torch_dtype=torch.bfloat16).to("cuda")
         self.torch = torch
 
     def generate(self, cfg, prompt):
