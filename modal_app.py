@@ -176,6 +176,50 @@ def latency(run_id: str, with_baseline: bool = True, smoke: bool = False) -> dic
     return {"csv": runner.rows_to_csv(rows), "seconds": secs, "ledger_total": total}
 
 
+@app.function(gpu=GPU, cpu=8, memory=32768, timeout=2 * 3600, volumes={"/vol": vol}, retries=0)
+def motion(run_id: str, smoke: bool = False) -> dict:
+    """Flow-norm statistics (mean, q50/q90/q99) of every saved video of a run, one row per (config, prompt). Resumable: shards in runs/<id>/motion/.
+    Reads the mp4 files, the teacher's too, so every config goes through the same codec."""
+    import imageio.v2 as imageio
+    import numpy as np
+
+    from vdbench import config as C
+    from vdbench import cost, runner
+    from vdbench.io_utils import setup_logging
+    from vdbench.motion import load_raft, motion_row
+
+    t0 = time.time()
+    run_dir = Path(f"/vol/runs/{run_id}")
+    log = setup_logging(str(run_dir / "motion.log"))
+    prompts = {p["id"]: p for p in _load_prompts()}
+    configs = {c.name: c for c in (C.stage1_configs(True) if not smoke else C.smoke_configs())}
+    flow_fn, rows, n_new = load_raft(), [], 0
+    try:
+        for cfg_dir in sorted((run_dir / "videos").iterdir()):
+            cfg = configs.get(cfg_dir.name)
+            if cfg is None:
+                continue
+            for mp4 in sorted(cfg_dir.glob("*.mp4")):
+                shard = run_dir / "motion" / cfg.name / f"{mp4.stem}.json"
+                if shard.exists():
+                    rows.append(json.loads(shard.read_text()))
+                    continue
+                frames = np.stack(list(imageio.get_reader(str(mp4))))
+                row = motion_row(run_id, cfg, prompts[mp4.stem], frames, flow_fn)
+                shard.parent.mkdir(parents=True, exist_ok=True)
+                shard.write_text(json.dumps(row))
+                rows.append(row)
+                n_new += 1
+                log.info("motion %s/%s: mean %.2f px q99 %.2f", cfg.name, mp4.stem, row["flow_mean"], row["flow_q99"])
+                if n_new % 25 == 0:
+                    vol.commit()
+    finally:
+        secs = time.time() - t0
+        total = cost.add(LEDGER, f"motion:{run_id}", secs, note="container wall clock")
+        vol.commit()
+    return {"csv": runner.rows_to_csv(rows), "seconds": secs, "ledger_total": total, "new": n_new}
+
+
 def _limits() -> tuple:
     from vdbench import config as C
 
@@ -242,8 +286,37 @@ def run(confirm: bool = False, run_id: str = "s1", planned_usd: float = 10.0, ba
 
 
 @app.local_entrypoint()
+def motion_run(confirm: bool = False, run_id: str = "s1", planned_usd: float = 2.0, smoke: bool = False):
+    """Flow-norm statistics of a finished run's saved videos -> results/raw_<run>_motion.csv (~400 videos, a few minutes of GPU)."""
+    _launch(run_id, planned_usd, confirm, lambda: motion.remote(run_id, smoke=smoke), suffix="_motion")
+
+
+@app.local_entrypoint()
 def latency_run(confirm: bool = False, run_id: str = "lat1", planned_usd: float = 3.0, baseline: bool = True):
     _launch(run_id, planned_usd, confirm, lambda: latency.remote(run_id, with_baseline=baseline))
+
+
+@app.local_entrypoint()
+def collect(run_id: str = "s1"):
+    """Free. For a run launched with --detach (no client was alive to receive the result): download the shards from the volume and write
+    results/raw_<run>.csv. Also takes the motion shards if they exist."""
+    import subprocess
+    import tempfile
+
+    from vdbench import runner
+
+    with tempfile.TemporaryDirectory() as tmp:
+        for sub in ("shards", "motion"):
+            subprocess.run(["modal", "volume", "get", VOL_NAME, f"runs/{run_id}/{sub}", f"{tmp}/{sub}", "--force"], check=False)
+        Path("results").mkdir(exist_ok=True)
+        for sub, suffix in (("shards", ""), ("motion", "_motion")):
+            files = sorted(Path(tmp, sub).rglob("*.json"))
+            if files:
+                loaded = [json.loads(f.read_text()) for f in files]
+                rows = [r for x in loaded for r in (x if isinstance(x, list) else [x])]
+                (Path("results") / f"raw_{run_id}{suffix}.csv").write_text(runner.rows_to_csv(rows))
+                print(f"results/raw_{run_id}{suffix}.csv: {len(rows)} rows")
+    print(f"raw.csv rebuilt ({runner.rebuild_raw('results')} rows); ledger ~${_sync_ledger():.2f}")
 
 
 @app.local_entrypoint()
