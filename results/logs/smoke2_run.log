@@ -1,0 +1,4 @@
+11:29:28 INFO stage1 run_id=smoke1 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+12:03:01 INFO stage1 run_id=smoke1 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+12:05:18 INFO done teacher_wan50/h01: generate 116.0s, evaluate 3.8s (1 new, 0 resumed)
+12:07:03 INFO done teacher_wan50/s01: generate 101.0s, evaluate 2.8s (2 new, 0 resumed)

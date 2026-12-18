@@ -51,6 +51,22 @@ Consequences, none of them measured yet:
 - Method (recommendation, not yet implemented): full-weight consistency distillation, initialised from the teacher, EMA target, CFG-augmented teacher ODE step, trained at low resolution on precomputed latents and text embeddings. DMD needs a third trainable network and is unstable at this budget.
 - Data candidates (HF API, 2026-12-18): `nkp37/OpenVid-1M` is real video with captions, CC-BY-4.0 on the card (individual videos come from other sources; the card says it is for research). `FastVideo/Wan-Syn_77x448x832_600k` is synthetic Wan latents with no license on the card, i.e. teacher data, not real video. Nothing is downloaded yet; which one to use is still the user's call.
 
+## Stage 3: NVFP4 (decided by the user, 2026-12-18)
+After the full-weight distillation of Stage 2, quantise the distilled student to NVFP4 (quantization-aware distillation: fake-quant linear layers while distilling from the bf16 teacher). Kept as a separate stage so a failure can be attributed to *steps* or to *4-bit precision*, not to both at once. The comparison grid is 2x2: {50-step teacher, few-step student} x {bf16, NVFP4}, including post-training quantisation of the teacher as the quantisation-only control.
+- Prior art (HF API, 2026-12-18): `FastVideo/FastWan-QAD-1.3B` (3 steps, NVFP4 linears + SageAttention3 FP4, Apache-2.0, aimed at RTX 5090, training code "coming soon") and an FP8 variant. They need FastVideo's own kernels; compatibility with a B200 is not verified.
+- Real NVFP4 speed can only be measured on Blackwell (B200); fake-quant training and quality evaluation can run on an H100. The B200 price on Modal is not checked and is not in the estimates.
+
+## Smoke runs so far (measured, not assumed)
+| run | what happened | cost (assumed price) |
+|---|---|---|
+| smoke1 #1 | image built; teacher video generated; **evaluation crashed**: RAFT flow at 240x416 applied to 480x832 frames. Fixed, regression test added | $0.16 |
+| smoke1 #2 | teacher OK on both prompts; evaluation OK on GPU (RAFT, LPIPS, CLIP, faces); **AnyFlow adapter failed to import** (below) | $0.27 |
+
+Measured on the H100 (n = 2 videos, so a first calibration, not a distribution): teacher generation **116.0 s and 101.0 s** per 480x832x81 video at 50 steps with CFG (~1.95 s per step), evaluation **3.8 s and 2.8 s** per video. The assumptions in the cost table (100 s and 6 s) were close for generation and too high for evaluation. Student speeds are still unmeasured.
+
+**Incompatibility, root cause found (not fixed by trial and error).** AnyFlow's code imports `diffusers.schedulers.scheduling_flow_map_euler_discrete`. That module does **not exist in diffusers 0.38.0** (checked in the wheel) and first appears in **0.39.0** (also in 0.40 to 0.43). AnyFlow's own `requirements.txt` pins `diffusers==0.38.0`, so their code and their pins disagree.
+Proposed fix: bump the single pin to `diffusers==0.39.0`, the smallest release that has the module. A dry-run resolution changes only that line of the lock (transformers 4.50.0, peft 0.17.0, torch 2.5.1 stay). Open risks: the teacher then also runs under 0.39.0 (so the two teacher videos above are not reusable), and diffusers 0.39 lists `torch>=2.6` under an optional extra, so whether it runs on torch 2.5.1 is unknown until the next smoke.
+
 ## Next
 1. Go-ahead for the smoke run (~$0.9): real seconds per video, adapter check, choice of the FastWan schedule reading.
 2. Recompute the estimate and decide whether to keep the control and all 40 prompts.
