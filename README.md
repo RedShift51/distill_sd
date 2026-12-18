@@ -1,12 +1,12 @@
-# Few-step дистилляция видеодиффузии: где ломается (Wan 2.1 T2V-1.3B)
+# Where few-step distillation of video diffusion breaks (Wan 2.1 T2V-1.3B)
 
-**Статус: подготовка. Измерений ещё нет**, `results/raw.csv` не существует; любые числа здесь появятся только из него. План, список учеников и смета: [PLAN.md](PLAN.md).
+**Status: preparation. There are no measurements yet**: `results/raw.csv` does not exist, and every number in this README will come from it and nothing else. Plan, candidate students and cost estimate: [PLAN.md](PLAN.md).
 
-Предыдущий эксперимент (SD 1.5 + LCM-LoRA на лицах, оба этапа выполнены) лежит в [experiments/sd15_faces](experiments/sd15_faces/README.md).
+The previous experiment (SD 1.5 + LCM-LoRA on faces, both stages done) is archived in [experiments/sd15_faces](experiments/sd15_faces/README.md).
 
 ```
-make test        # офлайн-тесты харнесса (без GPU)
-make smoke CONFIRM=1   # платно, только после «го»; см. Makefile
+make test              # offline unit tests of the harness (no GPU, no network)
+make smoke CONFIRM=1   # paid; only after the go-ahead, see the Makefile
 ```
 
-Структура: `vdbench/` (конфиг, схема, метрики, раннер, адаптеры пайплайнов), `modal_app.py` (образ и запуск на H100), `prompts.json` (40 промптов: 20 людей, 20 сцен), `tests/`.
+Layout: `vdbench/` (config, schema, metrics, runner, pipeline adapters), `modal_app.py` (image and launcher on an H100), `prompts.json` (40 prompts: 20 people, 20 scenes), `tests/`.

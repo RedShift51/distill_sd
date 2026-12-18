@@ -1,49 +1,52 @@
-# План: где ломается few-step дистилляция видео (Wan 2.1 T2V-1.3B)
+# Plan: where few-step distillation of video diffusion breaks (Wan 2.1 T2V-1.3B)
 
-Статус на 2026-12-18: код и офлайн-тесты готовы (`make test`, 35 passed). **Ни одного платного запуска не было.** Ждём «го».
-Все цифры стоимости и времени ниже — **допущения**, а не замеры. Реальные числа даст smoke-запуск; после него я пересчитаю план.
+Status as of 2026-12-18: code and offline tests are ready (`make test`, 35 passed). **No paid run has been made.** Waiting for the go-ahead.
+All cost and time numbers below are **assumptions, not measurements**. The smoke run gives the real ones, and the plan will be recomputed after it.
 
-## Ученики: что реально есть на Hugging Face (проверено через API 2026-12-18)
+## Students: what actually exists on Hugging Face (checked through the API on 2026-12-18)
 
-| кандидат | что это | шаги | лицензия | статус в плане |
+| candidate | what it is | steps | license | status in the plan |
 |---|---|---|---|---|
-| `nvidia/AnyFlow-Wan2.1-T2V-1.3B-Diffusers` | flow-map дистилляция, **один checkpoint на любое число шагов**, полные веса (не LoRA) | 1, 2, 4, 8, 16 | NVIDIA License: только некоммерческие исследования | **основной ученик**: единственный, у кого осмысленна кривая «шаги → качество» |
-| `FastVideo/FastWan2.1-T2V-1.3B-Diffusers` | DMD + sparse attention (VSA), полные веса | только 3 (1000, 757, 522) | Apache-2.0 | **вторая точка**: один шаговый бюджет; расписание шагов не проверено (см. ниже) |
-| `Perflow-Shuai/…NonAR-DMD-4Step-LoRA-r64-iter1600-Teacher14B` | LoRA r64, DMD, учитель 14B; промежуточный чекпойнт (1600 из 3000), экспериментальный | только 4 | Apache-2.0 | **не включён**: нужен формат LightX2V, соответствие ключей diffusers не проверено |
-| `VisualGenMi/StepBridge-2step-LoRA` | LoRA, 2 шага, нужен их код | только 2 | CC-BY-NC-SA | **не включён**: своя обвязка, одна точка |
-| `lightx2v/Wan2.1-Distill-Loras` | 4-step LoRA | 4 | Apache-2.0 | **не подходит: только 14B** (проверил список файлов) |
-| `gdhe17/Self-Forcing` | авторегрессивный (causal) | 4 | Apache-2.0 | **не подходит**: другая архитектура, не drop-in |
+| `nvidia/AnyFlow-Wan2.1-T2V-1.3B-Diffusers` | flow-map distillation, **one checkpoint for any step count**, full weights (not a LoRA) | 1, 2, 4, 8, 16 | NVIDIA License: non-commercial research only | **main student**: the only one for which a "steps -> quality" curve makes sense |
+| `FastVideo/FastWan2.1-T2V-1.3B-Diffusers` | DMD + sparse attention (VSA), full weights | 3 only (1000, 757, 522) | Apache-2.0 | **second point**: a single step budget; the step schedule is not verified (see risks) |
+| `Perflow-Shuai/...NonAR-DMD-4Step-LoRA-r64-iter1600-Teacher14B` | LoRA r64, DMD, 14B teacher; intermediate checkpoint (1600 of 3000), experimental | 4 only | Apache-2.0 | **not included**: needs the LightX2V format, key mapping to diffusers unverified |
+| `VisualGenMi/StepBridge-2step-LoRA` | LoRA, 2 steps, needs their code | 2 only | CC-BY-NC-SA | **not included**: own inference code, a single point |
+| `lightx2v/Wan2.1-Distill-Loras` | 4-step LoRA | 4 | Apache-2.0 | **not applicable: 14B only** (checked the file list) |
+| `gdhe17/Self-Forcing` | autoregressive (causal) | 4 | Apache-2.0 | **not applicable**: different architecture, not a drop-in |
 
-Вывод, который стоит знать: **LCM-подобной LoRA «на любое число шагов» для Wan 2.1 1.3B я не нашёл.** Готовые ученики — это полные веса с фиксированным числом шагов (DMD) и AnyFlow.
-Поэтому «прогнать на 1, 2, 4, 8, 16» осмысленно только для AnyFlow. DMD-ученики на чужом числе шагов — вне рецепта, их я не гоняю (флаг `native` в схеме на этот случай есть).
-Контроль (как в SD-эксперименте): тот же Wan + UniPC + CFG на 4/8/16 шагах без дистилляции. В SD он оказался сильнее LCM по ArcFace, поэтому я советую его оставить.
+Worth knowing: **I did not find an LCM-style LoRA that works for any step count on Wan 2.1 1.3B.** The published students are full-weight models, either with a fixed step count (DMD) or AnyFlow.
+So "run at 1, 2, 4, 8, 16" is meaningful only for AnyFlow. DMD students at a step count they were not trained for are outside their recipe, and I do not run them (the schema has a `native` flag for that case).
+Control (as in the SD experiment): the same Wan + UniPC + CFG at 4/8/16 steps without distillation. In SD it beat LCM on ArcFace, so I recommend keeping it.
 
-## Что измеряем (всё в `results/raw.csv`)
-Задержка (3 прогрева + 10 замеров, медиана и разброс, `cuda.synchronize`), пик VRAM, LPIPS/PSNR к учителю по совмещённым кадрам, CLIPScore по кадрам, ошибка варпинга (RAFT, с маской окклюзий), LPIPS кадр-к-кадру, ArcFace-косинус кадр 0 ↔ кадры 8/16/32 (люди), метрики двоения (автокорреляция по сдвигу + пик спектра). Метрики двоения и варпинга проверены офлайн на синтетике (`tests/test_temporal.py`), но не на реальных видео Wan.
-Отступления от ТЗ: RAFT считается на кадрах 240×416 (экономия GPU) и на парах через одну; CLIPScore по каждому 8-му кадру. Всё это записано в `vdbench/config.py`.
+## What is measured (everything goes to `results/raw.csv`)
+Latency (3 warm-ups + 10 timed calls, median and spread, `cuda.synchronize`), peak VRAM, LPIPS/PSNR to the teacher on aligned frames, CLIPScore over frames, warp error (RAFT, with an occlusion mask), frame-to-frame LPIPS, ArcFace cosine between frame 0 and frames 8/16/32 (people), ghosting metrics (shift autocorrelation + spectral peak). The ghosting and warp metrics are checked offline on synthetic clips (`tests/test_temporal.py`), not yet on real Wan videos.
+Deviations from the brief: RAFT runs on 240x416 frames (to save GPU time) and on every second pair; CLIPScore uses every 8th frame. All of it is recorded in `vdbench/config.py`.
 
-## Стоимость и время (допущения: H100 $3.95/ч, учитель ~100 с на видео 480×832×81, 1 с на проход без CFG, 8 с фиксированные накладные, 6 с метрики)
+## Cost and time (assumptions: H100 $3.95/h, teacher ~100 s per 480x832x81 video, 1 s per forward pass without CFG, 8 s fixed overhead, 6 s metrics)
 
-| шаг | время | стоимость |
+| step | time | cost |
 |---|---|---|
-| **smoke**: 2 промпта × (учитель, AnyFlow 1 и 4 шага, FastWan двумя трактовками расписания) | ~13 мин | ~$0.9 |
-| Этап 1, генерация + метрики, 40 промптов: учитель (+повтор на 8) + AnyFlow ×5 + FastWan | ~2.9 ч | ~$11 |
-| то же + контроль без дистилляции (4/8/16 шагов с CFG) | +1.1 ч | +$4.3 |
-| задержки всех конфигураций в одной сессии | ~1 ч | ~$3.7 |
-| **Этап 1 итого** | **~5 ч** | **~$16–19** |
+| **smoke**: 2 prompts x (teacher, AnyFlow at 1 and 4 steps, FastWan with both readings of the schedule) | ~13 min | ~$0.9 |
+| Stage 1, generation + metrics, 40 prompts: teacher (+ rerun on 8) + AnyFlow x5 + FastWan | ~2.9 h | ~$11 |
+| same + undistilled control (4/8/16 steps with CFG) | +1.1 h | +$4.3 |
+| latency of every config in one session | ~1 h | ~$3.7 |
+| **Stage 1 total** | **~5 h** | **~$16-19** |
 
-**Это выше целевых $10.** Рычаги, чтобы уложиться: убрать контроль (−$4.3), сократить до 10+10 промптов (почти вдвое дешевле, но ТЗ просит 40), снизить число повторов задержки. Решать тебе после smoke, когда будут реальные секунды на видео.
-Этап 2 (по грубой прикидке): предвычисление латентов + 2000 шагов LoRA на 256p×33 ≈ $5–8, повторный замер ≈ $5–8. С Этапом 1 выйдет около $30, то есть предупреждение на $25 сработает в Этапе 2.
+**This is above the $10 target.** Ways to fit: drop the control (-$4.3), cut to 10+10 prompts (almost half the cost, but the brief asks for 40), reduce latency repeats. To be decided after the smoke run, when the real seconds per video are known.
+Stage 2 (rough estimate): precomputing latents + 2000 training steps at 256p x 33 frames is about $5-8, the re-evaluation about $5-8. With Stage 1 that is about $30, so the $25 warning will fire in Stage 2.
 
-## Риски и что не проверено
-1. **Расписание FastWan.** Карточка даёт timesteps 1000, 757, 522, но читать сэмплер FastVideo я не смог (GitHub был недоступен). Не ясно, это сырые `sigma = t/1000` или индексы в сдвинутом расписании. Smoke рендерит оба варианта на одном промпте, выбираешь глазами (`fastwan_s3` и `fastwan_s3_shifted`).
-2. **AnyFlow.** README модели ссылается на устаревший путь импорта (`far.pipelines`), в закреплённом коммите код лежит в `AnyFlow1.0/anyflow`. Адаптер написан под реальный путь, но не запускался.
-3. **Версии.** Lock собран `uv pip compile` (разрешение зависимостей, не проверка работы). AnyFlow пинит `diffusers==0.38.0`, `transformers==4.50.0`; я взял те же. Несовместимости при первом запуске чиним не подбором, а останавливаемся и обсуждаем.
-4. **Лицензия AnyFlow:** только некоммерческие исследования. Для статьи/репозитория это нормально, для продукта нет.
-5. **Данные для Этапа 2.** Известный кандидат `FastVideo/Wan-Syn_77x448x832_600k` — **синтетические латенты, сгенерированные самим Wan**, а не реальное видео. Если брать его, это дистилляция на данных учителя, и я скажу об этом в README. Реальные пары видео-текст (лицензии, размер) ещё не искал: нужно это сначала обсудить.
-6. **Метрики на малом числе шагов слабые**, поэтому контрольные листы кадров обязательны, финальный вердикт по картинке за тобой.
+## Risks and what is not verified
+1. **FastWan schedule.** The model card gives timesteps 1000, 757, 522, but I could not read the FastVideo sampler (GitHub was unreachable). It is unclear whether they are raw `sigma = t/1000` or indices into the shifted schedule. The smoke run renders both on one prompt and you choose by eye (`fastwan_s3` vs `fastwan_s3_shifted`).
+2. **AnyFlow.** The model README points to an outdated import path (`far.pipelines`); at the pinned commit the code lives in `AnyFlow1.0/anyflow`. The adapter targets the real path but has never run.
+3. **Versions.** The lock was produced by `uv pip compile` (dependency resolution, not a runtime check). AnyFlow pins `diffusers==0.38.0` and `transformers==4.50.0`, and I use the same. If something is incompatible on the first run, we stop and discuss instead of fixing by trial and error.
+4. **AnyFlow license:** non-commercial research only. Fine for a write-up or a repository, not for a product.
+5. **Stage 2 data.** The known candidate `FastVideo/Wan-Syn_77x448x832_600k` is **synthetic latents generated by Wan itself**, not real video. Using it means distilling on teacher data, and the README will say so. I have not yet searched for real video-text pairs (licenses, size); that needs a discussion first.
+6. **Pixel metrics at few steps are weak**, which is why the frame contact sheets are mandatory and the final verdict is yours.
 
-## Дальше
-1. «го» на smoke (~$0.9) → реальные секунды на видео, проверка адаптеров, выбор трактовки расписания FastWan.
-2. Пересчитать смету и решить, оставлять ли контроль и 40 промптов.
-3. Этап 1 целиком, затем задержки одной сессией, затем `analyze` → `curves.png`, `grids/`, README с числами только из `raw.csv`.
+## Open decision: what Stage 2 trains
+The brief says a rank-64 consistency-LoRA. Stage 1 trains nothing; it only evaluates published students, and those are full-weight distillations. Whether Stage 2 should train a LoRA (cheaper, comparable to the SD experiment) or distill the full model (closer to what AnyFlow and FastWan did, more expensive and needs more data) is not decided. See the discussion in the conversation; this file will be updated once it is.
+
+## Next
+1. Go-ahead for the smoke run (~$0.9): real seconds per video, adapter check, choice of the FastWan schedule reading.
+2. Recompute the estimate and decide whether to keep the control and all 40 prompts.
+3. Full Stage 1, then latency in one session, then `analyze` -> `curves.png`, `grids/`, README with numbers only from `raw.csv`.
