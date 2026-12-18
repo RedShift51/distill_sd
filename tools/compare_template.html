@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Stage 2 — сравнение</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--mut:#6b6b6b;--bd:#ddd;--ac:#2b6cb0}
+@media(prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#9a9a9a;--bd:#333;--ac:#63b3ed}}
+body{margin:0;font:14px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--bd);padding:10px 16px;z-index:5}
+h1{font-size:16px;margin:0 0 8px}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,button{font:inherit;padding:4px 8px;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:6px;cursor:pointer}
+select{max-width:520px}
+#pr{color:var(--mut);margin-top:6px}
+main{padding:12px 16px}
+table{border-collapse:collapse}
+th{font-weight:600;font-size:12px;color:var(--mut);padding:4px}
+td{padding:3px;vertical-align:top;text-align:center}
+td.rl{text-align:right;font-size:12px;font-weight:600;padding-right:8px;white-space:nowrap;vertical-align:middle}
+td.rl small{display:block;color:var(--mut);font-weight:400}
+img{width:var(--sz,200px);height:var(--sz,200px);object-fit:cover;border-radius:4px;display:block;cursor:zoom-in;background:#8883}
+.m{font-size:11px;color:var(--mut);margin-top:2px}
+.gap td{height:10px}
+.teacher img{outline:2px solid var(--ac)}
+details{margin:14px 0}summary{cursor:pointer;font-weight:600}
+.charts img{width:auto;max-width:100%;height:auto;cursor:default;margin:8px 0}
+#lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#lb img{width:auto;height:auto;max-width:96vw;max-height:96vh;object-fit:contain}
+label{color:var(--mut)}
+</style></head><body>
+<header><h1>SD 1.5 → LCM-LoRA, этап 2: учитель vs official vs наши LoRA</h1>
+<div class="bar">
+<button id="prev">←</button><select id="sel"></select><button id="next">→</button>
+<label>размер <input id="sz" type="range" min="100" max="400" value="200"></label>
+<label><input id="mt" type="checkbox" checked> метрики</label>
+<span style="color:var(--mut)">клавиши ← → · клик по картинке — увеличить</span>
+</div><div id="pr"></div></header>
+<main>
+<div id="grid"></div>
+<details class="charts"><summary>Графики этапа 2</summary>
+<img src="charts/curves_stage2.png"><img src="charts/curves_interstep.png">
+<img src="charts/sheet_rows_base_ours_official.png"></details>
+<p class="m">LPIPS и ArcFace — до картинки учителя (меньше LPIPS и больше ArcFace — ближе к учителю). CLIP — соответствие тексту. ✗ — лицо не найдено.</p>
+</main>
+<div id="lb"><img></div>
+<script>
+const P=__PROMPTS__, M=__MET__, STEPS=[1,2,4,8,16];
+const ROWS=[["lcm_official_s","official LCM-LoRA"],["lcm_ours_portrait_s","наша: portrait (75% FFHQ)"],["lcm_ours_neutral_s","наша: neutral (COCO)"]];
+const sel=document.getElementById('sel'),grid=document.getElementById('grid');
+P.forEach((p,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${p.id} · ${p.prompt.slice(0,90)}`;sel.appendChild(o)});
+function cell(cfg,id,isT){
+ const m=(M[id]||{})[cfg];let t='';
+ if(m&&!isT){t=`LPIPS ${m.lpips??'–'}`+(id[0]=='f'?` · cos ${m.arc??'✗'}`:'')+` · CLIP ${m.clip}`}
+ else if(isT&&M[id]&&M[id][cfg]){t=`CLIP ${M[id][cfg].clip}`}
+ return `<td class="${isT?'teacher':''}"><img loading="lazy" src="images/${cfg}/${id}.png"><div class="m mt">${t}</div></td>`}
+function render(){
+ const p=P[sel.value];location.hash=p.id;
+ document.getElementById('pr').textContent=`${p.prompt} (seed ${p.seed})`;
+ let h='<table><tr><th></th><th>учитель<br>DPM++ 50</th><th></th>'+STEPS.map(s=>`<th>${s} шаг${s==1?'':s<5?'а':'ов'}</th>`).join('')+'</tr>';
+ ROWS.forEach((r,i)=>{
+  h+=`<tr><td class="rl">${r[1]}</td>`+(i==0?cell('teacher_dpm50',p.id,true).replace('<td','<td rowspan="3"'):'')+'<td></td>'+STEPS.map(s=>cell(r[0]+s,p.id,false)).join('')+'</tr>'});
+ grid.innerHTML=h+'</table>';
+ document.querySelectorAll('.mt').forEach(e=>e.style.display=mt.checked?'':'none')}
+const mt=document.getElementById('mt');
+const go=d=>{sel.value=(+sel.value+d+P.length)%P.length;render()};
+sel.onchange=render;prev.onclick=()=>go(-1);next.onclick=()=>go(1);mt.onchange=render;
+sz.oninput=()=>document.documentElement.style.setProperty('--sz',sz.value+'px');
+addEventListener('keydown',e=>{if(e.target.tagName=='INPUT')return;if(e.key=='ArrowLeft')go(-1);if(e.key=='ArrowRight')go(1);if(e.key=='Escape')lb.style.display=''});
+grid.onclick=e=>{if(e.target.tagName=='IMG'){lb.firstChild.src=e.target.src;lb.style.display='flex'}};
+lb.onclick=()=>lb.style.display='';
+const h=location.hash.slice(1),i0=P.findIndex(p=>p.id==h);if(i0>=0)sel.value=i0;
+render();
+</script></body></html>
