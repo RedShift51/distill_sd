@@ -2,3 +2,4 @@ utc,label,seconds,usd_est,cumulative_usd_est,note
 2026-12-18T11:31:58+00:00,stage1:smoke1,149.8,0.1644,0.1644,container wall clock
 2026-12-18T12:07:04+00:00,stage1:smoke1,242.8,0.2664,0.4308,container wall clock
 2026-12-18T12:31:32+00:00,stage1:smoke2,251.1,0.2755,0.7063,container wall clock
+2026-12-18T12:37:58+00:00,stage1:smoke2,154.5,0.1695,0.8758,container wall clock

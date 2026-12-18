@@ -1,0 +1,211 @@
+modal run modal_app.py::smoke --confirm --run-id smoke2
+✓ Initialized. View run at 
+https://modal.com/apps/winterge77/main/ap-900PkZIZXnzbbJaUtgVif5
+✓ Created objects.
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/modal_app.py
+├── 🔨 Created mount /Users/alekseibuzovkin/code/distill_sd/prompts.json
+├── 🔨 Created mount PythonPackage:vdbench
+├── 🔨 Created mount PythonPackage:pins
+├── 🔨 Created function _download.
+├── 🔨 Created function stage1.
+└── 🔨 Created function latency.
+12:35:24 INFO stage1 run_id=smoke2 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.11/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/usr/local/lib/python3.11/site-packages/lpips/lpips.py:107: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  self.load_state_dict(torch.load(model_path, map_location='cpu'), strict=False)
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.50, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+download_path: /root/.insightface/models/buffalo_l
+Downloading /root/.insightface/models/buffalo_l.zip from https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip...
+
+[1A  0%|          | 0/281857 [00:00<?, ?KB/s]
+[1A  1%|          | 1447/281857 [00:00<00:19, 14376.88KB/s]
+[1A  2%|▏         | 4703/281857 [00:00<00:11, 24960.61KB/s]
+[1A  4%|▍         | 11150/281857 [00:00<00:06, 42940.92KB/s]
+[1A  7%|▋         | 19336/281857 [00:00<00:04, 58247.91KB/s]
+[1A  9%|▉         | 26290/281857 [00:00<00:04, 62296.03KB/s]
+[1A 12%|█▏        | 32931/281857 [00:00<00:03, 63680.35KB/s]
+[1A 14%|█▍        | 40834/281857 [00:00<00:03, 68691.20KB/s]
+[1A 18%|█▊        | 49453/281857 [00:00<00:03, 74253.89KB/s]
+[1A 21%|██        | 58357/281857 [00:00<00:02, 78870.99KB/s]
+[1A 24%|██▎       | 66828/281857 [00:01<00:02, 80668.09KB/s]
+[1A 27%|██▋       | 75309/281857 [00:01<00:02, 81933.76KB/s]
+[1A 30%|██▉       | 83702/281857 [00:01<00:02, 82539.49KB/s]
+[1A 33%|███▎      | 92089/281857 [00:01<00:02, 82939.57KB/s]
+[1A 36%|███▌      | 100384/281857 [00:01<00:02, 79507.33KB/s]
+[1A 38%|███▊      | 108365/281857 [00:01<00:02, 79311.21KB/s]
+[1A 41%|████▏     | 116317/281857 [00:01<00:02, 78817.41KB/s]
+[1A 44%|████▍     | 124213/281857 [00:01<00:02, 77470.85KB/s]
+[1A 47%|████▋     | 131973/281857 [00:01<00:01, 76656.39KB/s]
+[1A 50%|████▉     | 139648/281857 [00:01<00:01, 75802.77KB/s]
+[1A 52%|█████▏    | 147235/281857 [00:02<00:01, 75340.92KB/s]
+[1A 55%|█████▍    | 154773/281857 [00:02<00:01, 74858.91KB/s]
+[1A 58%|█████▊    | 162263/281857 [00:02<00:01, 74862.25KB/s]
+[1A 60%|██████    | 169853/281857 [00:02<00:01, 75167.40KB/s]
+[1A 63%|██████▎   | 177372/281857 [00:02<00:01, 74184.08KB/s]
+[1A 66%|██████▌   | 184794/281857 [00:02<00:01, 73751.20KB/s]
+[1A 68%|██████▊   | 192328/281857 [00:02<00:01, 74218.58KB/s]
+[1A 71%|███████   | 200113/281857 [00:02<00:01, 75293.24KB/s]
+[1A 74%|███████▎  | 207737/281857 [00:02<00:00, 75571.32KB/s]
+[1A 76%|███████▋  | 215620/281857 [00:02<00:00, 76542.68KB/s]
+[1A 79%|███████▉  | 223277/281857 [00:03<00:00, 76450.10KB/s]
+[1A 82%|████████▏ | 230924/281857 [00:03<00:00, 76301.42KB/s]
+[1A 85%|████████▍ | 238699/281857 [00:03<00:00, 76724.08KB/s]
+[1A 87%|████████▋ | 246373/281857 [00:03<00:00, 76578.28KB/s]
+[1A 90%|█████████ | 254032/281857 [00:03<00:00, 76308.31KB/s]
+[1A 93%|█████████▎| 261744/281857 [00:03<00:00, 76539.10KB/s]
+[1A 96%|█████████▌| 269638/281857 [00:03<00:00, 77255.32KB/s]
+[1A 99%|█████████▉| 278389/281857 [00:03<00:00, 80322.51KB/s]100%|██████████| 281857/281857 [00:03<00:00, 74397.59KB/s]
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/1k3d68.onnx landmark_3d_68 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/2d106det.onnx landmark_2d_106 ['None', 3, 192, 192] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/det_10g.onnx detection [1, 3, '?', '?'] 127.5 128.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/genderage.onnx genderage ['None', 3, 96, 96] 0.0 1.0
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+find model: /root/.insightface/models/buffalo_l/w600k_r50.onnx recognition ['None', 3, 112, 112] 127.5 127.5
+set det-size: (640, 640)
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  8.08it/s]
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  4.65it/s]
+
+[1A
+[1ALoading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+[1ALoading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.15s/it][A
+
+[1A
+[1ALoading checkpoint shards:  40%|████      | 2/5 [00:02<00:04,  1.39s/it][A
+
+[1A
+[1ALoading checkpoint shards:  60%|██████    | 3/5 [00:04<00:02,  1.47s/it][A
+
+[1A
+[1ALoading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.48s/it][A
+
+[1ALoading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.26s/it][ALoading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.33s/it]
+
+[1ALoading pipeline components...:  80%|████████  | 4/5 [00:07<00:02,  2.63s/it]
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:08<00:00,  2.07s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:08<00:00,  1.66s/it]
+
+[1A  0%|          | 0/1 [00:00<?, ?it/s]
+[1A100%|██████████| 1/1 [00:01<00:00,  1.34s/it]100%|██████████| 1/1 [00:01<00:00,  1.34s/it]
+/usr/local/lib/python3.11/site-packages/insightface/utils/transform.py:68: FutureWarning: `rcond` parameter will change to the default of machine precision times ``max(M, N)`` where M and N are the input matrix dimensions.
+To use the future default and silence this warning we advise to pass `rcond=None`, to keep using the old, explicitly pass `rcond=-1`.
+  P = np.linalg.lstsq(X_homo, Y)[0].T # Affine matrix. 3 x 4
+/usr/local/lib/python3.11/site-packages/insightface/utils/face_align.py:23: FutureWarning: `estimate` is deprecated since version 0.26 and will be removed in version 2.2. Please use `SimilarityTransform.from_estimate` class constructor instead.
+  tform.estimate(lmk, dst)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:36:08 INFO done anyflow_s1/h01: generate 17.9s, evaluate 6.0s (1 new, 2 resumed)
+
+[1A  0%|          | 0/1 [00:00<?, ?it/s]
+[1A100%|██████████| 1/1 [00:01<00:00,  1.05s/it]100%|██████████| 1/1 [00:01<00:00,  1.05s/it]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:36:18 INFO done anyflow_s1/s01: generate 3.4s, evaluate 4.9s (2 new, 2 resumed)
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:01<00:03,  1.05s/it]
+[1A 50%|█████     | 2/4 [00:02<00:02,  1.05s/it]
+[1A 75%|███████▌  | 3/4 [00:03<00:01,  1.05s/it]
+[1A100%|██████████| 4/4 [00:04<00:00,  1.05s/it]
+[1A100%|██████████| 4/4 [00:04<00:00,  1.05s/it]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:36:31 INFO done anyflow_s4/h01: generate 6.5s, evaluate 5.3s (3 new, 2 resumed)
+
+[1A  0%|          | 0/4 [00:00<?, ?it/s]
+[1A 25%|██▌       | 1/4 [00:01<00:03,  1.05s/it]
+[1A 50%|█████     | 2/4 [00:02<00:02,  1.05s/it]
+[1A 75%|███████▌  | 3/4 [00:03<00:01,  1.05s/it]
+[1A100%|██████████| 4/4 [00:04<00:00,  1.05s/it]100%|██████████| 4/4 [00:04<00:00,  1.05s/it]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:36:43 INFO done anyflow_s4/s01: generate 6.6s, evaluate 4.8s (4 new, 2 resumed)
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  8.76it/s]
+
+[1A
+[1ALoading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+[1ALoading checkpoint shards:  20%|██        | 1/5 [00:01<00:04,  1.07s/it][A
+
+[1ALoading checkpoint shards:  40%|████      | 2/5 [00:02<00:03,  1.24s/it][A
+
+[1A
+[1ALoading checkpoint shards:  60%|██████    | 3/5 [00:03<00:02,  1.35s/it][A
+
+[1ALoading checkpoint shards:  80%|████████  | 4/5 [00:05<00:01,  1.40s/it][A
+
+[1ALoading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.21s/it][ALoading checkpoint shards: 100%|██████████| 5/5 [00:06<00:00,  1.25s/it]
+
+[1ALoading pipeline components...:  80%|████████  | 4/5 [00:06<00:02,  2.12s/it]Some weights of the model checkpoint at /models/hf/hub/models--FastVideo--FastWan2.1-T2V-1.3B-Diffusers/snapshots/25e7ed7f41fd8ce2fdd108688c65e8caf0ce3aef/transformer were not used when initializing WanTransformer3DModel:
+ ['blocks.24.to_gate_compress.weight, blocks.12.to_gate_compress.bias, blocks.10.to_gate_compress.weight, blocks.3.to_gate_compress.weight, blocks.26.to_gate_compress.weight, blocks.10.to_gate_compress.bias, blocks.11.to_gate_compress.weight, blocks.21.to_gate_compress.bias, blocks.23.to_gate_compress.bias, blocks.8.to_gate_compress.weight, blocks.16.to_gate_compress.weight, blocks.24.to_gate_compress.bias, blocks.22.to_gate_compress.weight, blocks.23.to_gate_compress.weight, blocks.15.to_gate_compress.weight, blocks.19.to_gate_compress.weight, blocks.19.to_gate_compress.bias, blocks.11.to_gate_compress.bias, blocks.15.to_gate_compress.bias, blocks.0.to_gate_compress.weight, blocks.18.to_gate_compress.weight, blocks.9.to_gate_compress.bias, blocks.26.to_gate_compress.bias, blocks.13.to_gate_compress.bias, blocks.18.to_gate_compress.bias, blocks.2.to_gate_compress.bias, blocks.29.to_gate_compress.weight, blocks.25.to_gate_compress.weight, blocks.5.to_gate_compress.bias, blocks.20.to_gate_compress.bias, blocks.2.to_gate_compress.weight, blocks.14.to_gate_compress.bias, blocks.4.to_gate_compress.weight, blocks.16.to_gate_compress.bias, blocks.21.to_gate_compress.weight, blocks.27.to_gate_compress.bias, blocks.9.to_gate_compress.weight, blocks.12.to_gate_compress.weight, blocks.8.to_gate_compress.bias, blocks.13.to_gate_compress.weight, blocks.28.to_gate_compress.weight, blocks.22.to_gate_compress.bias, blocks.7.to_gate_compress.weight, blocks.28.to_gate_compress.bias, blocks.25.to_gate_compress.bias, blocks.5.to_gate_compress.weight, blocks.27.to_gate_compress.weight, blocks.0.to_gate_compress.bias, blocks.14.to_gate_compress.weight, blocks.3.to_gate_compress.bias, blocks.6.to_gate_compress.weight, blocks.7.to_gate_compress.bias, blocks.6.to_gate_compress.bias, blocks.4.to_gate_compress.bias, blocks.1.to_gate_compress.weight, blocks.17.to_gate_compress.weight, blocks.1.to_gate_compress.bias, blocks.17.to_gate_compress.bias, blocks.20.to_gate_compress.weight, blocks.29.to_gate_compress.bias']
+
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:14<00:00,  3.80s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:14<00:00,  2.82s/it]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:37:14 INFO done fastwan_s3/h01: generate 24.9s, evaluate 5.2s (5 new, 2 resumed)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:37:26 INFO done fastwan_s3/s01: generate 6.8s, evaluate 4.9s (6 new, 2 resumed)
+
+[1ALoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  8.02it/s]
+
+[1ALoading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s][A
+
+[1A
+[1ALoading checkpoint shards:  20%|██        | 1/5 [00:00<00:00,  6.78it/s][A
+
+[1ALoading checkpoint shards:  40%|████      | 2/5 [00:00<00:00,  5.18it/s][A
+
+[1A
+[1ALoading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00,  4.88it/s][A
+
+[1ALoading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00,  4.67it/s][A
+
+[1ALoading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00,  5.46it/s][ALoading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00,  5.28it/s]
+
+[1ALoading pipeline components...:  80%|████████  | 4/5 [00:01<00:00,  2.44it/s]Some weights of the model checkpoint at /models/hf/hub/models--FastVideo--FastWan2.1-T2V-1.3B-Diffusers/snapshots/25e7ed7f41fd8ce2fdd108688c65e8caf0ce3aef/transformer were not used when initializing WanTransformer3DModel:
+ ['blocks.24.to_gate_compress.weight, blocks.12.to_gate_compress.bias, blocks.10.to_gate_compress.weight, blocks.3.to_gate_compress.weight, blocks.26.to_gate_compress.weight, blocks.10.to_gate_compress.bias, blocks.11.to_gate_compress.weight, blocks.21.to_gate_compress.bias, blocks.23.to_gate_compress.bias, blocks.8.to_gate_compress.weight, blocks.16.to_gate_compress.weight, blocks.24.to_gate_compress.bias, blocks.22.to_gate_compress.weight, blocks.23.to_gate_compress.weight, blocks.15.to_gate_compress.weight, blocks.19.to_gate_compress.weight, blocks.19.to_gate_compress.bias, blocks.11.to_gate_compress.bias, blocks.15.to_gate_compress.bias, blocks.0.to_gate_compress.weight, blocks.18.to_gate_compress.weight, blocks.9.to_gate_compress.bias, blocks.26.to_gate_compress.bias, blocks.13.to_gate_compress.bias, blocks.18.to_gate_compress.bias, blocks.2.to_gate_compress.bias, blocks.29.to_gate_compress.weight, blocks.25.to_gate_compress.weight, blocks.5.to_gate_compress.bias, blocks.20.to_gate_compress.bias, blocks.2.to_gate_compress.weight, blocks.14.to_gate_compress.bias, blocks.4.to_gate_compress.weight, blocks.16.to_gate_compress.bias, blocks.21.to_gate_compress.weight, blocks.27.to_gate_compress.bias, blocks.9.to_gate_compress.weight, blocks.12.to_gate_compress.weight, blocks.8.to_gate_compress.bias, blocks.13.to_gate_compress.weight, blocks.28.to_gate_compress.weight, blocks.22.to_gate_compress.bias, blocks.7.to_gate_compress.weight, blocks.28.to_gate_compress.bias, blocks.25.to_gate_compress.bias, blocks.5.to_gate_compress.weight, blocks.27.to_gate_compress.weight, blocks.0.to_gate_compress.bias, blocks.14.to_gate_compress.weight, blocks.3.to_gate_compress.bias, blocks.6.to_gate_compress.weight, blocks.7.to_gate_compress.bias, blocks.6.to_gate_compress.bias, blocks.4.to_gate_compress.bias, blocks.1.to_gate_compress.weight, blocks.17.to_gate_compress.weight, blocks.1.to_gate_compress.bias, blocks.17.to_gate_compress.bias, blocks.20.to_gate_compress.weight, blocks.29.to_gate_compress.bias']
+
+[1ALoading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  1.82it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  2.24it/s]
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:37:44 INFO done fastwan_s3_shifted/h01: generate 12.1s, evaluate 5.3s (7 new, 2 resumed)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+        - Avoid using `tokenizers` before the fork if possible
+        - Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+12:37:56 INFO done fastwan_s3_shifted/s01: generate 5.8s, evaluate 4.9s (8 new, 2 resumed)
+12:37:59 INFO {'new': 8, 'skipped': 2}; 154s; ledger total ~$0.88 (assumed price)
+[ledger] cumulative ~$0.88 (assumed price)
+[done] results/raw_smoke2.csv; raw.csv rebuilt (25 rows)
+videos: modal volume get distill-video-vol runs/smoke2/videos results/runs/smoke2/videos
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/winterge77/main/ap-900PkZIZXnzbbJaUtgVif5
+exit 0

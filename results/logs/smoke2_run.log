@@ -1,4 +1,13 @@
-11:29:28 INFO stage1 run_id=smoke1 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
-12:03:01 INFO stage1 run_id=smoke1 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
-12:05:18 INFO done teacher_wan50/h01: generate 116.0s, evaluate 3.8s (1 new, 0 resumed)
-12:07:03 INFO done teacher_wan50/s01: generate 101.0s, evaluate 2.8s (2 new, 0 resumed)
+12:27:20 INFO stage1 run_id=smoke2 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+12:29:33 INFO done teacher_wan50/h01: generate 112.6s, evaluate 3.7s (1 new, 0 resumed)
+12:31:15 INFO done teacher_wan50/s01: generate 98.8s, evaluate 2.7s (2 new, 0 resumed)
+12:35:24 INFO stage1 run_id=smoke2 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
+12:36:08 INFO done anyflow_s1/h01: generate 17.9s, evaluate 6.0s (1 new, 2 resumed)
+12:36:18 INFO done anyflow_s1/s01: generate 3.4s, evaluate 4.9s (2 new, 2 resumed)
+12:36:31 INFO done anyflow_s4/h01: generate 6.5s, evaluate 5.3s (3 new, 2 resumed)
+12:36:43 INFO done anyflow_s4/s01: generate 6.6s, evaluate 4.8s (4 new, 2 resumed)
+12:37:14 INFO done fastwan_s3/h01: generate 24.9s, evaluate 5.2s (5 new, 2 resumed)
+12:37:26 INFO done fastwan_s3/s01: generate 6.8s, evaluate 4.9s (6 new, 2 resumed)
+12:37:44 INFO done fastwan_s3_shifted/h01: generate 12.1s, evaluate 5.3s (7 new, 2 resumed)
+12:37:56 INFO done fastwan_s3_shifted/s01: generate 5.8s, evaluate 4.9s (8 new, 2 resumed)
+12:37:59 INFO {'new': 8, 'skipped': 2}; 154s; ledger total ~$0.88 (assumed price)

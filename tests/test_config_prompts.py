@@ -1,8 +1,6 @@
 import json
 from pathlib import Path
 
-import pytest
-
 from vdbench import config as C
 from vdbench.pipelines import fastwan_sigmas
 
@@ -56,10 +54,5 @@ def test_budget_constants_are_consistent():
     assert C.WARN_AT_USD < C.BUDGET_USD and C.STAGE1_TARGET_USD < C.WARN_AT_USD
 
 
-def test_fastwan_sigmas_modes():
-    raw = fastwan_sigmas("raw")
-    assert raw == [1.0, 0.757, 0.522]
-    sh = fastwan_sigmas("shifted", shift=3.0)
-    assert sh[0] == pytest.approx(1.0) and sh == sorted(sh, reverse=True) and all(a > b for a, b in zip(sh[1:], raw[1:], strict=True))
-    with pytest.raises(ValueError):
-        fastwan_sigmas("bogus")
+def test_fastwan_sigmas_are_the_model_card_timesteps_over_1000():
+    assert fastwan_sigmas() == [1.0, 0.757, 0.522]

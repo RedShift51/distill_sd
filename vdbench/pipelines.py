@@ -70,14 +70,12 @@ class AnyFlow:
         return _to_uint8(out.frames[0])
 
 
-def fastwan_sigmas(mode: str, steps=C.FASTWAN_DMD_STEPS, shift: float = C.FASTWAN_FLOW_SHIFT) -> list:
-    """Noise levels (0..1) of the DMD student's steps.
-    raw: sigma = t/1000.  shifted: t indexes the flow-shifted schedule, sigma = shift*s / (1 + (shift-1)*s) with s = t/1000."""
-    if mode == "raw":
-        return [t / 1000 for t in steps]
-    if mode == "shifted":
-        return [shift * (t / 1000) / (1 + (shift - 1) * (t / 1000)) for t in steps]
-    raise ValueError(mode)
+def fastwan_sigmas(steps=C.FASTWAN_DMD_STEPS) -> list:
+    """Noise levels (0..1) of the DMD student's steps: sigma = t / 1000.
+    Verified against FastVideo's sampler (fastvideo/pipelines/basic/wan/stages/dmd.py): the model is called with timestep t, and the
+    sigma used for x0 = x - sigma*v and for re-noising is looked up in the scheduler table whose `timesteps = sigmas * 1000`
+    (scheduling_flow_match_euler_discrete.py), so for any flow shift the lookup of t gives sigma = t/1000."""
+    return [t / 1000 for t in steps]
 
 
 def dmd_sample(velocity_fn, noise_fn, sigmas):
@@ -94,15 +92,16 @@ def dmd_sample(velocity_fn, noise_fn, sigmas):
 class FastWan:
     """FastVideo DMD student (3 steps). Its own pipeline class (WanDMDPipeline) is not in diffusers, so the loop is re-implemented here:
     x0 = x_t - sigma * v (flow prediction), then re-noise to the next level with FRESH noise.
-    This matches the DMD sampler as I understand it; unverified."""
+    The arithmetic and the timestep convention were checked against FastVideo's DmdDenoisingStage; whether the output
+    equals FastVideo's own pipeline bit for bit has not been tested."""
 
-    def __init__(self, path, mode=C.FASTWAN_TIMESTEP_MODE):
+    def __init__(self, path):
         import torch
         from diffusers import AutoencoderKLWan, WanPipeline
 
         vae = AutoencoderKLWan.from_pretrained(path, subfolder="vae", torch_dtype=torch.float32)
         self.pipe = WanPipeline.from_pretrained(path, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
-        self.torch, self.mode = torch, mode
+        self.torch = torch
 
     def generate(self, cfg, prompt):
         torch, p = self.torch, self.pipe
@@ -119,7 +118,7 @@ class FastWan:
                 t = torch.tensor([s * 1000], device="cuda")
                 return tr(hidden_states=x.to(tr.dtype), timestep=t, encoder_hidden_states=emb.to(tr.dtype), return_dict=False)[0].float()
 
-            x0 = dmd_sample(velocity, noise, fastwan_sigmas(self.mode))
+            x0 = dmd_sample(velocity, noise, fastwan_sigmas())
             mean = torch.tensor(p.vae.config.latents_mean, device="cuda").view(1, -1, 1, 1, 1)
             std = 1.0 / torch.tensor(p.vae.config.latents_std, device="cuda").view(1, -1, 1, 1, 1)
             video = p.vae.decode(x0 / std + mean, return_dict=False)[0]
@@ -142,7 +141,6 @@ class Router:
             self.cur = None
             gc.collect()
             torch.cuda.empty_cache()
-            ctor = {"wan_base": WanBase, "anyflow": AnyFlow, "fastwan": FastWan, "fastwan_shifted": lambda p: FastWan(p, "shifted")}[cfg.family]
-            self.cur = ctor(self.paths[cfg.family.replace("_shifted", "")])
+            self.cur = {"wan_base": WanBase, "anyflow": AnyFlow, "fastwan": FastWan}[cfg.family](self.paths[cfg.family])
             self.cur_family = cfg.family
         return self.cur.generate(cfg, prompt)

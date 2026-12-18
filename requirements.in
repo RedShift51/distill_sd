@@ -1,4 +1,4 @@
-# video experiment (Wan 2.1 1.3B). transformers/peft/accelerate/einops pins follow the NVLabs/AnyFlow requirements.txt at the pinned commit.
+# video experiment (Wan 2.1 1.3B). transformers/peft/accelerate/einops pins follow AnyFlow's requirements.txt (NVLabs/AnyFlow at 4574824, no longer cloned: diffusers 0.39 has the pipeline).
 # diffusers is 0.39.0, NOT their 0.38.0: AnyFlow's code imports diffusers.schedulers.scheduling_flow_map_euler_discrete, which first appears in 0.39.0.
 torch==2.5.1
 torchvision==0.20.1

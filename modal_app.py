@@ -53,7 +53,6 @@ base_image = (
     .apt_install("build-essential", "libgl1", "libglib2.0-0", "git", "ffmpeg")
     .run_commands("python -m pip install setuptools==75.1.0 wheel==0.44.0 cython==3.3.2 numpy==1.26.4")
     .pip_install_from_requirements(str(HERE / "requirements.lock"), extra_options="--no-build-isolation")
-    .run_commands(f"git clone {pins.ANYFLOW_CODE_REPO} /opt/AnyFlow && git -C /opt/AnyFlow checkout {pins.ANYFLOW_CODE_REV}")
     .env({"HF_HOME": "/models/hf", "TORCH_HOME": "/models/torch", "INSIGHTFACE_ROOT": "/models/insightface"})
     .add_local_python_source("pins", copy=True)
     .run_function(_download, kwargs={"pins": PINS})

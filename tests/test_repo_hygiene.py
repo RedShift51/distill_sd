@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def test_every_revision_is_a_full_commit_hash():
-    revs = [pins.WAN_REV, pins.ANYFLOW_REV, pins.ANYFLOW_CODE_REV, pins.FASTWAN_REV, pins.CLIP_REVISION]
+    revs = [pins.WAN_REV, pins.ANYFLOW_REV, pins.FASTWAN_REV, pins.CLIP_REVISION]
     assert all(re.fullmatch(r"[0-9a-f]{40}", r) for r in revs) and len(set(revs)) == len(revs)
 
 
@@ -32,12 +32,12 @@ def test_pins_module_is_dependency_free():
     assert not re.search(r"^\s*(import|from)\s+(?!__future__)", src, flags=re.M)
 
 
-def test_smoke_configs_cover_every_family_and_both_fastwan_readings():
+def test_smoke_configs_cover_every_family():
     cfgs = C.smoke_configs()
     names = [c.name for c in cfgs]
     assert len(names) == len(set(names)) and names[0] == C.REFERENCE_CONFIG
-    assert {"anyflow_s1", "anyflow_s4", "fastwan_s3", "fastwan_s3_shifted"} <= set(names)
-    assert {c.family for c in cfgs} == {"wan_base", "anyflow", "fastwan", "fastwan_shifted"}
+    assert {"anyflow_s1", "anyflow_s4", "fastwan_s3"} <= set(names)
+    assert {c.family for c in cfgs} == {"wan_base", "anyflow", "fastwan"}
     ids = {p["id"] for p in json.loads((ROOT / "prompts.json").read_text())}
     assert set(C.SMOKE_PROMPTS) <= ids
     assert {p[0] for p in C.SMOKE_PROMPTS} == {"h", "s"}  # one person prompt, one scene prompt

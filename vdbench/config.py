@@ -7,8 +7,6 @@ from dataclasses import dataclass
 
 # ---- pinned sources: see pins.py -----------------------------------------------------------------------------------------
 from pins import (  # noqa: F401  (re-exported; pins.py is the single source of truth)
-    ANYFLOW_CODE_REPO,
-    ANYFLOW_CODE_REV,
     ANYFLOW_REPO,
     ANYFLOW_REV,
     CLIP_REPO,
@@ -85,16 +83,10 @@ def rerun_prompt_ids(prompts: list) -> set:
     return out
 
 
-# FastWan DMD schedule is NOT verified: the model card lists timesteps 1000,757,522 but I could not read FastVideo's sampler to see whether they are
-# raw (sigma = t/1000) or indices into the flow-shifted schedule. The smoke run renders one prompt both ways and a human picks (see PLAN.md).
-FASTWAN_TIMESTEP_MODE = "raw"  # "raw" | "shifted"
-FASTWAN_FLOW_SHIFT = 3.0  # scheduler_config.json of the FastWan repo (used only in "shifted" mode)
-
-
 def smoke_configs() -> list:
-    """Smoke run only: one teacher, AnyFlow at 1 and 4 steps, FastWan with BOTH timestep readings (a human picks the right one), no baseline."""
+    """Smoke run only: one teacher, AnyFlow at 1 and 4 steps, FastWan at its 3, no baseline."""
     keep = {REFERENCE_CONFIG, "anyflow_s1", "anyflow_s4", "fastwan_s3"}
-    return [c for c in stage1_configs(with_baseline=False) if c.name in keep] + [Config("fastwan_s3_shifted", "fastwan_shifted", 3, 1.0)]
+    return [c for c in stage1_configs(with_baseline=False) if c.name in keep]
 
 
 SMOKE_PROMPTS = ("h01", "s01")

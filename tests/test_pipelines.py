@@ -16,15 +16,16 @@ def test_to_uint8_leaves_uint8_untouched():
     assert _to_uint8(a) is a or (_to_uint8(a) == a).all()
 
 
-def test_fastwan_sigmas_shifted_matches_the_closed_form():
-    sh = fastwan_sigmas("shifted", shift=3.0)
-    s = 0.757
-    assert sh[1] == pytest.approx(3 * s / (1 + 2 * s))
-    assert len(sh) == len(C.FASTWAN_DMD_STEPS) and all(0 < v <= 1 for v in sh)
-
-
-def test_fastwan_sigmas_shift_one_is_identity():
-    assert fastwan_sigmas("shifted", shift=1.0) == pytest.approx(fastwan_sigmas("raw"))
+@pytest.mark.parametrize("shift", [1.0, 3.0, 5.0, 8.0])
+def test_sigma_lookup_in_a_shifted_flow_table_equals_t_over_1000(shift):
+    """FastVideo looks the step's timestep up in a scheduler table with timesteps = sigmas * 1000 (sigmas flow-shifted).
+    Whatever the shift, the looked-up sigma is therefore t / 1000, which is what fastwan_sigmas returns."""
+    s = np.linspace(1, 1000, 1000)[::-1] / 1000
+    sigmas = shift * s / (1 + (shift - 1) * s)
+    timesteps = sigmas * 1000
+    for t, expect in zip(C.FASTWAN_DMD_STEPS, fastwan_sigmas(), strict=True):
+        looked_up = sigmas[np.argmin(np.abs(timesteps - t))]
+        assert looked_up == pytest.approx(expect, abs=2e-3)
 
 
 class FakeFamily:
@@ -71,13 +72,6 @@ def test_router_switches_families_and_gives_each_its_own_path(router):
 def test_router_unknown_family_fails(router):
     with pytest.raises(KeyError):
         router.generate(cfg("x", "nope"), {"id": "p"})
-
-
-def test_router_shifted_fastwan_uses_the_fastwan_weights_in_shifted_mode(router, monkeypatch):
-    made = []
-    monkeypatch.setattr(pipelines, "FastWan", lambda path, mode=None: made.append((path, mode)) or make_family("FastWan")(path))
-    router.generate(cfg("fastwan_s3_shifted", "fastwan_shifted"), {"id": "p"})
-    assert made[0][0] == "/p/fast"
 
 
 # ---- the DMD sampler arithmetic ----------------------------------------------------------------------------------
