@@ -13,7 +13,7 @@ def test_ledger_accumulates_and_survives_reopen(tmp_path):
 
 def test_check_warns_and_refuses(tmp_path):
     p = tmp_path / "l.csv"
-    cost.add(p, "a", 1000, usd_per_s=0.02)                      # $20
+    cost.add(p, "a", 1000, usd_per_s=0.02)  # $20
     assert cost.check(p, 1.0, budget=40, warn=25) == "ok"
     assert cost.check(p, 6.0, budget=40, warn=25) == "warn"
     with pytest.raises(RuntimeError):

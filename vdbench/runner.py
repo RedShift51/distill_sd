@@ -3,9 +3,11 @@
 One shard = results/<run>/shards/<config>/<prompt_id>.json (list of raw.csv rows). A shard exists <=> that (config, prompt) is finished:
 rerunning the same command skips it. Shards are written atomically (tmp + rename), so a killed container never leaves a half shard.
 """
+
 import csv
 import io
 import json
+import time
 from pathlib import Path
 
 import numpy as np
@@ -46,7 +48,9 @@ def run_stage1(run_id, run_dir, prompts, configs, generate_fn, evaluate_fn, save
             continue
         if max_new is not None and new >= max_new:
             break
+        t0 = time.perf_counter()
         frames = generate_fn(cfg, p)
+        t_gen = time.perf_counter() - t0
         is_ref = cfg.name == C.REFERENCE_CONFIG
         if is_ref:
             save_npy(teacher_path(run_dir, p["id"]), frames)
@@ -56,13 +60,15 @@ def run_stage1(run_id, run_dir, prompts, configs, generate_fn, evaluate_fn, save
             if not tp.exists():
                 raise RuntimeError(f"reference video for {p['id']} missing ({tp}): the teacher config must run first")
             ref = np.load(tp)
+        t0 = time.perf_counter()
         rows = evaluate_fn(cfg, p, frames, ref)
+        t_eval = time.perf_counter() - t0
         for r in rows:
             r["run_id"] = run_id
         save_video_fn(Path(run_dir) / "videos" / cfg.name / f"{p['id']}.mp4", frames)
         atomic_write_text(sp, json.dumps(rows))
         new += 1
-        log.info("done %s/%s (%d new, %d resumed)", cfg.name, p["id"], new, done)
+        log.info("done %s/%s: generate %.1fs, evaluate %.1fs (%d new, %d resumed)", cfg.name, p["id"], t_gen, t_eval, new, done)
         if commit and new % commit_every == 0:
             commit()
     if commit:
@@ -87,7 +93,7 @@ def rows_to_csv(rows: list) -> str:
     w.writeheader()
     for r in rows:
         extra = set(r) - set(COLUMNS)
-        if extra:                                    # a misspelled key must fail loudly, never silently drop a measurement
+        if extra:  # a misspelled key must fail loudly, never silently drop a measurement
             raise ValueError(f"row has columns not in the schema: {sorted(extra)}")
         w.writerow({k: ("" if r.get(k) is None or (isinstance(r.get(k), float) and np.isnan(r[k])) else r.get(k)) for k in COLUMNS})
     return buf.getvalue()
@@ -98,7 +104,8 @@ def rebuild_raw(results_dir) -> int:
     results_dir = Path(results_dir)
     rows = []
     for p in sorted(results_dir.glob("raw_*.csv")):
-        rows += list(csv.DictReader(open(p, newline="")))
+        with open(p, newline="") as f:
+            rows += list(csv.DictReader(f))
     rows = sorted(rows, key=sort_key)
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=COLUMNS, lineterminator="\n", extrasaction="raise")

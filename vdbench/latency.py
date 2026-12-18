@@ -1,4 +1,6 @@
-"""Latency of one full call (text encoder + denoising + VAE decode), batch 1, bf16: 3 warm-ups (not recorded) + 10 timed reps, synchronize around each."""
+"""Latency of one full call (text encoder + denoising + VAE decode), batch 1, bf16.
+3 warm-ups (not recorded) + 10 timed reps, `cuda.synchronize` around each."""
+
 import time
 
 from . import config as C
@@ -6,6 +8,7 @@ from . import config as C
 
 def measure(generate_fn, cfg, prompt, log, warmup=C.LATENCY_WARMUP, reps=C.LATENCY_REPS, clock=time.perf_counter, sync=None) -> list:
     import torch
+
     sync = sync or torch.cuda.synchronize
     sync()
     torch.cuda.reset_peak_memory_stats()

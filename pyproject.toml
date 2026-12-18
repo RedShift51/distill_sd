@@ -1,0 +1,12 @@
+[tool.ruff]
+line-length = 150
+target-version = "py311"
+extend-exclude = ["experiments", ".venv", ".venv-torch"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

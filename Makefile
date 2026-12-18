@@ -3,14 +3,17 @@ PY      ?= .venv-torch/bin/python
 MODAL   ?= modal
 export MODAL_PROFILE ?= winterge77
 
-.PHONY: help test test-sd prompts lock raw smoke run latency fetch-videos clean
+.PHONY: help test lint test-sd prompts lock raw ledger guard smoke run latency fetch-videos clean
 
 help:
-	@echo "free:  make test | test-sd | prompts | lock | raw"
+	@echo "free:  make test | lint | test-sd | prompts | lock | raw | ledger"
 	@echo "paid:  make smoke CONFIRM=1 | run CONFIRM=1 RUN=s1 | latency CONFIRM=1   (wait for the go-ahead; see PLAN.md for costs)"
 
 test:            ## offline unit tests of the video harness (no GPU, no network)
 	$(PY) -m pytest -q tests
+
+lint:            ## ruff (config in pyproject.toml)
+	ruff check . && ruff format --check .
 
 test-sd:         ## archived SD experiment tests
 	cd experiments/sd15_faces && ../../.venv/bin/python -m pytest -q tests
@@ -23,6 +26,9 @@ lock:            ## re-resolve requirements.lock for the Modal image (Linux x86_
 
 raw:             ## rebuild results/raw.csv from results/raw_<run>.csv
 	$(PY) -c "from vdbench.runner import rebuild_raw; print(rebuild_raw('results'), 'rows')"
+
+ledger:          ## print the spend recorded on the Modal volume (free)
+	$(MODAL) run modal_app.py::ledger
 
 RUN ?= s1
 guard:

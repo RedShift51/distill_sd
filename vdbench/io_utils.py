@@ -1,4 +1,5 @@
 """Logging, atomic file writes, csv helpers. Stdlib only."""
+
 import csv
 import logging
 import math
@@ -53,13 +54,14 @@ def _fmt(v):
 
 def rows_to_csv_text(rows: list, columns: list) -> str:
     import io
+
     buf = io.StringIO()
     w = csv.DictWriter(buf, fieldnames=columns, lineterminator="\n", extrasaction="raise")
     w.writeheader()
     allowed = set(columns)
     for r in rows:
         extra = set(r) - allowed
-        if extra:                                   # a misspelled key must fail loudly, never silently drop a measurement
+        if extra:  # a misspelled key must fail loudly, never silently drop a measurement
             raise ValueError(f"row has columns not in the schema: {sorted(extra)}")
         w.writerow({k: _fmt(r.get(k)) for k in columns})
     return buf.getvalue()

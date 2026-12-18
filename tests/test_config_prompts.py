@@ -6,7 +6,8 @@ import pytest
 from vdbench import config as C
 from vdbench.pipelines import fastwan_sigmas
 
-PROMPTS = json.load(open(Path(__file__).resolve().parent.parent / "prompts.json"))
+with open(Path(__file__).resolve().parent.parent / "prompts.json") as _f:
+    PROMPTS = json.load(_f)
 
 
 def test_prompts_shape_and_uniqueness():
@@ -19,8 +20,7 @@ def test_prompts_shape_and_uniqueness():
 def test_human_prompts_describe_face_and_motion_scene_prompts_have_no_people():
     human = [p["prompt"].lower() for p in PROMPTS if p["group"] == "human"]
     assert all(("close-up" in t or "portrait" in t or "talking" in t or "speaking" in t) for t in human)
-    people = ("man", "woman", "girl", "boy", "child", "person", "people ")
-    # crowds are explicitly part of the scene group, individual portraits are not
+    # crowds belong to the scene group on purpose; individual people do not
     for p in (q for q in PROMPTS if q["group"] == "scene"):
         t = " " + p["prompt"].lower() + " "
         assert not any(f" {w} " in t for w in ("man", "woman", "girl", "boy", "child")), p["id"]
@@ -36,7 +36,7 @@ def test_stage1_configs_unique_teacher_first_and_native_flags():
     assert len(names) == len(set(names)) and names[0] == C.REFERENCE_CONFIG
     assert {f"anyflow_s{s}" for s in C.STUDENT_STEPS} <= set(names) and "fastwan_s3" in names
     assert not any(n.startswith("wan_baseline") for n in [c.name for c in C.stage1_configs(with_baseline=False)])
-    assert all(c.guidance == 1.0 for c in cfgs if c.family in ("anyflow", "fastwan"))      # distilled students: no CFG
+    assert all(c.guidance == 1.0 for c in cfgs if c.family in ("anyflow", "fastwan"))  # distilled students: no CFG
     assert all(c.guidance == C.TEACHER_GUIDANCE for c in cfgs if c.family == "wan_base")
 
 
@@ -60,6 +60,6 @@ def test_fastwan_sigmas_modes():
     raw = fastwan_sigmas("raw")
     assert raw == [1.0, 0.757, 0.522]
     sh = fastwan_sigmas("shifted", shift=3.0)
-    assert sh[0] == pytest.approx(1.0) and sh == sorted(sh, reverse=True) and all(a > b for a, b in zip(sh[1:], raw[1:]))
+    assert sh[0] == pytest.approx(1.0) and sh == sorted(sh, reverse=True) and all(a > b for a, b in zip(sh[1:], raw[1:], strict=True))
     with pytest.raises(ValueError):
         fastwan_sigmas("bogus")

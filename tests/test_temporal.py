@@ -39,7 +39,7 @@ def test_ghost_peak_is_at_the_duplicate_shift():
     w = hp.shape[1]
     f = np.fft.rfft(hp, n=2 * w, axis=1)
     ac = np.fft.irfft((f * np.conj(f)).real, axis=1)[:, :80].mean(0)
-    assert int(np.argmax(ac[C.GHOST_MIN_SHIFT:80])) + C.GHOST_MIN_SHIFT == d
+    assert int(np.argmax(ac[C.GHOST_MIN_SHIFT : 80])) + C.GHOST_MIN_SHIFT == d
 
 
 def test_ghost_metrics_averages_over_frames_and_is_finite():
@@ -60,12 +60,15 @@ def make_clip(n=5, dx=3):
 
 
 def flow_exact(dx):
-    """Oracle flow for a clip whose content moves by dx px/frame: pick the sign (+dx / -dx) under which b(x + s) matches a(x). Direction-aware, like a real flow net."""
+    """Oracle flow for a clip whose content moves by dx px/frame: pick the sign (+dx / -dx) under which b(x + s) matches a(x).
+    Direction-aware, like a real flow net."""
+
     def fn(a, b):
         errs = {s: (a - torch.roll(b, -s, dims=3)).abs().mean() for s in (dx, -dx)}
         f = torch.zeros(1, 2, a.shape[2], a.shape[3])
         f[:, 0] = min(errs, key=errs.get)
         return f
+
     return fn
 
 
@@ -75,6 +78,7 @@ def test_warp_error_is_small_with_correct_flow_and_larger_with_wrong_flow():
 
     def zero(a, b):
         return torch.zeros(1, 2, a.shape[2], a.shape[3])
+
     bad = T.warp_error(clip, zero, stride=1)
     assert good < 0.02 and bad > good * 5
 
@@ -83,7 +87,7 @@ def test_warp_error_detects_flicker():
     clip = make_clip(dx=0).astype(np.float64)
     flick = clip.copy()
     flick[1::2] = np.clip(flick[1::2] * 0.6, 0, 255)
-    zero = lambda a, b: torch.zeros(1, 2, a.shape[2], a.shape[3])    # noqa: E731
+    zero = lambda a, b: torch.zeros(1, 2, a.shape[2], a.shape[3])  # noqa: E731
     still = T.warp_error(clip.astype(np.uint8), zero, 1)
     assert still < 1e-6
     assert T.warp_error(flick.astype(np.uint8), zero, 1) > 0.05
@@ -91,10 +95,12 @@ def test_warp_error_detects_flicker():
 
 def test_warp_error_all_occluded_gives_nan_not_crash():
     clip = make_clip(n=3)
+
     def wild(a, b):
         f = torch.zeros(1, 2, a.shape[2], a.shape[3])
         f[:, 0] = 500.0 if a.mean() > b.mean() else -500.0
         return f
+
     assert np.isnan(T.warp_error(clip, wild, 1))
 
 
@@ -142,5 +148,25 @@ def test_align_truncates_to_shorter_and_rejects_size_mismatch():
 def test_psnr_known_value_and_identical_is_nan():
     a = np.zeros((2, 4, 4, 3), np.uint8)
     b = a + 10
-    assert T.psnr_frames(a, b) == pytest.approx(10 * np.log10(255 ** 2 / 100))
+    assert T.psnr_frames(a, b) == pytest.approx(10 * np.log10(255**2 / 100))
     assert np.isnan(T.psnr_frames(a, a))
+
+
+def test_warp_error_works_at_a_resolution_different_from_the_frames():
+    """Regression: the first smoke run crashed because the flow was computed on downscaled frames but applied to full-size ones."""
+    clip = make_clip(n=4, dx=0)
+    seen = []
+
+    def flow(a, b):
+        seen.append(tuple(a.shape[2:]))
+        return torch.zeros(1, 2, a.shape[2], a.shape[3])
+
+    err = T.warp_error(clip, flow, stride=1, size=(32, 80))
+    assert err < 1e-6 and set(seen) == {(32, 80)}
+    assert clip.shape[1:3] == (64, 160)  # the frames themselves were larger
+
+
+def test_warp_error_flow_of_wrong_size_fails_loudly():
+    clip = make_clip(n=3, dx=0)
+    with pytest.raises(RuntimeError):
+        T.warp_error(clip, lambda a, b: torch.zeros(1, 2, 8, 8), stride=1)

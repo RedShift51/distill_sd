@@ -1,5 +1,6 @@
 """Pipeline adapters (GPU). One `Runner` object per family; `generate(cfg, prompt) -> uint8 [T,H,W,3]`.
 NOT exercised on the Mac: these are verified only by the smoke run. Offline-mode at runtime: weights are baked into the Modal image."""
+
 import sys
 
 import numpy as np
@@ -16,9 +17,11 @@ def _to_uint8(video) -> np.ndarray:
 
 class WanBase:
     """Teacher and the undistilled few-step control: diffusers WanPipeline, UniPC (flow_shift 5), CFG with the standard Wan negative prompt."""
+
     def __init__(self, path):
         import torch
         from diffusers import AutoencoderKLWan, UniPCMultistepScheduler, WanPipeline
+
         vae = AutoencoderKLWan.from_pretrained(path, subfolder="vae", torch_dtype=torch.float32)
         self.pipe = WanPipeline.from_pretrained(path, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
         self.pipe.scheduler = UniPCMultistepScheduler.from_config(self.pipe.scheduler.config, flow_shift=C.FLOW_SHIFT)
@@ -26,30 +29,50 @@ class WanBase:
 
     def generate(self, cfg, prompt):
         g = self.torch.Generator("cuda").manual_seed(prompt["seed"])
-        out = self.pipe(prompt=prompt["prompt"], negative_prompt=C.NEGATIVE_PROMPT, height=C.HEIGHT, width=C.WIDTH, num_frames=C.NUM_FRAMES,
-                        num_inference_steps=cfg.steps, guidance_scale=cfg.guidance, generator=g, output_type="np")
+        out = self.pipe(
+            prompt=prompt["prompt"],
+            negative_prompt=C.NEGATIVE_PROMPT,
+            height=C.HEIGHT,
+            width=C.WIDTH,
+            num_frames=C.NUM_FRAMES,
+            num_inference_steps=cfg.steps,
+            guidance_scale=cfg.guidance,
+            generator=g,
+            output_type="np",
+        )
         return _to_uint8(out.frames[0])
 
 
 class AnyFlow:
     """NVIDIA AnyFlow (flow-map distillation, any step count). Code from NVLabs/AnyFlow at the pinned commit, package dir AnyFlow1.0/anyflow.
     The README import path (`far.pipelines...`) is stale for this commit; guidance_scale defaults to 1.0 = no CFG (distilled)."""
+
     def __init__(self, path, code_dir="/opt/AnyFlow/AnyFlow1.0"):
         import torch
+
         sys.path.insert(0, code_dir)
         from anyflow.pipelines.pipeline_wan_anyflow import WanAnyFlowPipeline
+
         self.pipe = WanAnyFlowPipeline.from_pretrained(path).to("cuda", dtype=torch.bfloat16)
         self.torch = torch
 
     def generate(self, cfg, prompt):
         g = self.torch.Generator("cuda").manual_seed(prompt["seed"])
-        out = self.pipe(prompt=prompt["prompt"], height=C.HEIGHT, width=C.WIDTH, num_frames=C.NUM_FRAMES, num_inference_steps=cfg.steps,
-                        guidance_scale=cfg.guidance, generator=g)
+        out = self.pipe(
+            prompt=prompt["prompt"],
+            height=C.HEIGHT,
+            width=C.WIDTH,
+            num_frames=C.NUM_FRAMES,
+            num_inference_steps=cfg.steps,
+            guidance_scale=cfg.guidance,
+            generator=g,
+        )
         return _to_uint8(out.frames[0])
 
 
 def fastwan_sigmas(mode: str, steps=C.FASTWAN_DMD_STEPS, shift: float = C.FASTWAN_FLOW_SHIFT) -> list:
-    """Noise levels (0..1) of the DMD student's steps. raw: t/1000. shifted: t is an index into the flow-shifted schedule, sigma = shift*s/(1+(shift-1)*s), s=t/1000."""
+    """Noise levels (0..1) of the DMD student's steps.
+    raw: sigma = t/1000.  shifted: t indexes the flow-shifted schedule, sigma = shift*s / (1 + (shift-1)*s) with s = t/1000."""
     if mode == "raw":
         return [t / 1000 for t in steps]
     if mode == "shifted":
@@ -58,11 +81,14 @@ def fastwan_sigmas(mode: str, steps=C.FASTWAN_DMD_STEPS, shift: float = C.FASTWA
 
 
 class FastWan:
-    """FastVideo DMD student (3 steps). The repo's own pipeline class (WanDMDPipeline) is not in diffusers, so the 3-step loop is re-implemented here:
-    x0 = x_t - sigma * v (flow prediction), then re-noise to the next level with FRESH noise. Matches the DMD sampler as I understand it; unverified."""
+    """FastVideo DMD student (3 steps). Its own pipeline class (WanDMDPipeline) is not in diffusers, so the loop is re-implemented here:
+    x0 = x_t - sigma * v (flow prediction), then re-noise to the next level with FRESH noise.
+    This matches the DMD sampler as I understand it; unverified."""
+
     def __init__(self, path, mode=C.FASTWAN_TIMESTEP_MODE):
         import torch
         from diffusers import AutoencoderKLWan, WanPipeline
+
         vae = AutoencoderKLWan.from_pretrained(path, subfolder="vae", torch_dtype=torch.float32)
         self.pipe = WanPipeline.from_pretrained(path, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
         self.torch, self.mode = torch, mode
@@ -74,12 +100,16 @@ class FastWan:
             emb, _ = p.encode_prompt(prompt=prompt["prompt"], do_classifier_free_guidance=False, device="cuda")
             tr = p.transformer
             shape = (1, tr.config.in_channels, (C.NUM_FRAMES - 1) // 4 + 1, C.HEIGHT // 8, C.WIDTH // 8)
-            x = torch.randn(shape, generator=g, device="cuda", dtype=torch.float32)
-            sig = fastwan_sigmas(self.mode)
+
+            def noise():
+                return torch.randn(shape, generator=g, device="cuda", dtype=torch.float32)
+
+            x, sig = noise(), fastwan_sigmas(self.mode)
             for i, s in enumerate(sig):
-                v = tr(hidden_states=x.to(tr.dtype), timestep=torch.tensor([s * 1000], device="cuda"), encoder_hidden_states=emb.to(tr.dtype), return_dict=False)[0].float()
+                t = torch.tensor([s * 1000], device="cuda")
+                v = tr(hidden_states=x.to(tr.dtype), timestep=t, encoder_hidden_states=emb.to(tr.dtype), return_dict=False)[0].float()
                 x0 = x - s * v
-                x = x0 if i + 1 == len(sig) else (1 - sig[i + 1]) * x0 + sig[i + 1] * torch.randn(shape, generator=g, device="cuda", dtype=torch.float32)
+                x = x0 if i + 1 == len(sig) else (1 - sig[i + 1]) * x0 + sig[i + 1] * noise()
             mean = torch.tensor(p.vae.config.latents_mean, device="cuda").view(1, -1, 1, 1, 1)
             std = 1.0 / torch.tensor(p.vae.config.latents_std, device="cuda").view(1, -1, 1, 1, 1)
             video = p.vae.decode(x0 / std + mean, return_dict=False)[0]
@@ -89,13 +119,16 @@ class FastWan:
 
 class Router:
     """Loads each family lazily and keeps only one on the GPU at a time (1.3B fits together, but the text encoder is 5 GB per copy)."""
+
     def __init__(self, paths: dict):
         self.paths, self.cur, self.cur_family = paths, None, None
 
     def generate(self, cfg, prompt):
         if cfg.family != self.cur_family:
             import gc
+
             import torch
+
             self.cur = None
             gc.collect()
             torch.cuda.empty_cache()

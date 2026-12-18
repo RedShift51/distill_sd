@@ -1,0 +1,1 @@
+11:29:28 INFO stage1 run_id=smoke1 smoke=True prompts=2 configs=['teacher_wan50', 'anyflow_s1', 'anyflow_s4', 'fastwan_s3', 'fastwan_s3_shifted']
