@@ -1,3 +1,22 @@
 modal run modal_app.py::ledger
 ✓ Initialized. View run at 
-https://modal.com/apps/winterge77/main/ap-dioCTyk5cl2oIWFUeGbbwe
+https://modal.com/apps/winterge77/main/ap-5jXhDW07Qlzw5IsCTZgGEU
+Building image im-6QbcmxisMdBW0BnGExLtvz
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 3.27s
+
+Built image im-6QbcmxisMdBW0BnGExLtvz in 6.23s
+
+
+Building image im-TvaIb14pMe6JF4Bi9uzvvv
+
+=> Step 0: running function '_download'
+
+[1AFetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]
+[1AFetching 21 files:  38%|███▊      | 8/21 [00:00<00:01, 10.15it/s]
+[1AFetching 21 files:  62%|██████▏   | 13/21 [00:20<00:12,  1.54s/it]
+[1AFetching 21 files:  67%|██████▋   | 14/21 [01:09<00:34,  4.93s/it]

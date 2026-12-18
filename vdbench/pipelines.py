@@ -80,6 +80,17 @@ def fastwan_sigmas(mode: str, steps=C.FASTWAN_DMD_STEPS, shift: float = C.FASTWA
     raise ValueError(mode)
 
 
+def dmd_sample(velocity_fn, noise_fn, sigmas):
+    """Few-step DMD sampler. velocity_fn(x, sigma) -> flow velocity v (x_t = (1-s)*x0 + s*eps, v = eps - x0);
+    noise_fn() -> fresh Gaussian noise. Each step predicts x0 = x - sigma*v, then re-noises to the next level with FRESH noise.
+    Returns the last x0. Pure function so the arithmetic is unit-tested without a GPU."""
+    x = noise_fn()
+    for i, s in enumerate(sigmas):
+        x0 = x - s * velocity_fn(x, s)
+        x = x0 if i + 1 == len(sigmas) else (1 - sigmas[i + 1]) * x0 + sigmas[i + 1] * noise_fn()
+    return x0
+
+
 class FastWan:
     """FastVideo DMD student (3 steps). Its own pipeline class (WanDMDPipeline) is not in diffusers, so the loop is re-implemented here:
     x0 = x_t - sigma * v (flow prediction), then re-noise to the next level with FRESH noise.
@@ -104,12 +115,11 @@ class FastWan:
             def noise():
                 return torch.randn(shape, generator=g, device="cuda", dtype=torch.float32)
 
-            x, sig = noise(), fastwan_sigmas(self.mode)
-            for i, s in enumerate(sig):
+            def velocity(x, s):
                 t = torch.tensor([s * 1000], device="cuda")
-                v = tr(hidden_states=x.to(tr.dtype), timestep=t, encoder_hidden_states=emb.to(tr.dtype), return_dict=False)[0].float()
-                x0 = x - s * v
-                x = x0 if i + 1 == len(sig) else (1 - sig[i + 1]) * x0 + sig[i + 1] * noise()
+                return tr(hidden_states=x.to(tr.dtype), timestep=t, encoder_hidden_states=emb.to(tr.dtype), return_dict=False)[0].float()
+
+            x0 = dmd_sample(velocity, noise, fastwan_sigmas(self.mode))
             mean = torch.tensor(p.vae.config.latents_mean, device="cuda").view(1, -1, 1, 1, 1)
             std = 1.0 / torch.tensor(p.vae.config.latents_std, device="cuda").view(1, -1, 1, 1, 1)
             video = p.vae.decode(x0 / std + mean, return_dict=False)[0]

@@ -5,18 +5,22 @@ Model sources were looked up on the Hugging Face API on 2026-12-18 (not from mem
 
 from dataclasses import dataclass
 
-# ---- pinned sources ------------------------------------------------------------------------------------------------
-WAN_REPO, WAN_REV = "Wan-AI/Wan2.1-T2V-1.3B-Diffusers", "0fad780a534b6463e45facd96134c9f345acfa5b"
-# NVIDIA License: non-commercial research only
-ANYFLOW_REPO, ANYFLOW_REV = "nvidia/AnyFlow-Wan2.1-T2V-1.3B-Diffusers", "4c2ec05c7fa4dbafbca131ad32430905c7ff2974"
-# the python package lives in AnyFlow1.0/anyflow
-ANYFLOW_CODE_REPO, ANYFLOW_CODE_REV = "https://github.com/NVLabs/AnyFlow", "4574824f514fbd34db6e67e4e80ba52dd31e254c"
-# Apache-2.0, DMD + sparse attention, 3 steps
-FASTWAN_REPO, FASTWAN_REV = "FastVideo/FastWan2.1-T2V-1.3B-Diffusers", "25e7ed7f41fd8ce2fdd108688c65e8caf0ce3aef"
-FASTWAN_DMD_STEPS = (1000, 757, 522)  # from the model card
-CLIP_REPO, CLIP_REVISION = "openai/clip-vit-large-patch14", "32bd64288804d66eefd0ccbe215aa642df71cc41"
-FACE_MODEL_NAME = "buffalo_l"
-LPIPS_NET = "alex"
+# ---- pinned sources: see pins.py -----------------------------------------------------------------------------------------
+from pins import (  # noqa: F401  (re-exported; pins.py is the single source of truth)
+    ANYFLOW_CODE_REPO,
+    ANYFLOW_CODE_REV,
+    ANYFLOW_REPO,
+    ANYFLOW_REV,
+    CLIP_REPO,
+    CLIP_REVISION,
+    FACE_MODEL_NAME,
+    FASTWAN_DMD_STEPS,
+    FASTWAN_REPO,
+    FASTWAN_REV,
+    LPIPS_NET,
+    WAN_REPO,
+    WAN_REV,
+)
 
 # ---- generation ----------------------------------------------------------------------------------------------------
 HEIGHT, WIDTH, NUM_FRAMES, FPS = 480, 832, 81, 16

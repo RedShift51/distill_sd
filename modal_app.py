@@ -39,13 +39,13 @@ def _download(pins: dict):
     print("models ready")
 
 
-from vdbench import config as _C  # noqa: E402  (config has no heavy imports)
+import pins  # noqa: E402  (baked into the image first; vdbench is NOT importable while the weights are downloaded)
 
 PINS = {
-    "models": [(_C.WAN_REPO, _C.WAN_REV), (_C.ANYFLOW_REPO, _C.ANYFLOW_REV), (_C.FASTWAN_REPO, _C.FASTWAN_REV)],
-    "clip": (_C.CLIP_REPO, _C.CLIP_REVISION),
-    "lpips_net": _C.LPIPS_NET,
-    "face_model": _C.FACE_MODEL_NAME,
+    "models": [(pins.WAN_REPO, pins.WAN_REV), (pins.ANYFLOW_REPO, pins.ANYFLOW_REV), (pins.FASTWAN_REPO, pins.FASTWAN_REV)],
+    "clip": (pins.CLIP_REPO, pins.CLIP_REVISION),
+    "lpips_net": pins.LPIPS_NET,
+    "face_model": pins.FACE_MODEL_NAME,
 }
 
 base_image = (
@@ -53,8 +53,9 @@ base_image = (
     .apt_install("build-essential", "libgl1", "libglib2.0-0", "git", "ffmpeg")
     .run_commands("python -m pip install setuptools==75.1.0 wheel==0.44.0 cython==3.3.2 numpy==1.26.4")
     .pip_install_from_requirements(str(HERE / "requirements.lock"), extra_options="--no-build-isolation")
-    .run_commands(f"git clone {_C.ANYFLOW_CODE_REPO} /opt/AnyFlow && git -C /opt/AnyFlow checkout {_C.ANYFLOW_CODE_REV}")
+    .run_commands(f"git clone {pins.ANYFLOW_CODE_REPO} /opt/AnyFlow && git -C /opt/AnyFlow checkout {pins.ANYFLOW_CODE_REV}")
     .env({"HF_HOME": "/models/hf", "TORCH_HOME": "/models/torch", "INSIGHTFACE_ROOT": "/models/insightface"})
+    .add_local_python_source("pins", copy=True)
     .run_function(_download, kwargs={"pins": PINS})
 )
 # code and prompts are mounted last (not baked), so editing them never re-downloads the weights
@@ -81,11 +82,17 @@ def _paths() -> dict:
     }
 
 
+def _fps() -> int:
+    from vdbench import config as C
+
+    return C.FPS
+
+
 def _save_video(path, frames):
     import imageio
 
     Path(path).parent.mkdir(parents=True, exist_ok=True)
-    imageio.mimwrite(str(path), list(frames), fps=_C.FPS, codec="libx264", quality=8)
+    imageio.mimwrite(str(path), list(frames), fps=_fps(), codec="libx264", quality=8)
 
 
 @app.function(gpu=GPU, cpu=8, memory=65536, timeout=6 * 3600, volumes={"/vol": vol}, retries=0)
@@ -170,6 +177,12 @@ def latency(run_id: str, with_baseline: bool = True, smoke: bool = False) -> dic
     return {"csv": runner.rows_to_csv(rows), "seconds": secs, "ledger_total": total}
 
 
+def _limits() -> tuple:
+    from vdbench import config as C
+
+    return C.BUDGET_USD, C.WARN_AT_USD
+
+
 def _load_prompts() -> list:
     with open("/root/prompts.json") as f:
         return json.load(f)
@@ -201,7 +214,7 @@ def _guard(confirm: bool, planned_usd: float):
     except RuntimeError as e:
         raise SystemExit(str(e)) from None
     if verdict == "warn":
-        print(f"!! WARNING: planned spend crosses the ${_C.WARN_AT_USD:.0f} warning line")
+        print(f"!! WARNING: planned spend crosses the ${_limits()[1]:.0f} warning line")
 
 
 def _launch(run_id: str, planned_usd: float, confirm: bool, call, suffix: str = ""):
@@ -237,4 +250,4 @@ def latency_run(confirm: bool = False, run_id: str = "lat1", planned_usd: float 
 @app.local_entrypoint()
 def ledger():
     """Free: print the cumulative estimated spend from the volume ledger."""
-    print(f"cumulative ~${_sync_ledger():.2f} (assumed price) of ${_C.BUDGET_USD:.0f}; see results/cost_ledger.csv")
+    print(f"cumulative ~${_sync_ledger():.2f} (assumed price) of ${_limits()[0]:.0f}; see results/cost_ledger.csv")
