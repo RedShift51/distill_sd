@@ -34,8 +34,9 @@ RUN ?= s1
 guard:
 	@test "$(CONFIRM)" = "1" || (echo "refusing: this spends money. Re-run with CONFIRM=1 after the go-ahead." && exit 1)
 
-smoke: guard
-	$(MODAL) run modal_app.py::smoke --confirm
+SMOKE_RUN ?= smoke
+smoke: guard      ## use a NEW SMOKE_RUN after any environment change: a finished run id is resumed, not redone
+	$(MODAL) run modal_app.py::smoke --confirm --run-id $(SMOKE_RUN)
 
 run: guard
 	$(MODAL) run modal_app.py::run --run-id $(RUN) --confirm

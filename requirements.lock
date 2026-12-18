@@ -29,7 +29,7 @@ cycler==0.12.1
     # via matplotlib
 cython==3.3.2
     # via insightface
-diffusers==0.38.0
+diffusers==0.39.0
     # via -r requirements.in
 easydict==1.15
     # via insightface
