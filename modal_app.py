@@ -286,6 +286,16 @@ def run(confirm: bool = False, run_id: str = "s1", planned_usd: float = 10.0, ba
 
 
 @app.local_entrypoint()
+def run_bg(confirm: bool = False, run_id: str = "s1", planned_usd: float = 10.0, baseline: bool = True):
+    """Launch stage 1 with .spawn(): the function lives on Modal and does NOT depend on this client (a plain .remote() call is cancelled when the
+    client dies, even with --detach: that is how the first s1 attempt was lost when the laptop went offline). Use with `modal run --detach`.
+    Afterwards: `modal run modal_app.py::collect --run-id s1` (free) downloads the shards and the ledger."""
+    _guard(confirm, planned_usd)
+    call = stage1.spawn(run_id, with_baseline=baseline)
+    print(f"spawned stage1 {run_id}: function call {call.object_id}. Safe to disconnect.")
+
+
+@app.local_entrypoint()
 def motion_run(confirm: bool = False, run_id: str = "s1", planned_usd: float = 2.0, smoke: bool = False):
     """Flow-norm statistics of a finished run's saved videos -> results/raw_<run>_motion.csv (~400 videos, a few minutes of GPU)."""
     _launch(run_id, planned_usd, confirm, lambda: motion.remote(run_id, smoke=smoke), suffix="_motion")

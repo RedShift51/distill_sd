@@ -3,7 +3,7 @@ PY      ?= .venv-torch/bin/python
 MODAL   ?= modal
 export MODAL_PROFILE ?= winterge77
 
-.PHONY: help test lint test-sd prompts lock raw ledger guard smoke run latency fetch-videos clean
+.PHONY: help test lint test-sd prompts lock raw ledger guard smoke run run-bg collect latency fetch-videos clean
 
 help:
 	@echo "free:  make test | lint | test-sd | prompts | lock | raw | ledger"
@@ -38,8 +38,14 @@ SMOKE_RUN ?= smoke
 smoke: guard      ## use a NEW SMOKE_RUN after any environment change: a finished run id is resumed, not redone
 	$(MODAL) run modal_app.py::smoke --confirm --run-id $(SMOKE_RUN)
 
-run: guard
+run: guard  ## attached: needs this machine online until it ends
 	$(MODAL) run modal_app.py::run --run-id $(RUN) --confirm
+
+run-bg: guard  ## spawned on Modal: safe to go offline; then `make collect`
+	$(MODAL) run --detach modal_app.py::run_bg --run-id $(RUN) --confirm
+
+collect:  ## free: pull the shards of a (detached) run into results/raw_<RUN>.csv
+	$(MODAL) run modal_app.py::collect --run-id $(RUN)
 
 latency: guard
 	$(MODAL) run modal_app.py::latency_run --run-id lat-$(RUN) --confirm
