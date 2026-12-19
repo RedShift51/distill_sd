@@ -73,7 +73,26 @@ Cumulative ledger: about $0.88 of $40 (assumed price).
 
 **Re-estimate of Stage 1 from these seconds** (rough; AnyFlow 2/8/16 steps interpolated from 1 and 4): per prompt about 105 s teacher + 46 s AnyFlow (5 step counts) + 7 s FastWan + ~40 s evaluation = ~200 s, so 40 prompts = ~2.2 h, plus 8 teacher reruns (~0.25 h) = ~2.4 h = **~$9.5**; the undistilled control adds ~0.8 h = ~$3; latency ~$2-4. This is **inside the $10 target without the control, about $13-16 with it and latency**.
 
+## Stage 1 run log (run_id `s1`, 2026-12-18 to 2026-12-19)
+Facts only; the numbers live in `results/raw.csv` (rows of run `s1`: 408 quality + 612 identity = 1020; 11 configs x 40 prompts; teacher rerun on 8 prompts).
+
+| when (UTC) | what | cost (assumed price) |
+|---|---|---|
+| 12-18 13:15-13:33 | attached `modal run`, 11 teacher videos, stopped by me to move to `--detach` | $1.41 |
+| 12-18 13:33-13:58 | `--detach` with `.remote()`: the laptop lost internet, the client crashed in its ledger sync, **Modal cancelled the function** (detach keeps only the last *spawned* call alive). 7 more teacher videos, then lost time (~6 h wall clock, not money) | $0.93 |
+| 12-18 20:07-22:47 | `make run-bg` (`.spawn()`, client gone): resumed 18 done videos, finished the remaining **390** in 9554 s, no errors in the log | $10.48 |
+
+Ledger after Stage 1: **$13.70 of $40** (price assumed, not billed); the $25 warning line was not crossed. Estimate before the run: $12-13 for the same scope.
+Lesson recorded in the code (`run_bg`, `make run-bg`, `make collect`): never rely on `.remote()` plus `--detach` for a long run.
+
+Seen while collecting (not conclusions; the contact sheets and the motion pass come first):
+- `teacher_wan50_rerun` has LPIPS 0.000 to the teacher: the same seed reproduces the video exactly, so the noise floor from reruns is zero, not a spread. It cannot be used as an error bar.
+- PSNR/LPIPS of every student to the teacher are poor (PSNR about 10), as in the smoke run: students draw a different video, not an approximation of the teacher's. Pixel distance to the teacher is not a quality measure here.
+- Face identity over time (ArcFace) is *higher* for AnyFlow at 2-16 steps than for the teacher itself. By the rule "consistency up, motion down = artifact, not improvement" this must be checked with the flow-norm pass (`make` target not yet added: `modal run modal_app.py::motion_run --confirm --run-id s1`, ~$1-2, awaiting your go) before it is read as an improvement.
+- `face_first` (a face was found in frame 0) is 0.65 for `wan_baseline_s4` and 0.95 for `anyflow_s1` / `fastwan_s3`: some few-step videos have no detectable face, and their identity rows are missing, not zero.
+
 ## Next
-1. Your look at the smoke contact sheets (`results/grids/smoke2_*.png`).
-2. Decision: keep the undistilled control (+~$3)? Keep all 40 prompts (yes, per the brief)?
-3. Explicit go for full Stage 1, then latency in one session, then `analyze` -> `curves.png`, `grids/`, README with numbers only from `raw.csv`.
+1. Your look at the Stage 1 contact sheets (to build: videos are on the volume, `modal volume get distill-video-vol runs/s1/videos results/runs/s1/videos`, ~400 mp4; then `python -m vdbench.grids`).
+2. Motion pass (flow norm mean/quantiles, student/teacher ratio, `suspect_static` flag), ~$1-2: needs your go.
+3. Latency in one session, ~$2-4: needs your go.
+4. Analysis: `results/curves.png`, `results/grids/`, README with numbers only from `raw.csv`.

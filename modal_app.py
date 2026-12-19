@@ -317,7 +317,7 @@ def collect(run_id: str = "s1"):
 
     with tempfile.TemporaryDirectory() as tmp:
         for sub in ("shards", "motion"):
-            subprocess.run(["modal", "volume", "get", VOL_NAME, f"runs/{run_id}/{sub}", f"{tmp}/{sub}", "--force"], check=False)
+            subprocess.run(["modal", "volume", "get", VOL_NAME, f"runs/{run_id}/{sub}", tmp, "--force"], check=False)
         Path("results").mkdir(exist_ok=True)
         for sub, suffix in (("shards", ""), ("motion", "_motion")):
             files = sorted(Path(tmp, sub).rglob("*.json"))
